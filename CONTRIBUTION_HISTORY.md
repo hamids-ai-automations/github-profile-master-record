@@ -1,12 +1,12 @@
 # Contribution History
 
-Generated from `MASTER_DATABASE.json` on 2026-11-28T16:53:18+00:00.
+Generated from `MASTER_DATABASE.json` on 2026-11-28T22:48:19+00:00.
 
 ## Summary
 
 | Metric | Value |
 | --- | --- |
-| pull requests total | 168 |
+| pull requests total | 169 |
 | pull requests merged | 53 |
 | issues total | 1 |
 | issues open | 0 |
@@ -90,6 +90,7 @@ Generated from `MASTER_DATABASE.json` on 2026-11-28T16:53:18+00:00.
 
 | PR | Repository | State | Created | Merged |
 | --- | --- | --- | --- | --- |
+| [#3603 Import asyncio.windows_utils lazily so `import trio` does not pull in asyncio](https://github.com/python-trio/trio/pull/3603) | python-trio/trio | closed | 2026-11-28 | - |
 | [#267 chore(ci): enable Dependabot for pip and npm](https://github.com/Dpro-at/Tel-Agent/pull/267) | Dpro-at/Tel-Agent | closed | 2026-10-28 | 2026-11-25 |
 | [#268 deps: add upper bounds to remaining runtime dependencies](https://github.com/Dpro-at/Tel-Agent/pull/268) | Dpro-at/Tel-Agent | closed | 2026-10-28 | 2026-11-25 |
 | [#168 Retry a failed chunk download instead of ending the build](https://github.com/MysterionRise/pubchem-finder/pull/168) | MysterionRise/pubchem-finder | closed | 2026-11-11 | 2026-11-25 |

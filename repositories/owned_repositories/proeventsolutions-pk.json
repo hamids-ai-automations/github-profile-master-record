@@ -7,9 +7,9 @@
   "homepage": null,
   "created_at": "2026-11-17T10:59:48Z",
   "updated_at": "2026-11-20T01:21:12Z",
-  "pushed_at": "2026-11-28T10:43:38Z",
+  "pushed_at": "2026-11-28T22:29:55Z",
   "default_branch": "main",
-  "last_commit_at": "2026-11-28T10:43:32Z",
+  "last_commit_at": "2026-11-28T22:29:24Z",
   "visibility": "public",
   "is_private": false,
   "archived": false,
@@ -139,6 +139,6 @@
     "https://wa.me/923074647635`"
   ],
   "documentation_status": "documented",
-  "detail_refreshed_at": "2026-11-28T10:44:42+00:00",
-  "detail_source": "cached"
+  "detail_refreshed_at": "2026-11-28T22:48:00+00:00",
+  "detail_source": "api"
 }

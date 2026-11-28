@@ -6,14 +6,14 @@ Derived from repository language byte counts and dependency files.
 
 | Language | Bytes | Share | Repositories |
 | --- | --- | --- | --- |
-| Python | 306318280 | 69.76% | 84 |
-| TypeScript | 75064023 | 17.1% | 29 |
-| JavaScript | 14781219 | 3.37% | 44 |
-| HTML | 10693815 | 2.44% | 35 |
-| Go | 8598365 | 1.96% | 7 |
+| Python | 308093576 | 69.89% | 85 |
+| TypeScript | 75064023 | 17.03% | 29 |
+| JavaScript | 14781219 | 3.35% | 44 |
+| HTML | 10693815 | 2.43% | 35 |
+| Go | 8598365 | 1.95% | 7 |
 | PHP | 5011706 | 1.14% | 4 |
-| Vue | 4329562 | 0.99% | 3 |
-| Shell | 2916453 | 0.66% | 32 |
+| Vue | 4329562 | 0.98% | 3 |
+| Shell | 2922473 | 0.66% | 33 |
 | CSS | 2120788 | 0.48% | 28 |
 | MDX | 1922688 | 0.44% | 2 |
 | Swift | 1922018 | 0.44% | 1 |
@@ -25,7 +25,7 @@ Derived from repository language byte counts and dependency files.
 | Jupyter Notebook | 368086 | 0.08% | 3 |
 | Java | 295357 | 0.07% | 2 |
 | C# | 249794 | 0.06% | 2 |
-| PowerShell | 242188 | 0.06% | 6 |
+| PowerShell | 242188 | 0.05% | 6 |
 | Makefile | 188614 | 0.04% | 22 |
 | Dockerfile | 142244 | 0.03% | 41 |
 | Rust | 135876 | 0.03% | 2 |
@@ -50,6 +50,7 @@ Derived from repository language byte counts and dependency files.
 | Mako | 3397 | 0.0% | 4 |
 | WGSL | 1078 | 0.0% | 1 |
 | Tape | 663 | 0.0% | 1 |
+| Cython | 642 | 0.0% | 1 |
 | Procfile | 112 | 0.0% | 1 |
 | Rich Text Format | 110 | 0.0% | 1 |
 
@@ -57,7 +58,7 @@ Derived from repository language byte counts and dependency files.
 
 | Name | Repositories |
 | --- | --- |
-| pytest | 57 |
+| pytest | 58 |
 | FastAPI | 27 |
 | pandas | 26 |
 | MCP | 21 |

@@ -11,8 +11,8 @@
     ],
     "related_resources": [
       "hamids-ai-automations/marvis-portfolio",
-      "hamids-ai-automations/marvis-streamlit-dashboard",
       "hamids-ai-automations/github-profile-master-record",
+      "hamids-ai-automations/marvis-streamlit-dashboard",
       "hamids-ai-automations/agentshield-ai",
       "hamids-ai-automations/adwaste-intelligence",
       "hamids-ai-automations/ghl-servicepro-theme",
@@ -191,6 +191,42 @@
     "verified": null
   },
   {
+    "url": "https://proeventsolutions.pk",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/proeventsolutions-pk"
+    ],
+    "source": "README of hamids-ai-automations/proeventsolutions-pk",
+    "verified": null
+  },
+  {
+    "url": "https://wa.me/923074647635",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/proeventsolutions-pk"
+    ],
+    "source": "README of hamids-ai-automations/proeventsolutions-pk",
+    "verified": null
+  },
+  {
+    "url": "https://wa.me/923074647635`",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/proeventsolutions-pk"
+    ],
+    "source": "README of hamids-ai-automations/proeventsolutions-pk",
+    "verified": null
+  },
+  {
     "url": "http://localhost:3000",
     "type": "website",
     "relationships": [
@@ -204,56 +240,6 @@
       "hamids-ai-automations/markline"
     ],
     "source": "README of hamids-ai-automations/marvis-portfolio",
-    "verified": null
-  },
-  {
-    "url": "https://www.python.org/downloads",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/marvis-streamlit-dashboard",
-      "hamids-ai-automations/agentshield-ai",
-      "hamids-ai-automations/adwaste-intelligence",
-      "hamids-ai-automations/seo-doctor",
-      "hamids-ai-automations/meta-lead-quality-analyzer",
-      "hamids-ai-automations/conversion-tracking-doctor",
-      "hamids-ai-automations/ppc-waste-detector",
-      "hamids-ai-automations/ai-marketing-mix-copilot",
-      "hamids-ai-automations/openmed",
-      "hamids-ai-automations/sample-aws-genai-db-modernizer",
-      "hamids-ai-automations/algen-agent-runtime"
-    ],
-    "source": "README of hamids-ai-automations/marvis-streamlit-dashboard",
-    "verified": null
-  },
-  {
-    "url": "https://streamlit.io",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/marvis-streamlit-dashboard",
-      "hamids-ai-automations/agentshield-ai",
-      "hamids-ai-automations/adwaste-intelligence"
-    ],
-    "source": "README of hamids-ai-automations/marvis-streamlit-dashboard",
-    "verified": null
-  },
-  {
-    "url": "https://share.streamlit.io",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/marvis-streamlit-dashboard",
-      "hamids-ai-automations/agentshield-ai",
-      "hamids-ai-automations/adwaste-intelligence"
-    ],
-    "source": "README of hamids-ai-automations/marvis-streamlit-dashboard",
     "verified": null
   },
   {
@@ -475,39 +461,53 @@
     "verified": null
   },
   {
-    "url": "https://proeventsolutions.pk",
+    "url": "https://www.python.org/downloads",
     "type": "website",
     "relationships": [
       "repository_readme_link"
     ],
     "related_resources": [
-      "hamids-ai-automations/proeventsolutions-pk"
+      "hamids-ai-automations/marvis-streamlit-dashboard",
+      "hamids-ai-automations/agentshield-ai",
+      "hamids-ai-automations/adwaste-intelligence",
+      "hamids-ai-automations/seo-doctor",
+      "hamids-ai-automations/meta-lead-quality-analyzer",
+      "hamids-ai-automations/conversion-tracking-doctor",
+      "hamids-ai-automations/ppc-waste-detector",
+      "hamids-ai-automations/ai-marketing-mix-copilot",
+      "hamids-ai-automations/openmed",
+      "hamids-ai-automations/sample-aws-genai-db-modernizer",
+      "hamids-ai-automations/algen-agent-runtime"
     ],
-    "source": "README of hamids-ai-automations/proeventsolutions-pk",
+    "source": "README of hamids-ai-automations/marvis-streamlit-dashboard",
     "verified": null
   },
   {
-    "url": "https://wa.me/923074647635",
+    "url": "https://streamlit.io",
     "type": "website",
     "relationships": [
       "repository_readme_link"
     ],
     "related_resources": [
-      "hamids-ai-automations/proeventsolutions-pk"
+      "hamids-ai-automations/marvis-streamlit-dashboard",
+      "hamids-ai-automations/agentshield-ai",
+      "hamids-ai-automations/adwaste-intelligence"
     ],
-    "source": "README of hamids-ai-automations/proeventsolutions-pk",
+    "source": "README of hamids-ai-automations/marvis-streamlit-dashboard",
     "verified": null
   },
   {
-    "url": "https://wa.me/923074647635`",
+    "url": "https://share.streamlit.io",
     "type": "website",
     "relationships": [
       "repository_readme_link"
     ],
     "related_resources": [
-      "hamids-ai-automations/proeventsolutions-pk"
+      "hamids-ai-automations/marvis-streamlit-dashboard",
+      "hamids-ai-automations/agentshield-ai",
+      "hamids-ai-automations/adwaste-intelligence"
     ],
-    "source": "README of hamids-ai-automations/proeventsolutions-pk",
+    "source": "README of hamids-ai-automations/marvis-streamlit-dashboard",
     "verified": null
   },
   {
@@ -1283,6 +1283,272 @@
     "verified": null
   },
   {
+    "url": "https://trio.readthedocs.io",
+    "type": "live_site",
+    "relationships": [
+      "repository_homepage",
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio"
+    ],
+    "source": "repository hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
+    "url": "https://gitter.im/python-trio/general",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio"
+    ],
+    "source": "README of hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
+    "url": "https://trio.discourse.group",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio"
+    ],
+    "source": "README of hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
+    "url": "https://pypi.org/project/trio",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio"
+    ],
+    "source": "README of hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
+    "url": "https://anaconda.org/conda-forge/trio",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio"
+    ],
+    "source": "README of hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/python-trio/trio/9b0bec646a31e0d0f67b8b6ecc6939726faf3e17/logo/logo-with-background.svg",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio"
+    ],
+    "source": "README of hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
+    "url": "https://www.python.org/dev/peps/pep-0492",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio"
+    ],
+    "source": "README of hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
+    "url": "https://curio.readthedocs.io",
+    "type": "documentation",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio"
+    ],
+    "source": "README of hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
+    "url": "https://docs.python.org/3/library/asyncio.html",
+    "type": "documentation",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio",
+      "hamids-ai-automations/langchain-google-cloud-sql-pg-python"
+    ],
+    "source": "README of hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
+    "url": "https://twistedmatrix.com",
+    "type": "social",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio"
+    ],
+    "source": "README of hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
+    "url": "https://trio.readthedocs.io/en/stable/tutorial.html",
+    "type": "documentation",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio"
+    ],
+    "source": "README of hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
+    "url": "https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-example-tasks-intro",
+    "type": "documentation",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio"
+    ],
+    "source": "README of hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
+    "url": "https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-echo-client-example",
+    "type": "documentation",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio"
+    ],
+    "source": "README of hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
+    "url": "https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-echo-server-example",
+    "type": "documentation",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio"
+    ],
+    "source": "README of hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
+    "url": "https://vorpus.org/blog/notes-on-structured-concurrency-or-go-statement-considered-harmful",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio"
+    ],
+    "source": "README of hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=oLkfnc_UMcE",
+    "type": "video",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio"
+    ],
+    "source": "README of hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
+    "url": "https://doc.pypy.org/en/latest/faq.html#which-python-versions-does-pypy-implement",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio"
+    ],
+    "source": "README of hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
+    "url": "https://stackoverflow.com/questions/ask?tags=python+python-trio",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio"
+    ],
+    "source": "README of hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
+    "url": "https://trio.readthedocs.io/en/stable/contributing.html",
+    "type": "documentation",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio"
+    ],
+    "source": "README of hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
+    "url": "https://trio.discourse.group/c/structured-concurrency",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio"
+    ],
+    "source": "README of hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
+    "url": "https://trio.readthedocs.io/en/stable/design.html#user-level-api-principles",
+    "type": "documentation",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio"
+    ],
+    "source": "README of hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
+    "url": "https://trio.readthedocs.io/en/stable/code-of-conduct.html",
+    "type": "documentation",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/trio"
+    ],
+    "source": "README of hamids-ai-automations/trio",
+    "verified": null
+  },
+  {
     "url": "https://pypi.org/project/langchain-google-cloud-sql-pg",
     "type": "website",
     "relationships": [
@@ -1368,18 +1634,6 @@
   },
   {
     "url": "https://python.langchain.com/docs/concepts/async",
-    "type": "documentation",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/langchain-google-cloud-sql-pg-python"
-    ],
-    "source": "README of hamids-ai-automations/langchain-google-cloud-sql-pg-python",
-    "verified": null
-  },
-  {
-    "url": "https://docs.python.org/3/library/asyncio.html",
     "type": "documentation",
     "relationships": [
       "repository_readme_link"

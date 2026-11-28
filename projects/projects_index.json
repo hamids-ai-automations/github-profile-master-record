@@ -1,7 +1,18 @@
 {
   "generated_from": "MASTER_DATABASE.json",
-  "count": 103,
+  "count": 104,
   "projects": [
+    {
+      "name": "proeventsolutions-pk",
+      "full_name": "hamids-ai-automations/proeventsolutions-pk",
+      "url": "https://github.com/hamids-ai-automations/proeventsolutions-pk",
+      "documentation": "projects/individual_projects/proeventsolutions-pk.md",
+      "live_url": null,
+      "language": "HTML",
+      "stars": 0,
+      "status": "active",
+      "is_fork": false
+    },
     {
       "name": "marvis-portfolio",
       "full_name": "hamids-ai-automations/marvis-portfolio",
@@ -9,6 +20,17 @@
       "documentation": "projects/individual_projects/marvis-portfolio.md",
       "live_url": null,
       "language": "TypeScript",
+      "stars": 1,
+      "status": "active",
+      "is_fork": false
+    },
+    {
+      "name": "github-profile-master-record",
+      "full_name": "hamids-ai-automations/github-profile-master-record",
+      "url": "https://github.com/hamids-ai-automations/github-profile-master-record",
+      "documentation": "projects/individual_projects/github-profile-master-record.md",
+      "live_url": null,
+      "language": "Python",
       "stars": 1,
       "status": "active",
       "is_fork": false
@@ -31,28 +53,6 @@
       "documentation": "projects/individual_projects/marvis-streamlit-dashboard.md",
       "live_url": null,
       "language": "Python",
-      "stars": 0,
-      "status": "active",
-      "is_fork": false
-    },
-    {
-      "name": "github-profile-master-record",
-      "full_name": "hamids-ai-automations/github-profile-master-record",
-      "url": "https://github.com/hamids-ai-automations/github-profile-master-record",
-      "documentation": "projects/individual_projects/github-profile-master-record.md",
-      "live_url": null,
-      "language": "Python",
-      "stars": 1,
-      "status": "active",
-      "is_fork": false
-    },
-    {
-      "name": "proeventsolutions-pk",
-      "full_name": "hamids-ai-automations/proeventsolutions-pk",
-      "url": "https://github.com/hamids-ai-automations/proeventsolutions-pk",
-      "documentation": "projects/individual_projects/proeventsolutions-pk.md",
-      "live_url": null,
-      "language": "HTML",
       "stars": 0,
       "status": "active",
       "is_fork": false
@@ -485,6 +485,17 @@
       "stars": 1,
       "status": "active",
       "is_fork": false
+    },
+    {
+      "name": "trio",
+      "full_name": "hamids-ai-automations/trio",
+      "url": "https://github.com/hamids-ai-automations/trio",
+      "documentation": "projects/individual_projects/trio.md",
+      "live_url": "https://trio.readthedocs.io",
+      "language": "Python",
+      "stars": 0,
+      "status": "fork",
+      "is_fork": true
     },
     {
       "name": "langchain-google-cloud-sql-pg-python",

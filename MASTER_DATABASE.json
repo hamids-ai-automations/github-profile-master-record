@@ -2,7 +2,7 @@
   "metadata": {
     "schema_version": "1.0.0",
     "username": "hamids-ai-automations",
-    "generated_at": "2026-11-28T16:53:18+00:00",
+    "generated_at": "2026-11-28T22:48:19+00:00",
     "source": "GitHub REST API v3 + GraphQL API v4",
     "generator": "github-profile-master-record/automation/sync.py",
     "canonical": true,
@@ -11,9 +11,9 @@
     "run": {
       "mode": "incremental",
       "trigger": "automatic profile sync",
-      "api_requests": 359,
+      "api_requests": 362,
       "failed_requests": 0,
-      "duration_seconds": 36.1,
+      "duration_seconds": 41.4,
       "failures": [
         "packages unavailable: HTTP 422 for https://api.github.com/users/hamids-ai-automations/packages?package_type=pypi: {\"message\":\"The package_type parameter is invalid.\",\"documentation_url\":\"https://docs.github.com/rest/packages/packages#list-packages-for-a-user\",\"status\":\"422\"}"
       ]
@@ -33,7 +33,7 @@
       "twitter_username": null,
       "account_type": "User",
       "created_at": "2026-10-11T17:10:26Z",
-      "updated_at": "2026-11-27T03:47:19Z",
+      "updated_at": "2026-11-28T21:39:37Z",
       "is_hireable": true,
       "is_developer_program_member": false,
       "is_github_star": false,
@@ -59,16 +59,16 @@
       }
     },
     "statistics": {
-      "public_repos": 103,
+      "public_repos": 104,
       "public_gists": 0,
       "followers": 4,
       "following": 2,
-      "owned_repositories_graphql": 103,
+      "owned_repositories_graphql": 104,
       "starred_repositories": 25,
-      "total_contributions_last_year": 585,
+      "total_contributions_last_year": 586,
       "total_commit_contributions": 314,
       "total_issue_contributions": 1,
-      "total_pull_request_contributions": 168,
+      "total_pull_request_contributions": 169,
       "total_pull_request_review_contributions": 0,
       "repositories_with_contributed_commits": 65,
       "restricted_contributions": 0
@@ -167,16 +167,16 @@
         "hireable": true,
         "bio": "AI Automation Engineer | MCP servers, agent evals and permission-gated automation | Python. Building open-source agent tooling for real business systems.",
         "twitter_username": null,
-        "public_repos": 103,
+        "public_repos": 104,
         "public_gists": 0,
         "followers": 4,
         "following": 2,
         "created_at": "2026-10-11T17:10:26Z",
-        "updated_at": "2026-11-27T03:47:19Z",
+        "updated_at": "2026-11-28T21:39:37Z",
         "private_gists": 0,
-        "total_private_repos": 2,
-        "owned_private_repos": 2,
-        "disk_usage": 41267,
+        "total_private_repos": 3,
+        "owned_private_repos": 3,
+        "disk_usage": 41957,
         "collaborators": 0,
         "two_factor_authentication": true,
         "plan": {
@@ -197,7 +197,7 @@
         "twitterUsername": null,
         "avatarUrl": "https://avatars.githubusercontent.com/u/341071524?u=c6e24c53751fedf6dc6831f8c876ffff3ae3d308&v=4",
         "createdAt": "2026-10-11T17:10:26Z",
-        "updatedAt": "2026-11-27T03:47:19Z",
+        "updatedAt": "2026-11-28T21:39:37Z",
         "isHireable": true,
         "isDeveloperProgramMember": false,
         "isGitHubStar": false,
@@ -208,7 +208,7 @@
           "totalCount": 2
         },
         "repositories": {
-          "totalCount": 103
+          "totalCount": 104
         },
         "starredRepositories": {
           "totalCount": 25
@@ -304,12 +304,12 @@
         "contributionsCollection": {
           "totalCommitContributions": 314,
           "totalIssueContributions": 1,
-          "totalPullRequestContributions": 168,
+          "totalPullRequestContributions": 169,
           "totalPullRequestReviewContributions": 0,
           "totalRepositoriesWithContributedCommits": 65,
           "restrictedContributionsCount": 0,
           "contributionCalendar": {
-            "totalContributions": 585
+            "totalContributions": 586
           }
         }
       }
@@ -354,467 +354,9 @@
     ],
     "achievements_highlights": {},
     "achievements_source": "https://github.com/hamids-ai-automations?tab=achievements",
-    "last_synced": "2026-11-28T16:53:18+00:00"
+    "last_synced": "2026-11-28T22:48:19+00:00"
   },
   "repositories": [
-    {
-      "id": "R_kgDOV6509w",
-      "name": "marvis-portfolio",
-      "full_name": "hamids-ai-automations/marvis-portfolio",
-      "url": "https://github.com/hamids-ai-automations/marvis-portfolio",
-      "description": "Automated GitHub-driven portfolio for Muhammad Hamid — AI Automation Engineer. Static site generated from github-profile-master-record and deployed to Firebase Hosting.",
-      "homepage": null,
-      "created_at": "2026-11-25T01:04:26Z",
-      "updated_at": "2026-11-26T14:57:57Z",
-      "pushed_at": "2026-11-28T12:43:11Z",
-      "default_branch": "main",
-      "last_commit_at": "2026-11-28T12:43:10Z",
-      "visibility": "public",
-      "is_private": false,
-      "archived": false,
-      "fork": false,
-      "disabled": false,
-      "is_template": false,
-      "in_organization": false,
-      "license": null,
-      "license_name": null,
-      "language": "TypeScript",
-      "languages": {
-        "TypeScript": 374544,
-        "JavaScript": 12549,
-        "CSS": 6369
-      },
-      "language_total_size": 393462,
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "open_issues": 0,
-      "closed_issues": 0,
-      "open_pull_requests": 0,
-      "merged_pull_requests": 0,
-      "closed_pull_requests": 0,
-      "releases_count": 0,
-      "releases": [],
-      "tags_count": 0,
-      "branches_count": 1,
-      "discussions_count": 0,
-      "deployments_count": 30,
-      "environments_count": 1,
-      "packages_count": 0,
-      "has_issues": true,
-      "has_wiki": true,
-      "has_projects": true,
-      "has_discussions": false,
-      "topics": [],
-      "size_kb": 881,
-      "readme": {
-        "path": "README.md",
-        "html_url": "https://github.com/hamids-ai-automations/marvis-portfolio/blob/main/README.md",
-        "has_readme": true,
-        "length": 9842,
-        "excerpt": "# Marvis Portfolio — Muhammad Hamid\n\n> **AI Automation Engineer | Gemini Developer | AI Agent Builder | GoHighLevel Automation Developer**\n\n[![Deploy to Firebase Hosting](https://github.com/hamids-ai-automations/marvis-portfolio/actions/workflows/firebase-deploy.yml/badge.svg)](https://github.com/hamids-ai-automations/marvis-portfolio/actions/workflows/firebase-deploy.yml)\n[![CI](https://github.com/hamids-ai-automations/marvis-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/hamids-ai-automations/marvis-portfolio/actions/workflows/ci.yml)\n\n**Live site: <https://marvis.web.app>** — the personal portfolio of **Muhammad Hamid** (Lahore, Pakistan).\n\nThis repository is the single source of truth for the site: every push to `main` that changes site files runs the full quality gate (lint → typecheck → OG generation → static export → SEO/link validation) and, if the checks pass, deploys itself to Firebase Hosting and verifies the live URLs.\n\n> **Screenshots:** coming soon — binaries can't be committed from every environment; capture and add them to the README per [NEXT_STEPS.md](docs/NEXT_STEPS.md) #5.\n\n## What this is\n\nA **Next.js 16 static export** — no server runtime, no database, no client-side data fetching. The site presents 46 indexable URLs:\n\n- **10 service landing pages** — AI automation, AI agent development, Gemini development, LLM development, AI integration, MCP development, GoHighLevel automation, marketing technology, Python automation, AI security — each with benefits, use cases, process, evidence, FAQ, and structured data.\n- **19 project case pages** — real open-source repositories (98 public repos on [GitHub](https://github.com/hamids-ai-automations)), with facts curated from the GitHub API (frozen 2026-11-25). No invented clients, testimonials, or metrics.\n- **14 technical articles** — long-form, internally linked, funneling readers to the matching services.\n- Home, about, contact, privacy, terms — every existing URL from the previous site preserved, with all legacy 301 redirects kept.\n\n**Conversion is WhatsApp-only:** contextual CTAs throughout, plus a client-side project brief builder on the contact page that opens `wa.me` with a prefilled message. Nothing is stored, nothing is sent — enforced by CSP `form-action 'none'`.\n\n## Technology stack\n\n| Layer | Technology |\n| --- | --- |\n| Framework | Next.js 16 (App Router) + React 19, static export (`NEXT_OUTPUT=export`) |\n| Language | TypeScript |\n| Styling | Tailwind CSS 4 + shadcn/ui (Radix primitives) |\n| Animation | framer-motion |\n| Theming | next-themes (dark-first emerald-on-charcoal, light mode) |\n| Content | react-markdown, typed content model in `src/data/` |\n| Fonts | Space Grotesk / Inter / JetBrains Mono — self-hosted via `next/font` |\n| Icons | lucide-react |\n| Build/OG | sharp (rasterizes committed SVG → `og.png` 1200×630 + touch icon) |\n| Tooling | Bun (`bun.lock`), ESLint, `tsc` |\n| Hosting | Firebase Hosting — site `marvis`, project `my-1st-web-app-ef52d` (Spark plan) |\n\n## Features\n\n- **Every page is a landing page** — unique title, meta description, canonical URL, OG/Twitter cards, exactly one H1, WhatsApp CTA.\n- **Structured data** — JSON-LD: Person, WebSite, ProfilePage, BreadcrumbList, FAQPage, Service, BlogPosting, SoftwareSourceCode, ContactPage.\n- **Machine surface** — `sitemap.xml` and `robots.txt` generated from the same data as the pages, `llms.txt` for AI crawlers, manifest, custom 404.\n- **Enforced, not promised** — a dependency-free validation gate (`scripts/validate.mjs`) checks the built `out/`: metadata uniqueness, canonicals, single H1, OG tags, WhatsApp presence, internal link resolution, sitemap↔page match. Exit 1 blocks deploy.\n- **Fast by default** — fully static HTML, self-hosted fonts with `font-display: swap`, ~zero CLS.\n- **Secure headers** — strict CSP, nosniff, frame protection, referrer policy; no forms, no external scripts.\n\n## Page inventory (46 routes)\n\n| Section | Routes |\n| --- | --- |\n| Home | `/` |\n",
-        "full_content_path": null
-      },
-      "readme_full_content": null,
-      "tree": {
-        "truncated": false,
-        "total_files": 112,
-        "total_entries": 138,
-        "top_level_directories": [
-          ".github",
-          "data",
-          "docs",
-          "public",
-          "scripts",
-          "src"
-        ],
-        "important_files": [
-          ".firebaserc",
-          "firebase.json",
-          "package.json",
-          "tsconfig.json"
-        ],
-        "workflow_files": [
-          ".github/workflows/ci.yml",
-          ".github/workflows/firebase-deploy.yml",
-          ".github/workflows/live-check.yml",
-          ".github/workflows/sync-master-record.yml"
-        ],
-        "test_files_count": 0,
-        "ci_enabled": true
-      },
-      "contributors": {
-        "count": 2,
-        "anonymous_included": false
-      },
-      "technology": {
-        "frameworks": [
-          "Firebase",
-          "MCP",
-          "Next.js",
-          "React",
-          "Tailwind CSS"
-        ],
-        "dependencies": [
-          "@radix-ui/react-accordion",
-          "@radix-ui/react-dialog",
-          "@radix-ui/react-navigation-menu",
-          "@radix-ui/react-select",
-          "@tailwindcss/postcss",
-          "@types/react",
-          "@types/react-dom",
-          "bun-types",
-          "class-variance-authority",
-          "clsx",
-          "eslint",
-          "eslint-config-next",
-          "framer-motion",
-          "lucide-react",
-          "next",
-          "next-themes",
-          "react",
-          "react-dom",
-          "react-markdown",
-          "sharp",
-          "tailwind-merge",
-          "tailwindcss",
-          "tw-animate-css",
-          "typescript"
-        ],
-        "config_files": [
-          "package.json",
-          "firebase.json"
-        ]
-      },
-      "external_links": [
-        "https://marvis.web.app",
-        "http://localhost:3000",
-        "https://wa.me/923167417135"
-      ],
-      "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-28T16:53:04+00:00",
-      "detail_source": "api"
-    },
-    {
-      "id": "R_kgDOV_L7Tw",
-      "name": "marvis-commerce-os",
-      "full_name": "hamids-ai-automations/marvis-commerce-os",
-      "url": "https://github.com/hamids-ai-automations/marvis-commerce-os",
-      "description": "Marvis CommerceOS — AI-powered multi-vendor marketplace: reverse-engineering baseline and Phase 2 strategy",
-      "homepage": null,
-      "created_at": "2026-11-28T12:12:07Z",
-      "updated_at": "2026-11-28T12:14:20Z",
-      "pushed_at": "2026-11-28T12:12:25Z",
-      "default_branch": "master",
-      "last_commit_at": "2026-11-28T11:47:50Z",
-      "visibility": "public",
-      "is_private": false,
-      "archived": false,
-      "fork": false,
-      "disabled": false,
-      "is_template": false,
-      "in_organization": false,
-      "license": null,
-      "license_name": null,
-      "language": null,
-      "languages": {},
-      "language_total_size": 0,
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "open_issues": 0,
-      "closed_issues": 0,
-      "open_pull_requests": 0,
-      "merged_pull_requests": 0,
-      "closed_pull_requests": 0,
-      "releases_count": 0,
-      "releases": [],
-      "tags_count": 0,
-      "branches_count": 1,
-      "discussions_count": 0,
-      "deployments_count": 0,
-      "environments_count": 0,
-      "packages_count": 0,
-      "has_issues": true,
-      "has_wiki": true,
-      "has_projects": true,
-      "has_discussions": false,
-      "topics": [
-        "ai",
-        "architecture",
-        "ecommerce",
-        "laravel",
-        "marketplace",
-        "reverse-engineering"
-      ],
-      "size_kb": 104,
-      "readme": {
-        "path": null,
-        "html_url": null,
-        "has_readme": false,
-        "length": 0,
-        "excerpt": null,
-        "full_content_path": null
-      },
-      "readme_full_content": null,
-      "tree": {
-        "truncated": false,
-        "total_files": 14,
-        "total_entries": 18,
-        "top_level_directories": [
-          "docs"
-        ],
-        "important_files": [],
-        "workflow_files": [],
-        "test_files_count": 0,
-        "ci_enabled": false
-      },
-      "contributors": {
-        "count": 1,
-        "anonymous_included": false
-      },
-      "technology": {
-        "frameworks": [],
-        "dependencies": [],
-        "config_files": []
-      },
-      "external_links": [],
-      "documentation_status": "no_readme",
-      "detail_refreshed_at": "2026-11-28T16:53:04+00:00",
-      "detail_source": "api"
-    },
-    {
-      "id": "R_kgDOV_LhkA",
-      "name": "marvis-streamlit-dashboard",
-      "full_name": "hamids-ai-automations/marvis-streamlit-dashboard",
-      "url": "https://github.com/hamids-ai-automations/marvis-streamlit-dashboard",
-      "description": "MARVIS - GitHub Profile & Professional Work Intelligence Dashboard powered by github-profile-master-record",
-      "homepage": null,
-      "created_at": "2026-11-28T12:04:09Z",
-      "updated_at": "2026-11-28T12:10:10Z",
-      "pushed_at": "2026-11-28T12:10:06Z",
-      "default_branch": "main",
-      "last_commit_at": "2026-11-28T12:04:05Z",
-      "visibility": "public",
-      "is_private": false,
-      "archived": false,
-      "fork": false,
-      "disabled": false,
-      "is_template": false,
-      "in_organization": false,
-      "license": "MIT",
-      "license_name": "MIT License",
-      "language": "Python",
-      "languages": {
-        "Python": 256715
-      },
-      "language_total_size": 256715,
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "open_issues": 0,
-      "closed_issues": 0,
-      "open_pull_requests": 0,
-      "merged_pull_requests": 0,
-      "closed_pull_requests": 0,
-      "releases_count": 0,
-      "releases": [],
-      "tags_count": 0,
-      "branches_count": 1,
-      "discussions_count": 0,
-      "deployments_count": 0,
-      "environments_count": 0,
-      "packages_count": 0,
-      "has_issues": true,
-      "has_wiki": true,
-      "has_projects": true,
-      "has_discussions": false,
-      "topics": [],
-      "size_kb": 363,
-      "readme": {
-        "path": "README.md",
-        "html_url": "https://github.com/hamids-ai-automations/marvis-streamlit-dashboard/blob/main/README.md",
-        "has_readme": true,
-        "length": 8176,
-        "excerpt": "# MARVIS — GitHub Profile & Professional Work Intelligence Dashboard\n\n[![CI](https://github.com/hamids-ai-automations/marvis-streamlit-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/hamids-ai-automations/marvis-streamlit-dashboard/actions/workflows/ci.yml)\n[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)\n[![Streamlit 1.67+](https://img.shields.io/badge/streamlit-1.67%2B-FF4B4B.svg)](https://streamlit.io)\n[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)\n\n**MARVIS** is a read-only, live-synchronized Streamlit intelligence hub and public portfolio for **Muhammad Hamid** (`@hamids-ai-automations`), powered directly by the canonical GitHub master record repository [`hamids-ai-automations/github-profile-master-record`](https://github.com/hamids-ai-automations/github-profile-master-record).\n\n> **Public Portfolio:** [marvis.web.app](https://marvis.web.app/) · **GitHub:** [@hamids-ai-automations](https://github.com/hamids-ai-automations) · **WhatsApp:** [+92 316 7417135](https://wa.me/923167417135)\n\n---\n\n## What MARVIS Does\n\nInstead of maintaining a static, manually edited portfolio, MARVIS fetches, validates, normalizes, and visualizes Muhammad Hamid's canonical GitHub database (`MASTER_DATABASE.json`) and supplemental index documents in real time:\n\n1. **Executive Dashboard** — Live dynamically computed KPIs (total, owned, forked, archived repositories, live websites, contributions, commits, pull requests, releases), pinned flagships, language breakdown, and recently updated repositories.\n2. **Repository Explorer** — Searchable, filterable, sortable, paginated explorer across all 101+ repositories (zero omitted), with rich detail views and on-demand loading of individual `projects/individual_projects/<slug>.md` dossiers.\n3. **Project Portfolio & Case Studies** — Domain-organized portfolio (MCP Servers, AI Agents & LLM Automation, AI Security & DevSecOps, GoHighLevel & CRM, E-Commerce & Shopify, SEO & Search Intelligence, AdTech & Marketing Analytics, Websites & SaaS) with strictly factual case-study breakdowns.\n4. **Development Activity & Timeline** — Daily & monthly contribution trends, commit counts by repository, authored pull requests & issues, software releases, sync change logs, and explicit disclosure of historical gaps.\n5. **Skills & Technology Intelligence** — Clearly separates **profile-documented capabilities** (from GitHub Profile README) from **repository-inferred technologies** (languages, frameworks, dependencies, CI/test tooling).\n6. **Websites & External Work Directory** — Filterable directory of live sites, documentation, APIs, and business profiles linked back to owning repositories, with opt-in, SSRF-guarded reachability verification.\n7. **Achievements & Professional History** — Chronological milestones, releases, merged upstream PRs, and honest `unverified`/`unavailable` badge status tracking.\n8. **AI Career & Project Analyst** — Runs 100% deterministically without an API key (citation-backed queries, CV draft, monthly report, gap audit) and supports optional live synthesis via Google Gemini (`google-genai`, `gemini-3.8-flash`) configured via Streamlit Secrets.\n9. **Synchronization & Data Health Center** — Displays master commit SHA, dual timestamps (`source_synced_at` vs `app_fetched_at`), cache TTL, schema/URL audits, cross-document consistency checks, manual refresh trigger, and full JSON/CSV/Markdown/PDF export downloads.\n\n---\n\n## Architecture & Data Sources\n\n```\ngithub-profile-master-record (Read-Only Source of Truth)\n  ├── MASTER_DATABASE.json          (Canonical machine-readable DB)\n  ├── projects/projects_index.json  (Project docs & live URL mapping)\n  ├── repositories/repositories_index.json\n  ├── README.md, SYNC_STATUS.md, MASTER_PROFILE.md, AI_AGENT_CONTEXT.md\n  └── projects/individual_projects/<slug>.md (Fetched lazily on demand)\n          │\n          ▼ HTTPS GET (retries + timeout + @st.cache_dat",
-        "full_content_path": null
-      },
-      "readme_full_content": null,
-      "tree": {
-        "truncated": false,
-        "total_files": 58,
-        "total_entries": 69,
-        "top_level_directories": [
-          ".github",
-          ".streamlit",
-          "app_pages",
-          "assets",
-          "docs",
-          "src",
-          "tests"
-        ],
-        "important_files": [
-          "pyproject.toml",
-          "requirements.txt"
-        ],
-        "workflow_files": [
-          ".github/workflows/ci.yml"
-        ],
-        "test_files_count": 15,
-        "ci_enabled": true
-      },
-      "contributors": {
-        "count": 1,
-        "anonymous_included": false
-      },
-      "technology": {
-        "frameworks": [
-          "Streamlit",
-          "pandas",
-          "pytest",
-          "requests"
-        ],
-        "dependencies": [
-          "google-genai",
-          "pandas",
-          "pillow",
-          "pydantic",
-          "reportlab",
-          "requests",
-          "streamlit"
-        ],
-        "config_files": [
-          "requirements.txt",
-          "pyproject.toml"
-        ]
-      },
-      "external_links": [
-        "https://www.python.org/downloads/",
-        "https://streamlit.io",
-        "https://marvis.web.app/",
-        "https://wa.me/923167417135",
-        "https://share.streamlit.io/"
-      ],
-      "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-28T16:53:04+00:00",
-      "detail_source": "api"
-    },
-    {
-      "id": "R_kgDOV4S7nw",
-      "name": "github-profile-master-record",
-      "full_name": "hamids-ai-automations/github-profile-master-record",
-      "url": "https://github.com/hamids-ai-automations/github-profile-master-record",
-      "description": "Permanent, automatically synchronized master record of the hamids-ai-automations GitHub profile",
-      "homepage": null,
-      "created_at": "2026-11-23T05:13:38Z",
-      "updated_at": "2026-11-26T14:57:56Z",
-      "pushed_at": "2026-11-28T10:45:15Z",
-      "default_branch": "main",
-      "last_commit_at": "2026-11-28T10:45:14Z",
-      "visibility": "public",
-      "is_private": false,
-      "archived": false,
-      "fork": false,
-      "disabled": false,
-      "is_template": false,
-      "in_organization": false,
-      "license": null,
-      "license_name": null,
-      "language": "Python",
-      "languages": {
-        "Python": 145275
-      },
-      "language_total_size": 145275,
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "open_issues": 0,
-      "closed_issues": 0,
-      "open_pull_requests": 0,
-      "merged_pull_requests": 0,
-      "closed_pull_requests": 0,
-      "releases_count": 0,
-      "releases": [],
-      "tags_count": 0,
-      "branches_count": 1,
-      "discussions_count": 0,
-      "deployments_count": 0,
-      "environments_count": 0,
-      "packages_count": 0,
-      "has_issues": true,
-      "has_wiki": true,
-      "has_projects": true,
-      "has_discussions": false,
-      "topics": [],
-      "size_kb": 6189,
-      "readme": {
-        "path": "README.md",
-        "html_url": "https://github.com/hamids-ai-automations/github-profile-master-record/blob/main/README.md",
-        "has_readme": true,
-        "length": 9900,
-        "excerpt": "# Muhammad Hamid — GitHub Master Record\n\n> Single source of truth for the complete GitHub history of [@hamids-ai-automations](https://github.com/hamids-ai-automations). **Last synchronized:** 2026-11-28T10:45:13+00:00\n\nAI Automation Engineer | MCP servers, agent evals and permission-gated automation | Python. Building open-source agent tooling for real business systems.\n\n[![Automatic Profile Sync](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/automatic-profile-sync.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/automatic-profile-sync.yml) [![Validate Master Data](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/validate-master-data.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/validate-master-data.yml) [![Scheduled Full Sync](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/scheduled-full-sync.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/scheduled-full-sync.yml)\n\n## Profile overview\n\n| Metric | Value |\n| --- | --- |\n| Repositories (owned / forked) | 42 / 59 |\n| Projects documented | 101 |\n| Public gists | 0 |\n| Live websites | 67 |\n| Releases tracked | 7 |\n| External links | 801 |\n| Pull requests authored | 168 |\n| Issues authored | 1 |\n| Commits (last 12 months) | 313 |\n| Total contributions (last 12 months) | 584 |\n| Followers | 4 |\n\n## Main technologies\n\nPython (69.76%), TypeScript (17.11%), JavaScript (3.37%), HTML (2.42%), Go (1.96%), PHP (1.14%), Vue (0.99%), Shell (0.66%)\n\n## Important projects\n\n| Repository | Description | Language | Stars | Forks | Status | Last push |\n| --- | --- | --- | --- | --- | --- | --- |\n| [marvis-portfolio](https://github.com/hamids-ai-automations/marvis-portfolio) | Automated GitHub-driven portfolio for Muhammad Hamid — AI Automation Engineer. Static site generated from github-profile-master-record and deployed to Firebase Hosting. | TypeScript | 1 | 0 | active | 2026-11-28 |\n| [github-profile-master-record](https://github.com/hamids-ai-automations/github-profile-master-record) | Permanent, automatically synchronized master record of the hamids-ai-automations GitHub profile | Python | 1 | 0 | active | 2026-11-28 |\n| [servicenow-ultimate-mcp](https://github.com/hamids-ai-automations/servicenow-ultimate-mcp) | Enterprise operations console and reference control plane for the ServiceNow Ultimate MCP server - ITSM, CMDB, workflows, analytics and an LLM-powered natural-language query console. | TypeScript | 1 | 0 | active | 2026-11-24 |\n| [shopify-growth-mcp](https://github.com/hamids-ai-automations/shopify-growth-mcp) | Production-grade Shopify Growth MCP Server: 61 MCP tools for AI store operations, SEO audits, GEO readiness, deterministic analytics, inventory intelligence, feed quality and safe marketing workflows. Model Context Protocol for Claude, Cursor, VS Code, Codex. TypeScript, MIT. | TypeScript | 1 | 0 | active | 2026-11-23 |\n| [hamids-ai-automations](https://github.com/hamids-ai-automations/hamids-ai-automations) | AI Automation Engineer building open-source agentic systems: MCP servers, eval harnesses, Python automation and API integrations. Portfolio: marvis.web.app | - | 1 | 0 | active | 2026-11-22 |\n| [ghl-automation-engine](https://github.com/hamids-ai-automations/ghl-automation-engine) | Contract-first HighLevel (GoHighLevel) engine: honest pagination, single-flight OAuth refresh, PII-safe logging, signed webhook intake with replay protection, and an offline mock with fault injection. 83 tests, zero runtime dependencies. | Python | 1 | 0 | active | 2026-11-22 |\n| [restock-radar](https://github.com/hamids-ai-automations/restock-radar) | Shopify app for back-in-stock alerts and preorder recovery | JavaScript | 1 | 0 | active | 2026-11-21 |\n| [pinvault-pinterest-downloader](https://github.com/",
-        "full_content_path": null
-      },
-      "readme_full_content": null,
-      "tree": {
-        "truncated": false,
-        "total_files": 423,
-        "total_entries": 442,
-        "top_level_directories": [
-          ".github",
-          "achievements",
-          "automation",
-          "contributions",
-          "history",
-          "profile",
-          "projects",
-          "repositories",
-          "resources"
-        ],
-        "important_files": [
-          "automation/requirements.txt"
-        ],
-        "workflow_files": [
-          ".github/workflows/automatic-profile-sync.yml",
-          ".github/workflows/initial-data-collection.yml",
-          ".github/workflows/scheduled-full-sync.yml",
-          ".github/workflows/validate-master-data.yml"
-        ],
-        "test_files_count": 8,
-        "ci_enabled": true
-      },
-      "contributors": {
-        "count": 2,
-        "anonymous_included": false
-      },
-      "technology": {
-        "frameworks": [],
-        "dependencies": [],
-        "config_files": []
-      },
-      "external_links": [
-        "https://marvis.web.app",
-        "https://fb-ai-starter-kit.web.app",
-        "https://marvis.web.app/projects/firebase-ai-starter-kit",
-        "https://hamid-agentshield.streamlit.app",
-        "https://hamid-seo-intelligence-ai.streamlit.app",
-        "https://adwaste-intelligence.streamlit.app",
-        "https://adwaste-intelligence.streamlit.app`",
-        "https://agentshield-ai.streamlit.app`",
-        "https://hamid-resume.web.app",
-        "https://marvis.web.app**",
-        "https://marvis.web.app/projects/leadflow-sentinel",
-        "https://abouthamid.web.app",
-        "https://marvis.web.app/projects/gemini-agent-automation-toolkit",
-        "https://marvis.web.app/projects/gemini-agent-automation-toolkit.html**",
-        "https://musheabdulhakim.github.io/gohighlevel-php-sdk",
-        "https://api.github.com/users/hamids-ai-automations/packages?package_type=pypi",
-        "https://docs.github.com/rest/packages/packages#list-packages-for-a-user"
-      ],
-      "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-28T16:53:04+00:00",
-      "detail_source": "api"
-    },
     {
       "id": "R_kgDOVxlzHg",
       "name": "proeventsolutions-pk",
@@ -824,9 +366,9 @@
       "homepage": null,
       "created_at": "2026-11-17T10:59:48Z",
       "updated_at": "2026-11-20T01:21:12Z",
-      "pushed_at": "2026-11-28T10:43:38Z",
+      "pushed_at": "2026-11-28T22:29:55Z",
       "default_branch": "main",
-      "last_commit_at": "2026-11-28T10:43:32Z",
+      "last_commit_at": "2026-11-28T22:29:24Z",
       "visibility": "public",
       "is_private": false,
       "archived": false,
@@ -957,7 +499,465 @@
         "https://wa.me/923074647635`"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-28T10:44:42+00:00",
+      "detail_refreshed_at": "2026-11-28T22:48:00+00:00",
+      "detail_source": "api"
+    },
+    {
+      "id": "R_kgDOV6509w",
+      "name": "marvis-portfolio",
+      "full_name": "hamids-ai-automations/marvis-portfolio",
+      "url": "https://github.com/hamids-ai-automations/marvis-portfolio",
+      "description": "Automated GitHub-driven portfolio for Muhammad Hamid — AI Automation Engineer. Static site generated from github-profile-master-record and deployed to Firebase Hosting.",
+      "homepage": null,
+      "created_at": "2026-11-25T01:04:26Z",
+      "updated_at": "2026-11-26T14:57:57Z",
+      "pushed_at": "2026-11-28T16:53:33Z",
+      "default_branch": "main",
+      "last_commit_at": "2026-11-28T16:53:32Z",
+      "visibility": "public",
+      "is_private": false,
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "is_template": false,
+      "in_organization": false,
+      "license": null,
+      "license_name": null,
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 374544,
+        "JavaScript": 12549,
+        "CSS": 6369
+      },
+      "language_total_size": 393462,
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "closed_issues": 0,
+      "open_pull_requests": 0,
+      "merged_pull_requests": 0,
+      "closed_pull_requests": 0,
+      "releases_count": 0,
+      "releases": [],
+      "tags_count": 0,
+      "branches_count": 1,
+      "discussions_count": 0,
+      "deployments_count": 31,
+      "environments_count": 1,
+      "packages_count": 0,
+      "has_issues": true,
+      "has_wiki": true,
+      "has_projects": true,
+      "has_discussions": false,
+      "topics": [],
+      "size_kb": 883,
+      "readme": {
+        "path": "README.md",
+        "html_url": "https://github.com/hamids-ai-automations/marvis-portfolio/blob/main/README.md",
+        "has_readme": true,
+        "length": 9842,
+        "excerpt": "# Marvis Portfolio — Muhammad Hamid\n\n> **AI Automation Engineer | Gemini Developer | AI Agent Builder | GoHighLevel Automation Developer**\n\n[![Deploy to Firebase Hosting](https://github.com/hamids-ai-automations/marvis-portfolio/actions/workflows/firebase-deploy.yml/badge.svg)](https://github.com/hamids-ai-automations/marvis-portfolio/actions/workflows/firebase-deploy.yml)\n[![CI](https://github.com/hamids-ai-automations/marvis-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/hamids-ai-automations/marvis-portfolio/actions/workflows/ci.yml)\n\n**Live site: <https://marvis.web.app>** — the personal portfolio of **Muhammad Hamid** (Lahore, Pakistan).\n\nThis repository is the single source of truth for the site: every push to `main` that changes site files runs the full quality gate (lint → typecheck → OG generation → static export → SEO/link validation) and, if the checks pass, deploys itself to Firebase Hosting and verifies the live URLs.\n\n> **Screenshots:** coming soon — binaries can't be committed from every environment; capture and add them to the README per [NEXT_STEPS.md](docs/NEXT_STEPS.md) #5.\n\n## What this is\n\nA **Next.js 16 static export** — no server runtime, no database, no client-side data fetching. The site presents 46 indexable URLs:\n\n- **10 service landing pages** — AI automation, AI agent development, Gemini development, LLM development, AI integration, MCP development, GoHighLevel automation, marketing technology, Python automation, AI security — each with benefits, use cases, process, evidence, FAQ, and structured data.\n- **19 project case pages** — real open-source repositories (98 public repos on [GitHub](https://github.com/hamids-ai-automations)), with facts curated from the GitHub API (frozen 2026-11-25). No invented clients, testimonials, or metrics.\n- **14 technical articles** — long-form, internally linked, funneling readers to the matching services.\n- Home, about, contact, privacy, terms — every existing URL from the previous site preserved, with all legacy 301 redirects kept.\n\n**Conversion is WhatsApp-only:** contextual CTAs throughout, plus a client-side project brief builder on the contact page that opens `wa.me` with a prefilled message. Nothing is stored, nothing is sent — enforced by CSP `form-action 'none'`.\n\n## Technology stack\n\n| Layer | Technology |\n| --- | --- |\n| Framework | Next.js 16 (App Router) + React 19, static export (`NEXT_OUTPUT=export`) |\n| Language | TypeScript |\n| Styling | Tailwind CSS 4 + shadcn/ui (Radix primitives) |\n| Animation | framer-motion |\n| Theming | next-themes (dark-first emerald-on-charcoal, light mode) |\n| Content | react-markdown, typed content model in `src/data/` |\n| Fonts | Space Grotesk / Inter / JetBrains Mono — self-hosted via `next/font` |\n| Icons | lucide-react |\n| Build/OG | sharp (rasterizes committed SVG → `og.png` 1200×630 + touch icon) |\n| Tooling | Bun (`bun.lock`), ESLint, `tsc` |\n| Hosting | Firebase Hosting — site `marvis`, project `my-1st-web-app-ef52d` (Spark plan) |\n\n## Features\n\n- **Every page is a landing page** — unique title, meta description, canonical URL, OG/Twitter cards, exactly one H1, WhatsApp CTA.\n- **Structured data** — JSON-LD: Person, WebSite, ProfilePage, BreadcrumbList, FAQPage, Service, BlogPosting, SoftwareSourceCode, ContactPage.\n- **Machine surface** — `sitemap.xml` and `robots.txt` generated from the same data as the pages, `llms.txt` for AI crawlers, manifest, custom 404.\n- **Enforced, not promised** — a dependency-free validation gate (`scripts/validate.mjs`) checks the built `out/`: metadata uniqueness, canonicals, single H1, OG tags, WhatsApp presence, internal link resolution, sitemap↔page match. Exit 1 blocks deploy.\n- **Fast by default** — fully static HTML, self-hosted fonts with `font-display: swap`, ~zero CLS.\n- **Secure headers** — strict CSP, nosniff, frame protection, referrer policy; no forms, no external scripts.\n\n## Page inventory (46 routes)\n\n| Section | Routes |\n| --- | --- |\n| Home | `/` |\n",
+        "full_content_path": null
+      },
+      "readme_full_content": null,
+      "tree": {
+        "truncated": false,
+        "total_files": 112,
+        "total_entries": 138,
+        "top_level_directories": [
+          ".github",
+          "data",
+          "docs",
+          "public",
+          "scripts",
+          "src"
+        ],
+        "important_files": [
+          ".firebaserc",
+          "firebase.json",
+          "package.json",
+          "tsconfig.json"
+        ],
+        "workflow_files": [
+          ".github/workflows/ci.yml",
+          ".github/workflows/firebase-deploy.yml",
+          ".github/workflows/live-check.yml",
+          ".github/workflows/sync-master-record.yml"
+        ],
+        "test_files_count": 0,
+        "ci_enabled": true
+      },
+      "contributors": {
+        "count": 2,
+        "anonymous_included": false
+      },
+      "technology": {
+        "frameworks": [
+          "Firebase",
+          "MCP",
+          "Next.js",
+          "React",
+          "Tailwind CSS"
+        ],
+        "dependencies": [
+          "@radix-ui/react-accordion",
+          "@radix-ui/react-dialog",
+          "@radix-ui/react-navigation-menu",
+          "@radix-ui/react-select",
+          "@tailwindcss/postcss",
+          "@types/react",
+          "@types/react-dom",
+          "bun-types",
+          "class-variance-authority",
+          "clsx",
+          "eslint",
+          "eslint-config-next",
+          "framer-motion",
+          "lucide-react",
+          "next",
+          "next-themes",
+          "react",
+          "react-dom",
+          "react-markdown",
+          "sharp",
+          "tailwind-merge",
+          "tailwindcss",
+          "tw-animate-css",
+          "typescript"
+        ],
+        "config_files": [
+          "package.json",
+          "firebase.json"
+        ]
+      },
+      "external_links": [
+        "https://marvis.web.app",
+        "http://localhost:3000",
+        "https://wa.me/923167417135"
+      ],
+      "documentation_status": "documented",
+      "detail_refreshed_at": "2026-11-28T22:48:00+00:00",
+      "detail_source": "api"
+    },
+    {
+      "id": "R_kgDOV4S7nw",
+      "name": "github-profile-master-record",
+      "full_name": "hamids-ai-automations/github-profile-master-record",
+      "url": "https://github.com/hamids-ai-automations/github-profile-master-record",
+      "description": "Permanent, automatically synchronized master record of the hamids-ai-automations GitHub profile",
+      "homepage": null,
+      "created_at": "2026-11-23T05:13:38Z",
+      "updated_at": "2026-11-26T14:57:56Z",
+      "pushed_at": "2026-11-28T16:53:20Z",
+      "default_branch": "main",
+      "last_commit_at": "2026-11-28T16:53:19Z",
+      "visibility": "public",
+      "is_private": false,
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "is_template": false,
+      "in_organization": false,
+      "license": null,
+      "license_name": null,
+      "language": "Python",
+      "languages": {
+        "Python": 145275
+      },
+      "language_total_size": 145275,
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "closed_issues": 0,
+      "open_pull_requests": 0,
+      "merged_pull_requests": 0,
+      "closed_pull_requests": 0,
+      "releases_count": 0,
+      "releases": [],
+      "tags_count": 0,
+      "branches_count": 1,
+      "discussions_count": 0,
+      "deployments_count": 0,
+      "environments_count": 0,
+      "packages_count": 0,
+      "has_issues": true,
+      "has_wiki": true,
+      "has_projects": true,
+      "has_discussions": false,
+      "topics": [],
+      "size_kb": 6877,
+      "readme": {
+        "path": "README.md",
+        "html_url": "https://github.com/hamids-ai-automations/github-profile-master-record/blob/main/README.md",
+        "has_readme": true,
+        "length": 10092,
+        "excerpt": "# Muhammad Hamid — GitHub Master Record\n\n> Single source of truth for the complete GitHub history of [@hamids-ai-automations](https://github.com/hamids-ai-automations). **Last synchronized:** 2026-11-28T16:53:18+00:00\n\nAI Automation Engineer | MCP servers, agent evals and permission-gated automation | Python. Building open-source agent tooling for real business systems.\n\n[![Automatic Profile Sync](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/automatic-profile-sync.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/automatic-profile-sync.yml) [![Validate Master Data](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/validate-master-data.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/validate-master-data.yml) [![Scheduled Full Sync](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/scheduled-full-sync.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/scheduled-full-sync.yml)\n\n## Profile overview\n\n| Metric | Value |\n| --- | --- |\n| Repositories (owned / forked) | 44 / 59 |\n| Projects documented | 103 |\n| Public gists | 0 |\n| Live websites | 67 |\n| Releases tracked | 7 |\n| External links | 801 |\n| Pull requests authored | 168 |\n| Issues authored | 1 |\n| Commits (last 12 months) | 314 |\n| Total contributions (last 12 months) | 585 |\n| Followers | 4 |\n\n## Main technologies\n\nPython (69.76%), TypeScript (17.1%), JavaScript (3.37%), HTML (2.44%), Go (1.96%), PHP (1.14%), Vue (0.99%), Shell (0.66%)\n\n## Important projects\n\n| Repository | Description | Language | Stars | Forks | Status | Last push |\n| --- | --- | --- | --- | --- | --- | --- |\n| [marvis-portfolio](https://github.com/hamids-ai-automations/marvis-portfolio) | Automated GitHub-driven portfolio for Muhammad Hamid — AI Automation Engineer. Static site generated from github-profile-master-record and deployed to Firebase Hosting. | TypeScript | 1 | 0 | active | 2026-11-28 |\n| [github-profile-master-record](https://github.com/hamids-ai-automations/github-profile-master-record) | Permanent, automatically synchronized master record of the hamids-ai-automations GitHub profile | Python | 1 | 0 | active | 2026-11-28 |\n| [servicenow-ultimate-mcp](https://github.com/hamids-ai-automations/servicenow-ultimate-mcp) | Enterprise operations console and reference control plane for the ServiceNow Ultimate MCP server - ITSM, CMDB, workflows, analytics and an LLM-powered natural-language query console. | TypeScript | 1 | 0 | active | 2026-11-24 |\n| [shopify-growth-mcp](https://github.com/hamids-ai-automations/shopify-growth-mcp) | Production-grade Shopify Growth MCP Server: 61 MCP tools for AI store operations, SEO audits, GEO readiness, deterministic analytics, inventory intelligence, feed quality and safe marketing workflows. Model Context Protocol for Claude, Cursor, VS Code, Codex. TypeScript, MIT. | TypeScript | 1 | 0 | active | 2026-11-23 |\n| [hamids-ai-automations](https://github.com/hamids-ai-automations/hamids-ai-automations) | AI Automation Engineer building open-source agentic systems: MCP servers, eval harnesses, Python automation and API integrations. Portfolio: marvis.web.app | - | 1 | 0 | active | 2026-11-22 |\n| [ghl-automation-engine](https://github.com/hamids-ai-automations/ghl-automation-engine) | Contract-first HighLevel (GoHighLevel) engine: honest pagination, single-flight OAuth refresh, PII-safe logging, signed webhook intake with replay protection, and an offline mock with fault injection. 83 tests, zero runtime dependencies. | Python | 1 | 0 | active | 2026-11-22 |\n| [restock-radar](https://github.com/hamids-ai-automations/restock-radar) | Shopify app for back-in-stock alerts and preorder recovery | JavaScript | 1 | 0 | active | 2026-11-21 |\n| [pinvault-pinterest-downloader](https://github.com/h",
+        "full_content_path": null
+      },
+      "readme_full_content": null,
+      "tree": {
+        "truncated": false,
+        "total_files": 431,
+        "total_entries": 450,
+        "top_level_directories": [
+          ".github",
+          "achievements",
+          "automation",
+          "contributions",
+          "history",
+          "profile",
+          "projects",
+          "repositories",
+          "resources"
+        ],
+        "important_files": [
+          "automation/requirements.txt"
+        ],
+        "workflow_files": [
+          ".github/workflows/automatic-profile-sync.yml",
+          ".github/workflows/initial-data-collection.yml",
+          ".github/workflows/scheduled-full-sync.yml",
+          ".github/workflows/validate-master-data.yml"
+        ],
+        "test_files_count": 8,
+        "ci_enabled": true
+      },
+      "contributors": {
+        "count": 2,
+        "anonymous_included": false
+      },
+      "technology": {
+        "frameworks": [],
+        "dependencies": [],
+        "config_files": []
+      },
+      "external_links": [
+        "https://marvis.web.app",
+        "https://fb-ai-starter-kit.web.app",
+        "https://marvis.web.app/projects/firebase-ai-starter-kit",
+        "https://hamid-agentshield.streamlit.app",
+        "https://hamid-seo-intelligence-ai.streamlit.app",
+        "https://adwaste-intelligence.streamlit.app",
+        "https://adwaste-intelligence.streamlit.app`",
+        "https://agentshield-ai.streamlit.app`",
+        "https://hamid-resume.web.app",
+        "https://marvis.web.app**",
+        "https://marvis.web.app/projects/leadflow-sentinel",
+        "https://abouthamid.web.app",
+        "https://marvis.web.app/projects/gemini-agent-automation-toolkit",
+        "https://marvis.web.app/projects/gemini-agent-automation-toolkit.html**",
+        "https://musheabdulhakim.github.io/gohighlevel-php-sdk",
+        "https://api.github.com/users/hamids-ai-automations/packages?package_type=pypi",
+        "https://docs.github.com/rest/packages/packages#list-packages-for-a-user"
+      ],
+      "documentation_status": "documented",
+      "detail_refreshed_at": "2026-11-28T22:48:01+00:00",
+      "detail_source": "api"
+    },
+    {
+      "id": "R_kgDOV_L7Tw",
+      "name": "marvis-commerce-os",
+      "full_name": "hamids-ai-automations/marvis-commerce-os",
+      "url": "https://github.com/hamids-ai-automations/marvis-commerce-os",
+      "description": "Marvis CommerceOS — AI-powered multi-vendor marketplace: reverse-engineering baseline and Phase 2 strategy",
+      "homepage": null,
+      "created_at": "2026-11-28T12:12:07Z",
+      "updated_at": "2026-11-28T12:14:20Z",
+      "pushed_at": "2026-11-28T12:12:25Z",
+      "default_branch": "master",
+      "last_commit_at": "2026-11-28T11:47:50Z",
+      "visibility": "public",
+      "is_private": false,
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "is_template": false,
+      "in_organization": false,
+      "license": null,
+      "license_name": null,
+      "language": null,
+      "languages": {},
+      "language_total_size": 0,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "closed_issues": 0,
+      "open_pull_requests": 0,
+      "merged_pull_requests": 0,
+      "closed_pull_requests": 0,
+      "releases_count": 0,
+      "releases": [],
+      "tags_count": 0,
+      "branches_count": 1,
+      "discussions_count": 0,
+      "deployments_count": 0,
+      "environments_count": 0,
+      "packages_count": 0,
+      "has_issues": true,
+      "has_wiki": true,
+      "has_projects": true,
+      "has_discussions": false,
+      "topics": [
+        "ai",
+        "architecture",
+        "ecommerce",
+        "laravel",
+        "marketplace",
+        "reverse-engineering"
+      ],
+      "size_kb": 104,
+      "readme": {
+        "path": null,
+        "html_url": null,
+        "has_readme": false,
+        "length": 0,
+        "excerpt": null,
+        "full_content_path": null
+      },
+      "readme_full_content": null,
+      "tree": {
+        "truncated": false,
+        "total_files": 14,
+        "total_entries": 18,
+        "top_level_directories": [
+          "docs"
+        ],
+        "important_files": [],
+        "workflow_files": [],
+        "test_files_count": 0,
+        "ci_enabled": false
+      },
+      "contributors": {
+        "count": 1,
+        "anonymous_included": false
+      },
+      "technology": {
+        "frameworks": [],
+        "dependencies": [],
+        "config_files": []
+      },
+      "external_links": [],
+      "documentation_status": "no_readme",
+      "detail_refreshed_at": "2026-11-28T16:53:04+00:00",
+      "detail_source": "cached"
+    },
+    {
+      "id": "R_kgDOV_LhkA",
+      "name": "marvis-streamlit-dashboard",
+      "full_name": "hamids-ai-automations/marvis-streamlit-dashboard",
+      "url": "https://github.com/hamids-ai-automations/marvis-streamlit-dashboard",
+      "description": "MARVIS - GitHub Profile & Professional Work Intelligence Dashboard powered by github-profile-master-record",
+      "homepage": null,
+      "created_at": "2026-11-28T12:04:09Z",
+      "updated_at": "2026-11-28T12:10:10Z",
+      "pushed_at": "2026-11-28T12:10:06Z",
+      "default_branch": "main",
+      "last_commit_at": "2026-11-28T12:04:05Z",
+      "visibility": "public",
+      "is_private": false,
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "is_template": false,
+      "in_organization": false,
+      "license": "MIT",
+      "license_name": "MIT License",
+      "language": "Python",
+      "languages": {
+        "Python": 256715
+      },
+      "language_total_size": 256715,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "closed_issues": 0,
+      "open_pull_requests": 0,
+      "merged_pull_requests": 0,
+      "closed_pull_requests": 0,
+      "releases_count": 0,
+      "releases": [],
+      "tags_count": 0,
+      "branches_count": 1,
+      "discussions_count": 0,
+      "deployments_count": 0,
+      "environments_count": 0,
+      "packages_count": 0,
+      "has_issues": true,
+      "has_wiki": true,
+      "has_projects": true,
+      "has_discussions": false,
+      "topics": [],
+      "size_kb": 363,
+      "readme": {
+        "path": "README.md",
+        "html_url": "https://github.com/hamids-ai-automations/marvis-streamlit-dashboard/blob/main/README.md",
+        "has_readme": true,
+        "length": 8176,
+        "excerpt": "# MARVIS — GitHub Profile & Professional Work Intelligence Dashboard\n\n[![CI](https://github.com/hamids-ai-automations/marvis-streamlit-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/hamids-ai-automations/marvis-streamlit-dashboard/actions/workflows/ci.yml)\n[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)\n[![Streamlit 1.67+](https://img.shields.io/badge/streamlit-1.67%2B-FF4B4B.svg)](https://streamlit.io)\n[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)\n\n**MARVIS** is a read-only, live-synchronized Streamlit intelligence hub and public portfolio for **Muhammad Hamid** (`@hamids-ai-automations`), powered directly by the canonical GitHub master record repository [`hamids-ai-automations/github-profile-master-record`](https://github.com/hamids-ai-automations/github-profile-master-record).\n\n> **Public Portfolio:** [marvis.web.app](https://marvis.web.app/) · **GitHub:** [@hamids-ai-automations](https://github.com/hamids-ai-automations) · **WhatsApp:** [+92 316 7417135](https://wa.me/923167417135)\n\n---\n\n## What MARVIS Does\n\nInstead of maintaining a static, manually edited portfolio, MARVIS fetches, validates, normalizes, and visualizes Muhammad Hamid's canonical GitHub database (`MASTER_DATABASE.json`) and supplemental index documents in real time:\n\n1. **Executive Dashboard** — Live dynamically computed KPIs (total, owned, forked, archived repositories, live websites, contributions, commits, pull requests, releases), pinned flagships, language breakdown, and recently updated repositories.\n2. **Repository Explorer** — Searchable, filterable, sortable, paginated explorer across all 101+ repositories (zero omitted), with rich detail views and on-demand loading of individual `projects/individual_projects/<slug>.md` dossiers.\n3. **Project Portfolio & Case Studies** — Domain-organized portfolio (MCP Servers, AI Agents & LLM Automation, AI Security & DevSecOps, GoHighLevel & CRM, E-Commerce & Shopify, SEO & Search Intelligence, AdTech & Marketing Analytics, Websites & SaaS) with strictly factual case-study breakdowns.\n4. **Development Activity & Timeline** — Daily & monthly contribution trends, commit counts by repository, authored pull requests & issues, software releases, sync change logs, and explicit disclosure of historical gaps.\n5. **Skills & Technology Intelligence** — Clearly separates **profile-documented capabilities** (from GitHub Profile README) from **repository-inferred technologies** (languages, frameworks, dependencies, CI/test tooling).\n6. **Websites & External Work Directory** — Filterable directory of live sites, documentation, APIs, and business profiles linked back to owning repositories, with opt-in, SSRF-guarded reachability verification.\n7. **Achievements & Professional History** — Chronological milestones, releases, merged upstream PRs, and honest `unverified`/`unavailable` badge status tracking.\n8. **AI Career & Project Analyst** — Runs 100% deterministically without an API key (citation-backed queries, CV draft, monthly report, gap audit) and supports optional live synthesis via Google Gemini (`google-genai`, `gemini-3.8-flash`) configured via Streamlit Secrets.\n9. **Synchronization & Data Health Center** — Displays master commit SHA, dual timestamps (`source_synced_at` vs `app_fetched_at`), cache TTL, schema/URL audits, cross-document consistency checks, manual refresh trigger, and full JSON/CSV/Markdown/PDF export downloads.\n\n---\n\n## Architecture & Data Sources\n\n```\ngithub-profile-master-record (Read-Only Source of Truth)\n  ├── MASTER_DATABASE.json          (Canonical machine-readable DB)\n  ├── projects/projects_index.json  (Project docs & live URL mapping)\n  ├── repositories/repositories_index.json\n  ├── README.md, SYNC_STATUS.md, MASTER_PROFILE.md, AI_AGENT_CONTEXT.md\n  └── projects/individual_projects/<slug>.md (Fetched lazily on demand)\n          │\n          ▼ HTTPS GET (retries + timeout + @st.cache_dat",
+        "full_content_path": null
+      },
+      "readme_full_content": null,
+      "tree": {
+        "truncated": false,
+        "total_files": 58,
+        "total_entries": 69,
+        "top_level_directories": [
+          ".github",
+          ".streamlit",
+          "app_pages",
+          "assets",
+          "docs",
+          "src",
+          "tests"
+        ],
+        "important_files": [
+          "pyproject.toml",
+          "requirements.txt"
+        ],
+        "workflow_files": [
+          ".github/workflows/ci.yml"
+        ],
+        "test_files_count": 15,
+        "ci_enabled": true
+      },
+      "contributors": {
+        "count": 1,
+        "anonymous_included": false
+      },
+      "technology": {
+        "frameworks": [
+          "Streamlit",
+          "pandas",
+          "pytest",
+          "requests"
+        ],
+        "dependencies": [
+          "google-genai",
+          "pandas",
+          "pillow",
+          "pydantic",
+          "reportlab",
+          "requests",
+          "streamlit"
+        ],
+        "config_files": [
+          "requirements.txt",
+          "pyproject.toml"
+        ]
+      },
+      "external_links": [
+        "https://www.python.org/downloads/",
+        "https://streamlit.io",
+        "https://marvis.web.app/",
+        "https://wa.me/923167417135",
+        "https://share.streamlit.io/"
+      ],
+      "documentation_status": "documented",
+      "detail_refreshed_at": "2026-11-28T16:53:04+00:00",
       "detail_source": "cached"
     },
     {
@@ -5837,6 +5837,133 @@
       "documentation_status": "documented",
       "detail_refreshed_at": "2026-11-28T10:45:01+00:00",
       "detail_source": "cached"
+    },
+    {
+      "id": "R_kgDOV_qYOA",
+      "name": "trio",
+      "full_name": "hamids-ai-automations/trio",
+      "url": "https://github.com/hamids-ai-automations/trio",
+      "description": "Trio – a friendly Python library for async concurrency and I/O",
+      "homepage": "https://trio.readthedocs.io",
+      "created_at": "2026-11-28T22:05:20Z",
+      "updated_at": "2026-11-28T22:05:20Z",
+      "pushed_at": "2026-11-28T22:17:01Z",
+      "default_branch": "main",
+      "last_commit_at": "2026-11-24T00:03:07Z",
+      "visibility": "public",
+      "is_private": false,
+      "archived": false,
+      "fork": true,
+      "disabled": false,
+      "is_template": false,
+      "in_organization": false,
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "language": "Python",
+      "languages": {
+        "Python": 1775296,
+        "Shell": 6020,
+        "Cython": 642
+      },
+      "language_total_size": 1781958,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "closed_issues": 0,
+      "open_pull_requests": 0,
+      "merged_pull_requests": 0,
+      "closed_pull_requests": 0,
+      "releases_count": 0,
+      "releases": [],
+      "tags_count": 44,
+      "branches_count": 9,
+      "discussions_count": 0,
+      "deployments_count": 0,
+      "environments_count": 0,
+      "packages_count": 0,
+      "has_issues": false,
+      "has_wiki": true,
+      "has_projects": true,
+      "has_discussions": false,
+      "topics": [],
+      "size_kb": 10285,
+      "readme": {
+        "path": "README.rst",
+        "html_url": "https://github.com/hamids-ai-automations/trio/blob/main/README.rst",
+        "has_readme": true,
+        "length": 6802,
+        "excerpt": ".. image:: https://img.shields.io/badge/chat-join%20now-blue.svg\n   :target: https://gitter.im/python-trio/general\n   :alt: Join chatroom\n\n.. image:: https://img.shields.io/badge/forum-join%20now-blue.svg\n   :target: https://trio.discourse.group\n   :alt: Join forum\n\n.. image:: https://img.shields.io/badge/docs-read%20now-blue.svg\n   :target: https://trio.readthedocs.io\n   :alt: Documentation\n\n.. image:: https://img.shields.io/pypi/v/trio.svg\n   :target: https://pypi.org/project/trio\n   :alt: Latest PyPi version\n\n.. image:: https://img.shields.io/conda/vn/conda-forge/trio.svg\n   :target: https://anaconda.org/conda-forge/trio\n   :alt: Latest conda-forge version\n\n.. image:: https://codecov.io/gh/python-trio/trio/branch/main/graph/badge.svg\n   :target: https://codecov.io/gh/python-trio/trio\n   :alt: Test coverage\n\nTrio – a friendly Python library for async concurrency and I/O\n==============================================================\n\n.. image:: https://raw.githubusercontent.com/python-trio/trio/9b0bec646a31e0d0f67b8b6ecc6939726faf3e17/logo/logo-with-background.svg\n   :width: 200px\n   :align: right\n\nThe Trio project aims to produce a production-quality,\n`permissively licensed\n<https://github.com/python-trio/trio/blob/main/LICENSE>`__,\nasync/await-native I/O library for Python. Like all async libraries,\nits main purpose is to help you write programs that do **multiple\nthings at the same time** with **parallelized I/O**. A web spider that\nwants to fetch lots of pages in parallel, a web server that needs to\njuggle lots of downloads and websocket connections simultaneously, a\nprocess supervisor monitoring multiple subprocesses... that sort of\nthing. Compared to other libraries, Trio attempts to distinguish\nitself with an obsessive focus on **usability** and\n**correctness**. Concurrency is complicated; we try to make it *easy*\nto get things *right*.\n\nTrio was built from the ground up to take advantage of the `latest\nPython features <https://www.python.org/dev/peps/pep-0492/>`__, and\ndraws inspiration from `many sources\n<https://github.com/python-trio/trio/wiki/Reading-list>`__, in\nparticular Dave Beazley's `Curio <https://curio.readthedocs.io/>`__.\nThe resulting design is radically simpler than older competitors like\n`asyncio <https://docs.python.org/3/library/asyncio.html>`__ and\n`Twisted <https://twistedmatrix.com/>`__, yet just as capable. Trio is\nthe Python I/O library I always wanted; I find it makes building\nI/O-oriented programs easier, less error-prone, and just plain more\nfun. `Perhaps you'll find the same\n<https://github.com/python-trio/trio/wiki/Testimonials>`__.\n\nTrio is a mature and well-tested project: the overall design is solid,\nand the existing features are fully documented and widely used in\nproduction. While we occasionally make minor interface adjustments,\nbreaking changes are rare. We encourage you to use Trio with confidence,\nbut if you rely on long-term API stability, consider `subscribing to\nissue #1 <https://github.com/python-trio/trio/issues/1>`__ for advance\nnotice of any compatibility updates.\n\n\nWhere to next?\n--------------\n\n**I want to try it out!** Awesome! We have a `friendly tutorial\n<https://trio.readthedocs.io/en/stable/tutorial.html>`__ to get you\nstarted; no prior experience with async coding is required.\n\n**Ugh, I don't want to read all that – show me some code!** If you're\nimpatient, then here's a `simple concurrency example\n<https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-example-tasks-intro>`__,\nan `echo client\n<https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-echo-client-example>`__,\nand an `echo server\n<https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-echo-server-example>`__.\n\n**How does Trio make programs easier to read and reason about than\ncompeting approaches?** Trio is based on a new way of thinking that we\ncall \"structured concurrency\". The best theoretical introduction is\nthe article `Notes on structured concurrency, or: Go statement\nconsidered h",
+        "full_content_path": null
+      },
+      "readme_full_content": null,
+      "tree": {
+        "truncated": false,
+        "total_files": 232,
+        "total_entries": 257,
+        "top_level_directories": [
+          ".builds",
+          ".github",
+          "docs",
+          "logo",
+          "newsfragments",
+          "src",
+          "tests"
+        ],
+        "important_files": [
+          "pyproject.toml"
+        ],
+        "workflow_files": [
+          ".github/workflows/autodeps.yml",
+          ".github/workflows/check-newsfragment.yml",
+          ".github/workflows/ci.yml",
+          ".github/workflows/release.yml"
+        ],
+        "test_files_count": 85,
+        "ci_enabled": true
+      },
+      "contributors": {
+        "count": 167,
+        "anonymous_included": false
+      },
+      "technology": {
+        "frameworks": [
+          "pytest"
+        ],
+        "dependencies": [],
+        "config_files": [
+          "pyproject.toml"
+        ]
+      },
+      "external_links": [
+        "https://gitter.im/python-trio/general",
+        "https://trio.discourse.group",
+        "https://trio.readthedocs.io",
+        "https://pypi.org/project/trio",
+        "https://anaconda.org/conda-forge/trio",
+        "https://codecov.io/gh/python-trio/trio/branch/main/graph/badge.svg",
+        "https://codecov.io/gh/python-trio/trio",
+        "https://raw.githubusercontent.com/python-trio/trio/9b0bec646a31e0d0f67b8b6ecc6939726faf3e17/logo/logo-with-background.svg",
+        "https://www.python.org/dev/peps/pep-0492/",
+        "https://curio.readthedocs.io/",
+        "https://docs.python.org/3/library/asyncio.html",
+        "https://twistedmatrix.com/",
+        "https://trio.readthedocs.io/en/stable/tutorial.html",
+        "https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-example-tasks-intro",
+        "https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-echo-client-example",
+        "https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-echo-server-example",
+        "https://vorpus.org/blog/notes-on-structured-concurrency-or-go-statement-considered-harmful/",
+        "https://www.youtube.com/watch?v=oLkfnc_UMcE",
+        "https://doc.pypy.org/en/latest/faq.html#which-python-versions-does-pypy-implement",
+        "https://stackoverflow.com/questions/ask?tags=python+python-trio",
+        "https://trio.readthedocs.io/en/stable/contributing.html",
+        "https://trio.discourse.group/c/structured-concurrency",
+        "https://trio.readthedocs.io/en/stable/design.html#user-level-api-principles",
+        "https://trio.readthedocs.io/en/stable/code-of-conduct.html"
+      ],
+      "documentation_status": "documented",
+      "detail_refreshed_at": "2026-11-28T22:48:00+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV3vOhA",
@@ -14143,9 +14270,23 @@
   ],
   "projects": [
     {
+      "name": "proeventsolutions-pk",
+      "full_name": "hamids-ai-automations/proeventsolutions-pk",
+      "url": "https://github.com/hamids-ai-automations/proeventsolutions-pk",
+      "documentation": null,
+      "status": "active"
+    },
+    {
       "name": "marvis-portfolio",
       "full_name": "hamids-ai-automations/marvis-portfolio",
       "url": "https://github.com/hamids-ai-automations/marvis-portfolio",
+      "documentation": null,
+      "status": "active"
+    },
+    {
+      "name": "github-profile-master-record",
+      "full_name": "hamids-ai-automations/github-profile-master-record",
+      "url": "https://github.com/hamids-ai-automations/github-profile-master-record",
       "documentation": null,
       "status": "active"
     },
@@ -14160,20 +14301,6 @@
       "name": "marvis-streamlit-dashboard",
       "full_name": "hamids-ai-automations/marvis-streamlit-dashboard",
       "url": "https://github.com/hamids-ai-automations/marvis-streamlit-dashboard",
-      "documentation": null,
-      "status": "active"
-    },
-    {
-      "name": "github-profile-master-record",
-      "full_name": "hamids-ai-automations/github-profile-master-record",
-      "url": "https://github.com/hamids-ai-automations/github-profile-master-record",
-      "documentation": null,
-      "status": "active"
-    },
-    {
-      "name": "proeventsolutions-pk",
-      "full_name": "hamids-ai-automations/proeventsolutions-pk",
-      "url": "https://github.com/hamids-ai-automations/proeventsolutions-pk",
       "documentation": null,
       "status": "active"
     },
@@ -14449,6 +14576,13 @@
       "url": "https://github.com/hamids-ai-automations/ai-marketing-mix-copilot",
       "documentation": null,
       "status": "active"
+    },
+    {
+      "name": "trio",
+      "full_name": "hamids-ai-automations/trio",
+      "url": "https://github.com/hamids-ai-automations/trio",
+      "documentation": null,
+      "status": "fork"
     },
     {
       "name": "langchain-google-cloud-sql-pg-python",
@@ -14865,6 +14999,22 @@
     }
   ],
   "contributions": [
+    {
+      "id": 6671804905,
+      "number": 3603,
+      "title": "Import asyncio.windows_utils lazily so `import trio` does not pull in asyncio",
+      "state": "closed",
+      "url": "https://github.com/python-trio/trio/pull/3603",
+      "created_at": "2026-11-28T22:17:46Z",
+      "updated_at": "2026-11-28T22:28:44Z",
+      "closed_at": "2026-11-28T22:25:01Z",
+      "merged_at": null,
+      "repository": "python-trio/trio",
+      "author": "hamids-ai-automations",
+      "merged": false,
+      "pull_request_or_issue": "pull_request",
+      "relationship": "authored"
+    },
     {
       "id": 6077825394,
       "number": 267,
@@ -17574,7 +17724,7 @@
     }
   ],
   "contribution_summary": {
-    "pull_requests_total": 168,
+    "pull_requests_total": 169,
     "pull_requests_merged": 53,
     "issues_total": 1,
     "issues_open": 0,
@@ -17598,8 +17748,8 @@
   },
   "commits": {
     "window": {
-      "from": "2025-11-28T16:53:11Z",
-      "to": "2026-11-28T16:53:11Z"
+      "from": "2025-11-28T22:48:09Z",
+      "to": "2026-11-28T22:48:09Z"
     },
     "total_commits": 314,
     "total_contributions": 585,
@@ -17937,7 +18087,7 @@
       },
       {
         "date": "2026-10-12",
-        "count": 80
+        "count": 79
       },
       {
         "date": "2026-10-14",
@@ -18085,7 +18235,7 @@
       },
       {
         "date": "2026-11-28",
-        "count": 3
+        "count": 4
       }
     ]
   },
@@ -18545,7 +18695,7 @@
         "description": "A unified API for orchestrating and provisioning compute capacity. Define what you need in a template, request it, track it and return it through a CLI, REST API, MCP server or native SDKs.",
         "owner": "finos",
         "is_fork": false,
-        "stars": 21,
+        "stars": 22,
         "language": "Python",
         "commits": 2,
         "pull_requests": 4,
@@ -18657,7 +18807,7 @@
         "description": "AI phone assistant | open-source ",
         "owner": "Dpro-at",
         "is_fork": false,
-        "stars": 1097,
+        "stars": 1096,
         "language": "Python",
         "commits": 2,
         "pull_requests": 2,
@@ -18713,7 +18863,7 @@
         "description": "Python & Command-line tool to gather text and metadata on the Web: Crawling, scraping, extraction, output as CSV, JSON, HTML, MD, TXT, XML",
         "owner": "adbar",
         "is_fork": false,
-        "stars": 7249,
+        "stars": 7251,
         "language": "Python",
         "commits": 1,
         "pull_requests": 2,
@@ -18727,7 +18877,7 @@
         "description": "Python Client for Supabase. Query Postgres from Flask, Django, FastAPI. Python user authentication, security policies, edge functions, file storage, and realtime data streaming.",
         "owner": "supabase",
         "is_fork": false,
-        "stars": 2642,
+        "stars": 2643,
         "language": "Python",
         "commits": 1,
         "pull_requests": 1,
@@ -18741,7 +18891,7 @@
         "description": "Beautiful Open-Source Form Builder",
         "owner": "OpnForm",
         "is_fork": false,
-        "stars": 4042,
+        "stars": 4040,
         "language": "PHP",
         "commits": 1,
         "pull_requests": 2,
@@ -18881,7 +19031,7 @@
         "description": "Dex lets your agent build your analytics.",
         "owner": "exmergo",
         "is_fork": false,
-        "stars": 151,
+        "stars": 153,
         "language": "Python",
         "commits": 1,
         "pull_requests": 1,
@@ -19395,8 +19545,8 @@
       }
     ],
     "window": {
-      "from": "2025-11-28T16:53:12Z",
-      "to": "2026-11-28T16:53:12Z"
+      "from": "2025-11-28T22:48:10Z",
+      "to": "2026-11-28T22:48:10Z"
     }
   },
   "external_links": [
@@ -19412,8 +19562,8 @@
       ],
       "related_resources": [
         "hamids-ai-automations/marvis-portfolio",
-        "hamids-ai-automations/marvis-streamlit-dashboard",
         "hamids-ai-automations/github-profile-master-record",
+        "hamids-ai-automations/marvis-streamlit-dashboard",
         "hamids-ai-automations/agentshield-ai",
         "hamids-ai-automations/adwaste-intelligence",
         "hamids-ai-automations/ghl-servicepro-theme",
@@ -19592,6 +19742,42 @@
       "verified": null
     },
     {
+      "url": "https://proeventsolutions.pk",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/proeventsolutions-pk"
+      ],
+      "source": "README of hamids-ai-automations/proeventsolutions-pk",
+      "verified": null
+    },
+    {
+      "url": "https://wa.me/923074647635",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/proeventsolutions-pk"
+      ],
+      "source": "README of hamids-ai-automations/proeventsolutions-pk",
+      "verified": null
+    },
+    {
+      "url": "https://wa.me/923074647635`",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/proeventsolutions-pk"
+      ],
+      "source": "README of hamids-ai-automations/proeventsolutions-pk",
+      "verified": null
+    },
+    {
       "url": "http://localhost:3000",
       "type": "website",
       "relationships": [
@@ -19605,56 +19791,6 @@
         "hamids-ai-automations/markline"
       ],
       "source": "README of hamids-ai-automations/marvis-portfolio",
-      "verified": null
-    },
-    {
-      "url": "https://www.python.org/downloads",
-      "type": "website",
-      "relationships": [
-        "repository_readme_link"
-      ],
-      "related_resources": [
-        "hamids-ai-automations/marvis-streamlit-dashboard",
-        "hamids-ai-automations/agentshield-ai",
-        "hamids-ai-automations/adwaste-intelligence",
-        "hamids-ai-automations/seo-doctor",
-        "hamids-ai-automations/meta-lead-quality-analyzer",
-        "hamids-ai-automations/conversion-tracking-doctor",
-        "hamids-ai-automations/ppc-waste-detector",
-        "hamids-ai-automations/ai-marketing-mix-copilot",
-        "hamids-ai-automations/openmed",
-        "hamids-ai-automations/sample-aws-genai-db-modernizer",
-        "hamids-ai-automations/algen-agent-runtime"
-      ],
-      "source": "README of hamids-ai-automations/marvis-streamlit-dashboard",
-      "verified": null
-    },
-    {
-      "url": "https://streamlit.io",
-      "type": "website",
-      "relationships": [
-        "repository_readme_link"
-      ],
-      "related_resources": [
-        "hamids-ai-automations/marvis-streamlit-dashboard",
-        "hamids-ai-automations/agentshield-ai",
-        "hamids-ai-automations/adwaste-intelligence"
-      ],
-      "source": "README of hamids-ai-automations/marvis-streamlit-dashboard",
-      "verified": null
-    },
-    {
-      "url": "https://share.streamlit.io",
-      "type": "website",
-      "relationships": [
-        "repository_readme_link"
-      ],
-      "related_resources": [
-        "hamids-ai-automations/marvis-streamlit-dashboard",
-        "hamids-ai-automations/agentshield-ai",
-        "hamids-ai-automations/adwaste-intelligence"
-      ],
-      "source": "README of hamids-ai-automations/marvis-streamlit-dashboard",
       "verified": null
     },
     {
@@ -19876,39 +20012,53 @@
       "verified": null
     },
     {
-      "url": "https://proeventsolutions.pk",
+      "url": "https://www.python.org/downloads",
       "type": "website",
       "relationships": [
         "repository_readme_link"
       ],
       "related_resources": [
-        "hamids-ai-automations/proeventsolutions-pk"
+        "hamids-ai-automations/marvis-streamlit-dashboard",
+        "hamids-ai-automations/agentshield-ai",
+        "hamids-ai-automations/adwaste-intelligence",
+        "hamids-ai-automations/seo-doctor",
+        "hamids-ai-automations/meta-lead-quality-analyzer",
+        "hamids-ai-automations/conversion-tracking-doctor",
+        "hamids-ai-automations/ppc-waste-detector",
+        "hamids-ai-automations/ai-marketing-mix-copilot",
+        "hamids-ai-automations/openmed",
+        "hamids-ai-automations/sample-aws-genai-db-modernizer",
+        "hamids-ai-automations/algen-agent-runtime"
       ],
-      "source": "README of hamids-ai-automations/proeventsolutions-pk",
+      "source": "README of hamids-ai-automations/marvis-streamlit-dashboard",
       "verified": null
     },
     {
-      "url": "https://wa.me/923074647635",
+      "url": "https://streamlit.io",
       "type": "website",
       "relationships": [
         "repository_readme_link"
       ],
       "related_resources": [
-        "hamids-ai-automations/proeventsolutions-pk"
+        "hamids-ai-automations/marvis-streamlit-dashboard",
+        "hamids-ai-automations/agentshield-ai",
+        "hamids-ai-automations/adwaste-intelligence"
       ],
-      "source": "README of hamids-ai-automations/proeventsolutions-pk",
+      "source": "README of hamids-ai-automations/marvis-streamlit-dashboard",
       "verified": null
     },
     {
-      "url": "https://wa.me/923074647635`",
+      "url": "https://share.streamlit.io",
       "type": "website",
       "relationships": [
         "repository_readme_link"
       ],
       "related_resources": [
-        "hamids-ai-automations/proeventsolutions-pk"
+        "hamids-ai-automations/marvis-streamlit-dashboard",
+        "hamids-ai-automations/agentshield-ai",
+        "hamids-ai-automations/adwaste-intelligence"
       ],
-      "source": "README of hamids-ai-automations/proeventsolutions-pk",
+      "source": "README of hamids-ai-automations/marvis-streamlit-dashboard",
       "verified": null
     },
     {
@@ -20684,6 +20834,272 @@
       "verified": null
     },
     {
+      "url": "https://trio.readthedocs.io",
+      "type": "live_site",
+      "relationships": [
+        "repository_homepage",
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio"
+      ],
+      "source": "repository hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
+      "url": "https://gitter.im/python-trio/general",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio"
+      ],
+      "source": "README of hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
+      "url": "https://trio.discourse.group",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio"
+      ],
+      "source": "README of hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
+      "url": "https://pypi.org/project/trio",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio"
+      ],
+      "source": "README of hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
+      "url": "https://anaconda.org/conda-forge/trio",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio"
+      ],
+      "source": "README of hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/python-trio/trio/9b0bec646a31e0d0f67b8b6ecc6939726faf3e17/logo/logo-with-background.svg",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio"
+      ],
+      "source": "README of hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
+      "url": "https://www.python.org/dev/peps/pep-0492",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio"
+      ],
+      "source": "README of hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
+      "url": "https://curio.readthedocs.io",
+      "type": "documentation",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio"
+      ],
+      "source": "README of hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
+      "url": "https://docs.python.org/3/library/asyncio.html",
+      "type": "documentation",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio",
+        "hamids-ai-automations/langchain-google-cloud-sql-pg-python"
+      ],
+      "source": "README of hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
+      "url": "https://twistedmatrix.com",
+      "type": "social",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio"
+      ],
+      "source": "README of hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
+      "url": "https://trio.readthedocs.io/en/stable/tutorial.html",
+      "type": "documentation",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio"
+      ],
+      "source": "README of hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
+      "url": "https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-example-tasks-intro",
+      "type": "documentation",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio"
+      ],
+      "source": "README of hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
+      "url": "https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-echo-client-example",
+      "type": "documentation",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio"
+      ],
+      "source": "README of hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
+      "url": "https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-echo-server-example",
+      "type": "documentation",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio"
+      ],
+      "source": "README of hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
+      "url": "https://vorpus.org/blog/notes-on-structured-concurrency-or-go-statement-considered-harmful",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio"
+      ],
+      "source": "README of hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=oLkfnc_UMcE",
+      "type": "video",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio"
+      ],
+      "source": "README of hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
+      "url": "https://doc.pypy.org/en/latest/faq.html#which-python-versions-does-pypy-implement",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio"
+      ],
+      "source": "README of hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
+      "url": "https://stackoverflow.com/questions/ask?tags=python+python-trio",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio"
+      ],
+      "source": "README of hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
+      "url": "https://trio.readthedocs.io/en/stable/contributing.html",
+      "type": "documentation",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio"
+      ],
+      "source": "README of hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
+      "url": "https://trio.discourse.group/c/structured-concurrency",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio"
+      ],
+      "source": "README of hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
+      "url": "https://trio.readthedocs.io/en/stable/design.html#user-level-api-principles",
+      "type": "documentation",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio"
+      ],
+      "source": "README of hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
+      "url": "https://trio.readthedocs.io/en/stable/code-of-conduct.html",
+      "type": "documentation",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/trio"
+      ],
+      "source": "README of hamids-ai-automations/trio",
+      "verified": null
+    },
+    {
       "url": "https://pypi.org/project/langchain-google-cloud-sql-pg",
       "type": "website",
       "relationships": [
@@ -20769,18 +21185,6 @@
     },
     {
       "url": "https://python.langchain.com/docs/concepts/async",
-      "type": "documentation",
-      "relationships": [
-        "repository_readme_link"
-      ],
-      "related_resources": [
-        "hamids-ai-automations/langchain-google-cloud-sql-pg-python"
-      ],
-      "source": "README of hamids-ai-automations/langchain-google-cloud-sql-pg-python",
-      "verified": null
-    },
-    {
-      "url": "https://docs.python.org/3/library/asyncio.html",
       "type": "documentation",
       "relationships": [
         "repository_readme_link"
@@ -29271,36 +29675,36 @@
     {
       "name": "Python",
       "category": "language",
-      "total_bytes": 306318280,
-      "percentage": 69.76,
-      "repository_count": 84
+      "total_bytes": 308093576,
+      "percentage": 69.89,
+      "repository_count": 85
     },
     {
       "name": "TypeScript",
       "category": "language",
       "total_bytes": 75064023,
-      "percentage": 17.1,
+      "percentage": 17.03,
       "repository_count": 29
     },
     {
       "name": "JavaScript",
       "category": "language",
       "total_bytes": 14781219,
-      "percentage": 3.37,
+      "percentage": 3.35,
       "repository_count": 44
     },
     {
       "name": "HTML",
       "category": "language",
       "total_bytes": 10693815,
-      "percentage": 2.44,
+      "percentage": 2.43,
       "repository_count": 35
     },
     {
       "name": "Go",
       "category": "language",
       "total_bytes": 8598365,
-      "percentage": 1.96,
+      "percentage": 1.95,
       "repository_count": 7
     },
     {
@@ -29314,15 +29718,15 @@
       "name": "Vue",
       "category": "language",
       "total_bytes": 4329562,
-      "percentage": 0.99,
+      "percentage": 0.98,
       "repository_count": 3
     },
     {
       "name": "Shell",
       "category": "language",
-      "total_bytes": 2916453,
+      "total_bytes": 2922473,
       "percentage": 0.66,
-      "repository_count": 32
+      "repository_count": 33
     },
     {
       "name": "CSS",
@@ -29405,7 +29809,7 @@
       "name": "PowerShell",
       "category": "language",
       "total_bytes": 242188,
-      "percentage": 0.06,
+      "percentage": 0.05,
       "repository_count": 6
     },
     {
@@ -29577,6 +29981,13 @@
       "repository_count": 1
     },
     {
+      "name": "Cython",
+      "category": "language",
+      "total_bytes": 642,
+      "percentage": 0.0,
+      "repository_count": 1
+    },
+    {
       "name": "Procfile",
       "category": "language",
       "total_bytes": 112,
@@ -29595,7 +30006,7 @@
       "category": "framework",
       "total_bytes": null,
       "percentage": null,
-      "repository_count": 57,
+      "repository_count": 58,
       "repositories": [
         "Gulliver",
         "Tel-Agent",
@@ -31082,16 +31493,108 @@
         }
       },
       "detected_at": "2026-11-28T16:53:18+00:00"
+    },
+    {
+      "type": "repository_updated",
+      "resource": "hamids-ai-automations/proeventsolutions-pk",
+      "url": "https://github.com/hamids-ai-automations/proeventsolutions-pk",
+      "summary": "hamids-ai-automations/proeventsolutions-pk updated: pushed_at",
+      "fields": {
+        "pushed_at": {
+          "old": "2026-11-28T10:43:38Z",
+          "new": "2026-11-28T22:29:55Z"
+        }
+      },
+      "detected_at": "2026-11-28T22:48:19+00:00"
+    },
+    {
+      "type": "repository_updated",
+      "resource": "hamids-ai-automations/marvis-portfolio",
+      "url": "https://github.com/hamids-ai-automations/marvis-portfolio",
+      "summary": "hamids-ai-automations/marvis-portfolio updated: pushed_at",
+      "fields": {
+        "pushed_at": {
+          "old": "2026-11-28T12:43:11Z",
+          "new": "2026-11-28T16:53:33Z"
+        }
+      },
+      "detected_at": "2026-11-28T22:48:19+00:00"
+    },
+    {
+      "type": "repository_updated",
+      "resource": "hamids-ai-automations/github-profile-master-record",
+      "url": "https://github.com/hamids-ai-automations/github-profile-master-record",
+      "summary": "hamids-ai-automations/github-profile-master-record updated: pushed_at, readme",
+      "fields": {
+        "pushed_at": {
+          "old": "2026-11-28T10:45:15Z",
+          "new": "2026-11-28T16:53:20Z"
+        },
+        "readme": {
+          "old": 9900,
+          "new": 10092
+        }
+      },
+      "detected_at": "2026-11-28T22:48:19+00:00"
+    },
+    {
+      "type": "repository_added",
+      "resource": "hamids-ai-automations/trio",
+      "url": "https://github.com/hamids-ai-automations/trio",
+      "summary": "New repository discovered: hamids-ai-automations/trio",
+      "fields": {},
+      "detected_at": "2026-11-28T22:48:19+00:00"
+    },
+    {
+      "type": "external_links_added",
+      "resource": "external_links",
+      "summary": "21 new external link(s) discovered.",
+      "fields": {
+        "added": [
+          "https://anaconda.org/conda-forge/trio",
+          "https://curio.readthedocs.io",
+          "https://doc.pypy.org/en/latest/faq.html#which-python-versions-does-pypy-implement",
+          "https://gitter.im/python-trio/general",
+          "https://pypi.org/project/trio",
+          "https://raw.githubusercontent.com/python-trio/trio/9b0bec646a31e0d0f67b8b6ecc6939726faf3e17/logo/logo-with-background.svg",
+          "https://stackoverflow.com/questions/ask?tags=python+python-trio",
+          "https://trio.discourse.group",
+          "https://trio.discourse.group/c/structured-concurrency",
+          "https://trio.readthedocs.io",
+          "https://trio.readthedocs.io/en/stable/code-of-conduct.html",
+          "https://trio.readthedocs.io/en/stable/contributing.html",
+          "https://trio.readthedocs.io/en/stable/design.html#user-level-api-principles",
+          "https://trio.readthedocs.io/en/stable/tutorial.html",
+          "https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-echo-client-example",
+          "https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-echo-server-example",
+          "https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-example-tasks-intro",
+          "https://twistedmatrix.com",
+          "https://vorpus.org/blog/notes-on-structured-concurrency-or-go-statement-considered-harmful",
+          "https://www.python.org/dev/peps/pep-0492"
+        ]
+      },
+      "detected_at": "2026-11-28T22:48:19+00:00"
+    },
+    {
+      "type": "contributions_updated",
+      "resource": "contributions",
+      "summary": "1 new pull request / issue record(s) detected.",
+      "fields": {
+        "added": [
+          "6671804905"
+        ]
+      },
+      "detected_at": "2026-11-28T22:48:19+00:00"
     }
   ],
   "data_quality": {
-    "total_repositories_discovered": 103,
-    "total_repositories_documented": 101,
-    "documentation_coverage_percent": 98.06,
+    "total_repositories_discovered": 104,
+    "total_repositories_documented": 102,
+    "documentation_coverage_percent": 98.08,
     "repositories_without_description": 7,
-    "total_projects": 103,
-    "total_contributions": 169,
-    "total_external_links": 801,
+    "total_projects": 104,
+    "total_contributions": 170,
+    "total_external_links": 822,
     "total_gists": 0,
     "total_releases": 7,
     "total_packages": 0,
@@ -31109,6 +31612,6 @@
     ],
     "validation_errors": 0,
     "validation_warnings": 2,
-    "last_validated": "2026-11-28T16:53:18+00:00"
+    "last_validated": "2026-11-28T22:48:19+00:00"
   }
 }

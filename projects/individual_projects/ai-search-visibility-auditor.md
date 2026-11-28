@@ -93,8 +93,8 @@ Active — last push 2026-10-17
 
 ## Related projects
 
-- hamids-ai-automations/marvis-streamlit-dashboard
 - hamids-ai-automations/github-profile-master-record
+- hamids-ai-automations/marvis-streamlit-dashboard
 - hamids-ai-automations/agentshield-ai
 - hamids-ai-automations/seo-intelligence-ai
 - hamids-ai-automations/adwaste-intelligence

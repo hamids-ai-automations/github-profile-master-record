@@ -1,6 +1,6 @@
 # External Links & Live Sites
 
-801 links discovered, each mapped to the resource it belongs to.
+822 links discovered, each mapped to the resource it belongs to.
 
 | URL | Type | Relationships | Related resource |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | https://cloud.google.com/sql/docs | documentation | repository_readme_link | hamids-ai-automations/langchain-google-cloud-sql-pg-python |
 | https://code.claude.com/docs/en/agent-sdk/overview | documentation | repository_readme_link | hamids-ai-automations/bite |
 | https://community.finos.org/docs/governance/Software-Projects/stages/incubating | documentation | repository_readme_link | hamids-ai-automations/open-resource-broker |
+| https://curio.readthedocs.io | documentation | repository_readme_link | hamids-ai-automations/trio |
 | https://date-fns.org/docs/Getting-Started | documentation | repository_readme_link | hamids-ai-automations/date-fns |
 | https://day.js.org/docs/en/i18n/i18n | documentation | repository_readme_link | hamids-ai-automations/dayjs |
 | https://day.js.org/docs/en/installation/installation | documentation | repository_readme_link | hamids-ai-automations/dayjs |
@@ -100,7 +101,7 @@
 | https://docs.proteanhq.com/community/quality | documentation | repository_readme_link | hamids-ai-automations/protean |
 | https://docs.proteanhq.com/reference/versioning-policy | documentation | repository_readme_link | hamids-ai-automations/protean |
 | https://docs.pydantic.dev | documentation | repository_readme_link | hamids-ai-automations/ai-marketing-shared |
-| https://docs.python.org/3/library/asyncio.html | documentation | repository_readme_link | hamids-ai-automations/langchain-google-cloud-sql-pg-python |
+| https://docs.python.org/3/library/asyncio.html | documentation | repository_readme_link | hamids-ai-automations/trio, hamids-ai-automations/langchain-google-cloud-sql-pg-python |
 | https://docs.python.org/3/library/venv.html | documentation | repository_readme_link | hamids-ai-automations/langchain-google-cloud-sql-pg-python |
 | https://docs.trustflow.xyz | documentation | repository_readme_link | hamids-ai-automations/trustflow-backend |
 | https://example.com/api/docs-feedback | documentation | repository_readme_link | hamids-ai-automations/markline |
@@ -199,6 +200,13 @@
 | https://trafilatura.readthedocs.io/en/latest/usage-python.html | documentation | repository_readme_link | hamids-ai-automations/trafilatura |
 | https://trafilatura.readthedocs.io/en/latest/usage-r.html | documentation | repository_readme_link | hamids-ai-automations/trafilatura |
 | https://trafilatura.readthedocs.io/en/latest/used-by.html | documentation | repository_readme_link | hamids-ai-automations/trafilatura |
+| https://trio.readthedocs.io/en/stable/code-of-conduct.html | documentation | repository_readme_link | hamids-ai-automations/trio |
+| https://trio.readthedocs.io/en/stable/contributing.html | documentation | repository_readme_link | hamids-ai-automations/trio |
+| https://trio.readthedocs.io/en/stable/design.html#user-level-api-principles | documentation | repository_readme_link | hamids-ai-automations/trio |
+| https://trio.readthedocs.io/en/stable/tutorial.html | documentation | repository_readme_link | hamids-ai-automations/trio |
+| https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-echo-client-example | documentation | repository_readme_link | hamids-ai-automations/trio |
+| https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-echo-server-example | documentation | repository_readme_link | hamids-ai-automations/trio |
+| https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-example-tasks-intro | documentation | repository_readme_link | hamids-ai-automations/trio |
 | https://tsoa-community.github.io/docs | documentation | repository_readme_link | hamids-ai-automations/tsoa |
 | https://tsoa-community.github.io/docs/getting-started | documentation | repository_readme_link | hamids-ai-automations/tsoa |
 | https://www.vcluster.com/docs/vcluster | documentation | repository_readme_link | hamids-ai-automations/k8s-ai-bench |
@@ -260,7 +268,7 @@
 | https://imgproxykit.rtfd.io | live_site | repository_homepage | hamids-ai-automations/imgproxykit |
 | https://laaielichter.github.io/Gulliver | live_site | repository_homepage, repository_readme_link | hamids-ai-automations/Gulliver |
 | https://markline.dev | live_site | repository_homepage, repository_readme_link | hamids-ai-automations/markline |
-| https://marvis.web.app | live_site | profile_website, social_account, profile_readme_link, repository_readme_link, repository_homepage | hamids-ai-automations/marvis-portfolio, hamids-ai-automations/marvis-streamlit-dashboard, hamids-ai-automations/github-profile-master-record, hamids-ai-automations/agentshield-ai, hamids-ai-automations/adwaste-intelligence, hamids-ai-automations/ghl-servicepro-theme, hamids-ai-automations/servicenow-ultimate-mcp, hamids-ai-automations/shopify-growth-mcp, hamids-ai-automations/hamids-ai-automations, hamids-ai-automations/ghl-devops-toolkit, hamids-ai-automations/envscope, hamids-ai-automations/searchpulse-ai, hamids-ai-automations/gemini-agent-automation-toolkit, hamids-ai-automations/whatsapp-attribution-router, hamids-ai-automations/conversionbridge, hamids-ai-automations/seo-audit-tool, hamids-ai-automations/ppc-performance-dashboard, hamids-ai-automations/ecommerce-seo-optimizer, hamids-ai-automations/ai-marketing-growth-os, hamids-ai-automations/ai-agent-testing-lab, hamids-ai-automations/ai-search-visibility-auditor, hamids-ai-automations/ai-marketing-shared, hamids-ai-automations/seo-doctor, hamids-ai-automations/geo-visibility-lab, hamids-ai-automations/meta-lead-quality-analyzer, hamids-ai-automations/conversion-tracking-doctor, hamids-ai-automations/ppc-waste-detector, hamids-ai-automations/ai-marketing-mix-copilot |
+| https://marvis.web.app | live_site | profile_website, social_account, profile_readme_link, repository_readme_link, repository_homepage | hamids-ai-automations/marvis-portfolio, hamids-ai-automations/github-profile-master-record, hamids-ai-automations/marvis-streamlit-dashboard, hamids-ai-automations/agentshield-ai, hamids-ai-automations/adwaste-intelligence, hamids-ai-automations/ghl-servicepro-theme, hamids-ai-automations/servicenow-ultimate-mcp, hamids-ai-automations/shopify-growth-mcp, hamids-ai-automations/hamids-ai-automations, hamids-ai-automations/ghl-devops-toolkit, hamids-ai-automations/envscope, hamids-ai-automations/searchpulse-ai, hamids-ai-automations/gemini-agent-automation-toolkit, hamids-ai-automations/whatsapp-attribution-router, hamids-ai-automations/conversionbridge, hamids-ai-automations/seo-audit-tool, hamids-ai-automations/ppc-performance-dashboard, hamids-ai-automations/ecommerce-seo-optimizer, hamids-ai-automations/ai-marketing-growth-os, hamids-ai-automations/ai-agent-testing-lab, hamids-ai-automations/ai-search-visibility-auditor, hamids-ai-automations/ai-marketing-shared, hamids-ai-automations/seo-doctor, hamids-ai-automations/geo-visibility-lab, hamids-ai-automations/meta-lead-quality-analyzer, hamids-ai-automations/conversion-tracking-doctor, hamids-ai-automations/ppc-waste-detector, hamids-ai-automations/ai-marketing-mix-copilot |
 | https://marvis.web.app** | live_site | repository_readme_link | hamids-ai-automations/github-profile-master-record |
 | https://marvis.web.app/projects/firebase-ai-starter-kit | live_site | repository_readme_link | hamids-ai-automations/github-profile-master-record, hamids-ai-automations/firebase-ai-starter-kit |
 | https://marvis.web.app/projects/gemini-agent-automation-toolkit | live_site | repository_readme_link, repository_homepage | hamids-ai-automations/github-profile-master-record, hamids-ai-automations/gemini-agent-automation-toolkit |
@@ -284,11 +292,13 @@
 | https://starlette.dev | live_site | repository_homepage, repository_readme_link | hamids-ai-automations/starlette |
 | https://supabase.com/docs/reference/python | live_site | repository_homepage | hamids-ai-automations/supabase-py |
 | https://trafilatura.readthedocs.io | live_site | repository_homepage, repository_readme_link | hamids-ai-automations/trafilatura |
+| https://trio.readthedocs.io | live_site | repository_homepage, repository_readme_link | hamids-ai-automations/trio |
 | https://tsoa-community.github.io/reference | live_site | repository_readme_link | hamids-ai-automations/tsoa |
 | https://vibgrate.com | live_site | repository_homepage, repository_readme_link | hamids-ai-automations/cli |
 | https://volparossa.org/volparossa-code | live_site | repository_homepage | hamids-ai-automations/volparossa-code |
 | https://www.exmergo.com/dex | live_site | repository_homepage | hamids-ai-automations/dex |
 | https://linkedin.com/in/iamvisheshsrivastava | social | repository_readme_link | hamids-ai-automations/ab-lab |
+| https://twistedmatrix.com | social | repository_readme_link | hamids-ai-automations/trio |
 | https://twitter.com/fishnets88 | social | repository_readme_link | hamids-ai-automations/rich |
 | https://twitter.com/willmcgugan | social | repository_readme_link | hamids-ai-automations/rich |
 | https://www.linkedin.com/company/desplega-labs | social | repository_readme_link | hamids-ai-automations/agent-swarm |
@@ -303,6 +313,7 @@
 | https://www.youtube.com/@desplega-labs/videos | video | repository_readme_link | hamids-ai-automations/agent-swarm |
 | https://www.youtube.com/watch?v=-dGIUA_LLik | video | repository_readme_link | hamids-ai-automations/rai-toolkit |
 | https://www.youtube.com/watch?v=8GkiOM17t0Q&list=PL-pKWbySIRGMgxXQOtGIz1-nbfYLvqrci | video | repository_readme_link | hamids-ai-automations/trafilatura |
+| https://www.youtube.com/watch?v=oLkfnc_UMcE | video | repository_readme_link | hamids-ai-automations/trio |
 | https://youtu.be/W34r8VFoSdQ | video | repository_readme_link | hamids-ai-automations/mcp-memory-service |
 | http://$(env | website | repository_readme_link | hamids-ai-automations/cfgaudit |
 | http://0.0.0.0:8080 | website | repository_readme_link | hamids-ai-automations/openmed |
@@ -387,6 +398,7 @@
 | https://anaconda.org/conda-forge/datamodel-code-generator | website | repository_readme_link | hamids-ai-automations/datamodel-code-generator |
 | https://anaconda.org/conda-forge/pysad | website | repository_readme_link | hamids-ai-automations/pysad |
 | https://anaconda.org/conda-forge/returns | website | repository_readme_link | hamids-ai-automations/returns |
+| https://anaconda.org/conda-forge/trio | website | repository_readme_link | hamids-ai-automations/trio |
 | https://app.agent-swarm.dev | website | repository_readme_link | hamids-ai-automations/agent-swarm |
 | https://app.codspeed.io/dry-python/returns?utm_source=badge | website | repository_readme_link | hamids-ai-automations/returns |
 | https://arrow.apache.org | website | repository_readme_link | hamids-ai-automations/pubchem-finder |
@@ -465,6 +477,7 @@
 | https://discord.gg/zrsNMEzmCj | website | repository_readme_link | hamids-ai-automations/mcp-memory-service |
 | https://discuss.frappe.io | website | repository_readme_link | hamids-ai-automations/frappe |
 | https://dl.acm.org/doi/10.1145/3600100.3625682 | website | repository_readme_link | hamids-ai-automations/sbsim |
+| https://doc.pypy.org/en/latest/faq.html#which-python-versions-does-pypy-implement | website | repository_readme_link | hamids-ai-automations/trio |
 | https://doi.org/10.1002/jbio.202400426 | website | repository_readme_link | hamids-ai-automations/flimanalyzer |
 | https://doi.org/10.1093/nar/gkae1059 | website | repository_readme_link | hamids-ai-automations/pubchem-finder |
 | https://doi.org/10.1186/s10020-026-01605-2 | website | repository_readme_link | hamids-ai-automations/flimanalyzer |
@@ -513,6 +526,7 @@
 | https://github\.com/evoila/meho/\.github/workflows/cli-release\.yml@refs/tags/v.+$ | website | repository_readme_link | hamids-ai-automations/meho |
 | https://github\.com/evoila/meho/\.github/workflows/image\.yml@refs/(heads/main|tags/v.+ | website | repository_readme_link | hamids-ai-automations/meho |
 | https://gitlab.com/explore/catalog/cfgaudit/cfgaudit | website | repository_readme_link | hamids-ai-automations/cfgaudit |
+| https://gitter.im/python-trio/general | website | repository_readme_link | hamids-ai-automations/trio |
 | https://glama.ai/mcp/servers/doobidoo/mcp-memory-service | website | repository_readme_link | hamids-ai-automations/mcp-memory-service |
 | https://googleapis.dev/python/google-api-core/latest/auth.html | website | repository_readme_link | hamids-ai-automations/langchain-google-cloud-sql-pg-python |
 | https://hal.archives-ouvertes.fr/hal-01371704v2/document | website | repository_readme_link | hamids-ai-automations/trafilatura |
@@ -625,6 +639,7 @@
 | https://pypi.org/project/sqlalchemy-cubrid | website | repository_readme_link | hamids-ai-automations/sqlalchemy-cubrid |
 | https://pypi.org/project/starlette | website | repository_readme_link | hamids-ai-automations/starlette |
 | https://pypi.org/project/supabase | website | repository_readme_link | hamids-ai-automations/supabase-py |
+| https://pypi.org/project/trio | website | repository_readme_link | hamids-ai-automations/trio |
 | https://pypi.org/project/wn | website | repository_readme_link | hamids-ai-automations/TermXtract |
 | https://pypi.python.org/pypi/datamodel-code-generator | website | repository_readme_link | hamids-ai-automations/datamodel-code-generator |
 | https://pypi.python.org/pypi/oschmod | website | repository_readme_link | hamids-ai-automations/oschmod |
@@ -650,6 +665,7 @@
 | https://raw.githubusercontent.com/pygrpc/pygrpc-native/main/assets/benchmark.gif | website | repository_readme_link | hamids-ai-automations/pygrpc-native |
 | https://raw.githubusercontent.com/pygrpc/pygrpc-native/main/assets/how-it-works-light.svg | website | repository_readme_link | hamids-ai-automations/pygrpc-native |
 | https://raw.githubusercontent.com/pygrpc/pygrpc-native/main/assets/logo.png | website | repository_readme_link | hamids-ai-automations/pygrpc-native |
+| https://raw.githubusercontent.com/python-trio/trio/9b0bec646a31e0d0f67b8b6ecc6939726faf3e17/logo/logo-with-background.svg | website | repository_readme_link | hamids-ai-automations/trio |
 | https://react.dev | website | repository_readme_link | hamids-ai-automations/ghl-devops-toolkit, hamids-ai-automations/simple_invoicing |
 | https://registry-1.docker.io | website | repository_readme_link | hamids-ai-automations/rag-docker |
 | https://registry.modelcontextprotocol.io | website | repository_readme_link | hamids-ai-automations/pubchem-finder |
@@ -679,6 +695,7 @@
 | https://software.opensuse.org/package/python-datamodel-code-generator | website | repository_readme_link | hamids-ai-automations/datamodel-code-generator |
 | https://soroban-testnet.stellar.org | website | repository_readme_link | hamids-ai-automations/trustflow-backend |
 | https://spark.entire.vc/mcps/vb-mcp-memory-service | website | repository_readme_link | hamids-ai-automations/mcp-memory-service |
+| https://stackoverflow.com/questions/ask?tags=python+python-trio | website | repository_readme_link | hamids-ai-automations/trio |
 | https://static.pepy.tech/badge/trafilatura/month | website | repository_readme_link | hamids-ai-automations/trafilatura |
 | https://static.pepy.tech/personalized-badge/imgproxykit?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=BLUE&left_text=downloads | website | repository_readme_link | hamids-ai-automations/imgproxykit |
 | https://stellar.org/community | website | repository_readme_link | hamids-ai-automations/trustflow-backend |
@@ -700,6 +717,8 @@
 | https://tel-agent.com/download | website | repository_readme_link | hamids-ai-automations/Tel-Agent |
 | https://token.actions.githubusercontent.com | website | repository_readme_link | hamids-ai-automations/meho, hamids-ai-automations/cfgaudit |
 | https://transparencycascade.org | website | repository_readme_link | hamids-ai-automations/pyrite |
+| https://trio.discourse.group | website | repository_readme_link | hamids-ai-automations/trio |
+| https://trio.discourse.group/c/structured-concurrency | website | repository_readme_link | hamids-ai-automations/trio |
 | https://trunkbaseddevelopment.com | website | repository_readme_link | hamids-ai-automations/pysad |
 | https://ui.shadcn.com | website | repository_readme_link | hamids-ai-automations/ghl-devops-toolkit |
 | https://unaimytext.com | website | repository_readme_link | hamids-ai-automations/dayjs |
@@ -727,6 +746,7 @@
 | https://vibgrate.com/vscode | website | repository_readme_link | hamids-ai-automations/cli |
 | https://vibgrate.com/whitepapers/software-risk-and-drift-scoring-methodology | website | repository_readme_link | hamids-ai-automations/cli |
 | https://visheshsrivastava.com | website | repository_readme_link | hamids-ai-automations/ab-lab |
+| https://vorpus.org/blog/notes-on-structured-concurrency-or-go-statement-considered-harmful | website | repository_readme_link | hamids-ai-automations/trio |
 | https://wa.me/...` | website | repository_readme_link | hamids-ai-automations/whatsapp-attribution-router |
 | https://wa.me/923074647635 | website | repository_readme_link | hamids-ai-automations/proeventsolutions-pk |
 | https://wa.me/923074647635` | website | repository_readme_link | hamids-ai-automations/proeventsolutions-pk |
@@ -781,6 +801,7 @@
 | https://www.promptingguide.ai/techniques/rag | website | repository_readme_link | hamids-ai-automations/cymbal-air-toolbox-demo |
 | https://www.proteantech.in | website | repository_readme_link | hamids-ai-automations/protean |
 | https://www.python.org | website | repository_readme_link | hamids-ai-automations/gemini-agent-automation-toolkit, hamids-ai-automations/geo-visibility-lab, hamids-ai-automations/opencomplai, hamids-ai-automations/sqlalchemy-cubrid |
+| https://www.python.org/dev/peps/pep-0492 | website | repository_readme_link | hamids-ai-automations/trio |
 | https://www.python.org/dev/peps/pep-0561 | website | repository_readme_link | hamids-ai-automations/returns |
 | https://www.python.org/downloads | website | repository_readme_link | hamids-ai-automations/marvis-streamlit-dashboard, hamids-ai-automations/agentshield-ai, hamids-ai-automations/adwaste-intelligence, hamids-ai-automations/seo-doctor, hamids-ai-automations/meta-lead-quality-analyzer, hamids-ai-automations/conversion-tracking-doctor, hamids-ai-automations/ppc-waste-detector, hamids-ai-automations/ai-marketing-mix-copilot, hamids-ai-automations/openmed, hamids-ai-automations/sample-aws-genai-db-modernizer, hamids-ai-automations/algen-agent-runtime |
 | https://www.rdkit.org | website | repository_readme_link | hamids-ai-automations/pubchem-finder |

@@ -1,0 +1,126 @@
+{
+  "id": "R_kgDOV_qYOA",
+  "name": "trio",
+  "full_name": "hamids-ai-automations/trio",
+  "url": "https://github.com/hamids-ai-automations/trio",
+  "description": "Trio – a friendly Python library for async concurrency and I/O",
+  "homepage": "https://trio.readthedocs.io",
+  "created_at": "2026-11-28T22:05:20Z",
+  "updated_at": "2026-11-28T22:05:20Z",
+  "pushed_at": "2026-11-28T22:17:01Z",
+  "default_branch": "main",
+  "last_commit_at": "2026-11-24T00:03:07Z",
+  "visibility": "public",
+  "is_private": false,
+  "archived": false,
+  "fork": true,
+  "disabled": false,
+  "is_template": false,
+  "in_organization": false,
+  "license": "NOASSERTION",
+  "license_name": "Other",
+  "language": "Python",
+  "languages": {
+    "Python": 1775296,
+    "Shell": 6020,
+    "Cython": 642
+  },
+  "language_total_size": 1781958,
+  "stars": 0,
+  "forks": 0,
+  "watchers": 0,
+  "open_issues": 0,
+  "closed_issues": 0,
+  "open_pull_requests": 0,
+  "merged_pull_requests": 0,
+  "closed_pull_requests": 0,
+  "releases_count": 0,
+  "releases": [],
+  "tags_count": 44,
+  "branches_count": 9,
+  "discussions_count": 0,
+  "deployments_count": 0,
+  "environments_count": 0,
+  "packages_count": 0,
+  "has_issues": false,
+  "has_wiki": true,
+  "has_projects": true,
+  "has_discussions": false,
+  "topics": [],
+  "size_kb": 10285,
+  "readme": {
+    "path": "README.rst",
+    "html_url": "https://github.com/hamids-ai-automations/trio/blob/main/README.rst",
+    "has_readme": true,
+    "length": 6802,
+    "excerpt": ".. image:: https://img.shields.io/badge/chat-join%20now-blue.svg\n   :target: https://gitter.im/python-trio/general\n   :alt: Join chatroom\n\n.. image:: https://img.shields.io/badge/forum-join%20now-blue.svg\n   :target: https://trio.discourse.group\n   :alt: Join forum\n\n.. image:: https://img.shields.io/badge/docs-read%20now-blue.svg\n   :target: https://trio.readthedocs.io\n   :alt: Documentation\n\n.. image:: https://img.shields.io/pypi/v/trio.svg\n   :target: https://pypi.org/project/trio\n   :alt: Latest PyPi version\n\n.. image:: https://img.shields.io/conda/vn/conda-forge/trio.svg\n   :target: https://anaconda.org/conda-forge/trio\n   :alt: Latest conda-forge version\n\n.. image:: https://codecov.io/gh/python-trio/trio/branch/main/graph/badge.svg\n   :target: https://codecov.io/gh/python-trio/trio\n   :alt: Test coverage\n\nTrio – a friendly Python library for async concurrency and I/O\n==============================================================\n\n.. image:: https://raw.githubusercontent.com/python-trio/trio/9b0bec646a31e0d0f67b8b6ecc6939726faf3e17/logo/logo-with-background.svg\n   :width: 200px\n   :align: right\n\nThe Trio project aims to produce a production-quality,\n`permissively licensed\n<https://github.com/python-trio/trio/blob/main/LICENSE>`__,\nasync/await-native I/O library for Python. Like all async libraries,\nits main purpose is to help you write programs that do **multiple\nthings at the same time** with **parallelized I/O**. A web spider that\nwants to fetch lots of pages in parallel, a web server that needs to\njuggle lots of downloads and websocket connections simultaneously, a\nprocess supervisor monitoring multiple subprocesses... that sort of\nthing. Compared to other libraries, Trio attempts to distinguish\nitself with an obsessive focus on **usability** and\n**correctness**. Concurrency is complicated; we try to make it *easy*\nto get things *right*.\n\nTrio was built from the ground up to take advantage of the `latest\nPython features <https://www.python.org/dev/peps/pep-0492/>`__, and\ndraws inspiration from `many sources\n<https://github.com/python-trio/trio/wiki/Reading-list>`__, in\nparticular Dave Beazley's `Curio <https://curio.readthedocs.io/>`__.\nThe resulting design is radically simpler than older competitors like\n`asyncio <https://docs.python.org/3/library/asyncio.html>`__ and\n`Twisted <https://twistedmatrix.com/>`__, yet just as capable. Trio is\nthe Python I/O library I always wanted; I find it makes building\nI/O-oriented programs easier, less error-prone, and just plain more\nfun. `Perhaps you'll find the same\n<https://github.com/python-trio/trio/wiki/Testimonials>`__.\n\nTrio is a mature and well-tested project: the overall design is solid,\nand the existing features are fully documented and widely used in\nproduction. While we occasionally make minor interface adjustments,\nbreaking changes are rare. We encourage you to use Trio with confidence,\nbut if you rely on long-term API stability, consider `subscribing to\nissue #1 <https://github.com/python-trio/trio/issues/1>`__ for advance\nnotice of any compatibility updates.\n\n\nWhere to next?\n--------------\n\n**I want to try it out!** Awesome! We have a `friendly tutorial\n<https://trio.readthedocs.io/en/stable/tutorial.html>`__ to get you\nstarted; no prior experience with async coding is required.\n\n**Ugh, I don't want to read all that – show me some code!** If you're\nimpatient, then here's a `simple concurrency example\n<https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-example-tasks-intro>`__,\nan `echo client\n<https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-echo-client-example>`__,\nand an `echo server\n<https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-echo-server-example>`__.\n\n**How does Trio make programs easier to read and reason about than\ncompeting approaches?** Trio is based on a new way of thinking that we\ncall \"structured concurrency\". The best theoretical introduction is\nthe article `Notes on structured concurrency, or: Go statement\nconsidered h",
+    "full_content_path": null
+  },
+  "tree": {
+    "truncated": false,
+    "total_files": 232,
+    "total_entries": 257,
+    "top_level_directories": [
+      ".builds",
+      ".github",
+      "docs",
+      "logo",
+      "newsfragments",
+      "src",
+      "tests"
+    ],
+    "important_files": [
+      "pyproject.toml"
+    ],
+    "workflow_files": [
+      ".github/workflows/autodeps.yml",
+      ".github/workflows/check-newsfragment.yml",
+      ".github/workflows/ci.yml",
+      ".github/workflows/release.yml"
+    ],
+    "test_files_count": 85,
+    "ci_enabled": true
+  },
+  "contributors": {
+    "count": 167,
+    "anonymous_included": false
+  },
+  "technology": {
+    "frameworks": [
+      "pytest"
+    ],
+    "dependencies": [],
+    "config_files": [
+      "pyproject.toml"
+    ]
+  },
+  "external_links": [
+    "https://gitter.im/python-trio/general",
+    "https://trio.discourse.group",
+    "https://trio.readthedocs.io",
+    "https://pypi.org/project/trio",
+    "https://anaconda.org/conda-forge/trio",
+    "https://codecov.io/gh/python-trio/trio/branch/main/graph/badge.svg",
+    "https://codecov.io/gh/python-trio/trio",
+    "https://raw.githubusercontent.com/python-trio/trio/9b0bec646a31e0d0f67b8b6ecc6939726faf3e17/logo/logo-with-background.svg",
+    "https://www.python.org/dev/peps/pep-0492/",
+    "https://curio.readthedocs.io/",
+    "https://docs.python.org/3/library/asyncio.html",
+    "https://twistedmatrix.com/",
+    "https://trio.readthedocs.io/en/stable/tutorial.html",
+    "https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-example-tasks-intro",
+    "https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-echo-client-example",
+    "https://trio.readthedocs.io/en/stable/tutorial.html#tutorial-echo-server-example",
+    "https://vorpus.org/blog/notes-on-structured-concurrency-or-go-statement-considered-harmful/",
+    "https://www.youtube.com/watch?v=oLkfnc_UMcE",
+    "https://doc.pypy.org/en/latest/faq.html#which-python-versions-does-pypy-implement",
+    "https://stackoverflow.com/questions/ask?tags=python+python-trio",
+    "https://trio.readthedocs.io/en/stable/contributing.html",
+    "https://trio.discourse.group/c/structured-concurrency",
+    "https://trio.readthedocs.io/en/stable/design.html#user-level-api-principles",
+    "https://trio.readthedocs.io/en/stable/code-of-conduct.html"
+  ],
+  "documentation_status": "documented",
+  "detail_refreshed_at": "2026-11-28T22:48:00+00:00",
+  "detail_source": "api"
+}

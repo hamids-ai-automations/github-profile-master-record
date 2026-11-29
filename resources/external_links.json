@@ -6,13 +6,13 @@
       "profile_website",
       "social_account",
       "profile_readme_link",
-      "repository_homepage",
-      "repository_readme_link"
+      "repository_readme_link",
+      "repository_homepage"
     ],
     "related_resources": [
-      "hamids-ai-automations/hamids-ai-automations",
       "hamids-ai-automations/marvis-portfolio",
       "hamids-ai-automations/github-profile-master-record",
+      "hamids-ai-automations/hamids-ai-automations",
       "hamids-ai-automations/marvis-streamlit-dashboard",
       "hamids-ai-automations/agentshield-ai",
       "hamids-ai-automations/adwaste-intelligence",
@@ -160,8 +160,8 @@
       "repository_readme_link"
     ],
     "related_resources": [
-      "hamids-ai-automations/hamids-ai-automations",
       "hamids-ai-automations/marvis-portfolio",
+      "hamids-ai-automations/hamids-ai-automations",
       "hamids-ai-automations/marvis-streamlit-dashboard",
       "hamids-ai-automations/firebase-ai-starter-kit",
       "hamids-ai-automations/adwaste-intelligence",

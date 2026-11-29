@@ -3,17 +3,6 @@
 Source: https://github.com/hamids-ai-automations/hamids-ai-automations/blob/main/README.md
 
 ```markdown
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: a60f8e46820ea466ef0868a20e79d739_9c17a8cfe4b711f1ab3e525400f8a581
-    ReservedCode1: DQGsvN1QsSp/7GeSvFBqySNZNmxfNlXlwNppfSJC3054zANjVHjFERDWFK8e61X7mvu7vzQPXayO4oHIoZ5gLZgdECG/tLlT/SIIOiLKjUGGK64dzp3Ls7KCORniuWqAhIF6u4XWpzgrdseMzPavotMUbF3BCHsUZF8JOGA5esZ2BYYBZ6c9B0ZWXlg=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: a60f8e46820ea466ef0868a20e79d739_9c17a8cfe4b711f1ab3e525400f8a581
-    ReservedCode2: DQGsvN1QsSp/7GeSvFBqySNZNmxfNlXlwNppfSJC3054zANjVHjFERDWFK8e61X7mvu7vzQPXayO4oHIoZ5gLZgdECG/tLlT/SIIOiLKjUGGK64dzp3Ls7KCORniuWqAhIF6u4XWpzgrdseMzPavotMUbF3BCHsUZF8JOGA5esZ2BYYBZ6c9B0ZWXlg=
----
-
 # Muhammad Hamid
 
 **AI Automation Engineer · Python Developer · AI Agent & MCP Builder**
@@ -61,8 +50,8 @@ Based in Lahore, Pakistan · Portfolio: [marvis.web.app](https://marvis.web.app/
 
 ## Open-source contributions
 
-- **50 merged pull requests across 25 upstream projects** (verified 2026-11-20) — MCP tooling, Python libraries, agent runtimes and developer CLIs, including `vibgrate/cli`, `pygrpc/pygrpc-native`, `supabase-py`, `trafilatura` and `mcp-memory-service`.
-- **60 pull requests open** for maintainer review.
+- **53 merged pull requests** (verified 2026-11-29) — MCP tooling, Python libraries, agent runtimes and developer CLIs, with merges in `vibgrate/cli`, `trafilatura`, `mcp-memory-service`, `pygrpc/pygrpc-native` and `sentryward`.
+- **62 pull requests open** for maintainer review (verified 2026-11-29).
 - Each contribution ships with a reproducible case or test, and stays inside the project's contribution guidelines.
 
 ## Skills — honest status
@@ -84,6 +73,5 @@ I'm open to conversations about AI automation projects, MCP integrations, Python
 ---
 
 *All projects listed above are public repositories. Status labels (released / beta / in development) are stated in each repository's README; nothing here is presented as a finished product unless it is one.*
-*（内容由AI生成，仅供参考）*
 
 ```

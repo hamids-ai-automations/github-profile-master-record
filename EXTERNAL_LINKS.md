@@ -1,6 +1,6 @@
 # External Links & Live Sites
 
-849 links discovered, each mapped to the resource it belongs to.
+856 links discovered, each mapped to the resource it belongs to.
 
 | URL | Type | Relationships | Related resource |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | http://localhost:38472/docs | documentation | repository_readme_link | hamids-ai-automations/Tel-Agent |
 | http://localhost:8000/api/docs | documentation | repository_readme_link | hamids-ai-automations/searchpulse-ai |
 | http://localhost:8000/docs | documentation | repository_readme_link | hamids-ai-automations/ai-marketing-mix-copilot, hamids-ai-automations/simple_invoicing |
+| http://localhost:8000/docs` | documentation | repository_readme_link | hamids-ai-automations/fishid-studio |
 | http://localhost:8080/docs` | documentation | repository_readme_link | hamids-ai-automations/conversionbridge |
 | http://trafilatura.readthedocs.org/en/latest/?badge=latest | documentation | repository_readme_link | hamids-ai-automations/trafilatura |
 | https://asgi.readthedocs.io/en/latest | documentation | repository_readme_link | hamids-ai-automations/starlette |
@@ -263,6 +264,7 @@
 | https://evoila.github.io/meho | live_site | repository_homepage, repository_readme_link | hamids-ai-automations/meho |
 | https://fb-ai-starter-kit.web.app | live_site | repository_readme_link | hamids-ai-automations/github-profile-master-record, hamids-ai-automations/firebase-ai-starter-kit |
 | https://finos.github.io/open-resource-broker | live_site | repository_homepage, repository_readme_link | hamids-ai-automations/open-resource-broker |
+| https://fishid.tech | live_site | repository_homepage, repository_readme_link | hamids-ai-automations/fishid-studio |
 | https://frappe.io/framework | live_site | repository_homepage, repository_readme_link | hamids-ai-automations/frappe |
 | https://geniebot-s98h.onrender.com/health | live_site | repository_homepage, repository_readme_link | hamids-ai-automations/geniebot |
 | https://github.com/googleapis/genai-toolbox | live_site | repository_homepage | hamids-ai-automations/cymbal-air-toolbox-demo |
@@ -275,7 +277,7 @@
 | https://imgproxykit.rtfd.io | live_site | repository_homepage | hamids-ai-automations/imgproxykit |
 | https://laaielichter.github.io/Gulliver | live_site | repository_homepage, repository_readme_link | hamids-ai-automations/Gulliver |
 | https://markline.dev | live_site | repository_homepage, repository_readme_link | hamids-ai-automations/markline |
-| https://marvis.web.app | live_site | profile_website, social_account, profile_readme_link, repository_readme_link, repository_homepage | hamids-ai-automations/marvis-portfolio, hamids-ai-automations/github-profile-master-record, hamids-ai-automations/marvis-streamlit-dashboard, hamids-ai-automations/agentshield-ai, hamids-ai-automations/adwaste-intelligence, hamids-ai-automations/ghl-servicepro-theme, hamids-ai-automations/servicenow-ultimate-mcp, hamids-ai-automations/shopify-growth-mcp, hamids-ai-automations/hamids-ai-automations, hamids-ai-automations/ghl-devops-toolkit, hamids-ai-automations/envscope, hamids-ai-automations/searchpulse-ai, hamids-ai-automations/gemini-agent-automation-toolkit, hamids-ai-automations/whatsapp-attribution-router, hamids-ai-automations/conversionbridge, hamids-ai-automations/seo-audit-tool, hamids-ai-automations/ppc-performance-dashboard, hamids-ai-automations/ecommerce-seo-optimizer, hamids-ai-automations/ai-marketing-growth-os, hamids-ai-automations/ai-agent-testing-lab, hamids-ai-automations/ai-search-visibility-auditor, hamids-ai-automations/ai-marketing-shared, hamids-ai-automations/seo-doctor, hamids-ai-automations/geo-visibility-lab, hamids-ai-automations/meta-lead-quality-analyzer, hamids-ai-automations/conversion-tracking-doctor, hamids-ai-automations/ppc-waste-detector, hamids-ai-automations/ai-marketing-mix-copilot |
+| https://marvis.web.app | live_site | profile_website, social_account, profile_readme_link, repository_homepage, repository_readme_link | hamids-ai-automations/hamids-ai-automations, hamids-ai-automations/marvis-portfolio, hamids-ai-automations/github-profile-master-record, hamids-ai-automations/marvis-streamlit-dashboard, hamids-ai-automations/agentshield-ai, hamids-ai-automations/adwaste-intelligence, hamids-ai-automations/ghl-servicepro-theme, hamids-ai-automations/servicenow-ultimate-mcp, hamids-ai-automations/shopify-growth-mcp, hamids-ai-automations/ghl-devops-toolkit, hamids-ai-automations/envscope, hamids-ai-automations/searchpulse-ai, hamids-ai-automations/gemini-agent-automation-toolkit, hamids-ai-automations/whatsapp-attribution-router, hamids-ai-automations/conversionbridge, hamids-ai-automations/seo-audit-tool, hamids-ai-automations/ppc-performance-dashboard, hamids-ai-automations/ecommerce-seo-optimizer, hamids-ai-automations/ai-marketing-growth-os, hamids-ai-automations/ai-agent-testing-lab, hamids-ai-automations/ai-search-visibility-auditor, hamids-ai-automations/ai-marketing-shared, hamids-ai-automations/seo-doctor, hamids-ai-automations/geo-visibility-lab, hamids-ai-automations/meta-lead-quality-analyzer, hamids-ai-automations/conversion-tracking-doctor, hamids-ai-automations/ppc-waste-detector, hamids-ai-automations/ai-marketing-mix-copilot |
 | https://marvis.web.app** | live_site | repository_readme_link | hamids-ai-automations/github-profile-master-record |
 | https://marvis.web.app/projects/firebase-ai-starter-kit | live_site | repository_readme_link | hamids-ai-automations/github-profile-master-record, hamids-ai-automations/firebase-ai-starter-kit |
 | https://marvis.web.app/projects/gemini-agent-automation-toolkit | live_site | repository_readme_link, repository_homepage | hamids-ai-automations/github-profile-master-record, hamids-ai-automations/gemini-agent-automation-toolkit |
@@ -317,6 +319,7 @@
 | https://www.linkedin.com/company/openwave-india | social | repository_readme_link | hamids-ai-automations/modeldiff |
 | https://www.linkedin.com/company/teamaden | social | repository_readme_link | hamids-ai-automations/hive |
 | https://www.linkedin.com/in/muhammad-hamid-digital-marketing | social | repository_readme_link | hamids-ai-automations/searchpulse-ai, hamids-ai-automations/seo-audit-tool, hamids-ai-automations/ppc-performance-dashboard, hamids-ai-automations/ecommerce-seo-optimizer, hamids-ai-automations/seo-doctor, hamids-ai-automations/geo-visibility-lab, hamids-ai-automations/meta-lead-quality-analyzer, hamids-ai-automations/conversion-tracking-doctor, hamids-ai-automations/ppc-waste-detector |
+| https://www.linkedin.com/in/viniciecomp | social | repository_readme_link | hamids-ai-automations/fishid-studio |
 | https://x.com/aden_hq | social | repository_readme_link | hamids-ai-automations/hive |
 | https://x.com/agent__swarm | social | repository_readme_link | hamids-ai-automations/agent-swarm |
 | https://x.com/exmergo | social | repository_readme_link | hamids-ai-automations/dex |
@@ -387,7 +390,7 @@
 | http://localhost:8080/api/tune/reembed | website | repository_readme_link | hamids-ai-automations/rag-docker |
 | http://localhost:8080/api/tune/reindex | website | repository_readme_link | hamids-ai-automations/rag-docker |
 | http://localhost:8080/api/v1/events | website | repository_readme_link | hamids-ai-automations/conversionbridge |
-| http://localhost:8080` | website | repository_readme_link | hamids-ai-automations/AirKube, hamids-ai-automations/rag-docker |
+| http://localhost:8080` | website | repository_readme_link | hamids-ai-automations/fishid-studio, hamids-ai-automations/AirKube, hamids-ai-automations/rag-docker |
 | http://localhost:8088 | website | repository_readme_link | hamids-ai-automations/pyrite |
 | http://localhost:8501 | website | repository_readme_link | hamids-ai-automations/agentshield-ai, hamids-ai-automations/seo-intelligence-ai, hamids-ai-automations/ai-search-visibility-auditor, hamids-ai-automations/AirKube |
 | http://localhost:8501` | website | repository_readme_link | hamids-ai-automations/adwaste-intelligence |
@@ -452,6 +455,7 @@
 | https://console.cloud.google.com/project | website | repository_readme_link | hamids-ai-automations/langchain-google-cloud-sql-pg-python |
 | https://console.firebase.google.com | website | repository_readme_link | hamids-ai-automations/firebase-ai-starter-kit |
 | https://contrib.rocks/image?repo=laaielichter/Gulliver | website | repository_readme_link | hamids-ai-automations/Gulliver |
+| https://contrib.rocks/image?repo=viniciusscience/fishid-studio | website | repository_readme_link | hamids-ai-automations/fishid-studio |
 | https://crowdin.com/project/frappe | website | repository_readme_link | hamids-ai-automations/frappe |
 | https://custom-api-endpoint.com | website | repository_readme_link | hamids-ai-automations/gohighlevel-php-sdk |
 | https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff | website | repository_readme_link | hamids-ai-automations/mlflow, hamids-ai-automations/hive |
@@ -501,6 +505,8 @@
 | https://doi.org/10.5281/zenodo.23426563 | website | repository_readme_link | hamids-ai-automations/flimanalyzer |
 | https://doi.org/10.5281/zenodo.23426564 | website | repository_readme_link | hamids-ai-automations/flimanalyzer |
 | https://doi.org/10.5281/zenodo.23438157 | website | repository_readme_link | hamids-ai-automations/flimanalyzer |
+| https://doi.org/10.5281/zenodo.24451918 | website | repository_readme_link | hamids-ai-automations/fishid-studio |
+| https://doi.org/10.5281/zenodo.24451918} | website | repository_readme_link | hamids-ai-automations/fishid-studio |
 | https://download.pytorch.org/whl/cpu | website | repository_readme_link | hamids-ai-automations/flimanalyzer |
 | https://download.pytorch.org/whl/cu126 | website | repository_readme_link | hamids-ai-automations/flimanalyzer |
 | https://download.pytorch.org/whl/cu128` | website | repository_readme_link | hamids-ai-automations/flimanalyzer |
@@ -777,7 +783,7 @@
 | https://wa.me/...` | website | repository_readme_link | hamids-ai-automations/whatsapp-attribution-router |
 | https://wa.me/923074647635 | website | repository_readme_link | hamids-ai-automations/proeventsolutions-pk |
 | https://wa.me/923074647635` | website | repository_readme_link | hamids-ai-automations/proeventsolutions-pk |
-| https://wa.me/923167417135 | website | profile_readme_link, repository_readme_link | hamids-ai-automations/marvis-portfolio, hamids-ai-automations/marvis-streamlit-dashboard, hamids-ai-automations/firebase-ai-starter-kit, hamids-ai-automations/adwaste-intelligence, hamids-ai-automations/ghl-servicepro-theme, hamids-ai-automations/servicenow-ultimate-mcp, hamids-ai-automations/hamids-ai-automations, hamids-ai-automations/ghl-devops-toolkit, hamids-ai-automations/searchpulse-ai, hamids-ai-automations/pinvault-pinterest-downloader, hamids-ai-automations/hamid-resume, hamids-ai-automations/whatsapp-attribution-router, hamids-ai-automations/conversionbridge, hamids-ai-automations/seo-audit-tool, hamids-ai-automations/ppc-performance-dashboard, hamids-ai-automations/ecommerce-seo-optimizer |
+| https://wa.me/923167417135 | website | profile_readme_link, repository_readme_link | hamids-ai-automations/hamids-ai-automations, hamids-ai-automations/marvis-portfolio, hamids-ai-automations/marvis-streamlit-dashboard, hamids-ai-automations/firebase-ai-starter-kit, hamids-ai-automations/adwaste-intelligence, hamids-ai-automations/ghl-servicepro-theme, hamids-ai-automations/servicenow-ultimate-mcp, hamids-ai-automations/ghl-devops-toolkit, hamids-ai-automations/searchpulse-ai, hamids-ai-automations/pinvault-pinterest-downloader, hamids-ai-automations/hamid-resume, hamids-ai-automations/whatsapp-attribution-router, hamids-ai-automations/conversionbridge, hamids-ai-automations/seo-audit-tool, hamids-ai-automations/ppc-performance-dashboard, hamids-ai-automations/ecommerce-seo-optimizer |
 | https://wa.me/923167417135?text=Hello%20Hamid%2C%20I%20reviewed%20Dynamic%20Schema%20Generator%20and%20would%20like%20to%20discuss%20an%20enterprise%20SEO%20and%20Schema%20consulting%20project | website | repository_readme_link | hamids-ai-automations/dynamic-schema-generator |
 | https://wa.me/923167417135?text=Hello%20Hamid%2C%20I%20reviewed%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20job%20opportunity%20or%20project | website | repository_readme_link | hamids-ai-automations/hamid-resume |
 | https://wa.me/923167417135?text=Hello%20Hamid%2C%20I%20saw%20your%20Dynamic%20Schema%20Generator%20plugin%20on%20GitHub%20and%20would%20like%20to%20discuss%20a%20project%20or%20job%20opportunity | website | repository_readme_link | hamids-ai-automations/dynamic-schema-generator |
@@ -850,6 +856,7 @@
 | https://your-instance.service-now.com | website | repository_readme_link | hamids-ai-automations/servicenow-ultimate-mcp |
 | https://your-site.com` | website | repository_readme_link | hamids-ai-automations/ai-search-visibility-auditor |
 | https://zdravkov.info | website | repository_readme_link | hamids-ai-automations/bite |
+| https://zenodo.org/badge/1467922496.svg | website | repository_readme_link | hamids-ai-automations/fishid-studio |
 | https://zenodo.org/badge/DOI/10.5281/zenodo.23426563.svg | website | repository_readme_link | hamids-ai-automations/flimanalyzer |
 | https://… | website | repository_readme_link | hamids-ai-automations/cfgaudit |
 | https://…` | website | repository_readme_link | hamids-ai-automations/cfgaudit |

@@ -6,10 +6,10 @@ Derived from repository language byte counts and dependency files.
 
 | Language | Bytes | Share | Repositories |
 | --- | --- | --- | --- |
-| Python | 343320450 | 68.39% | 86 |
-| TypeScript | 96777556 | 19.28% | 30 |
+| Python | 343681030 | 68.39% | 87 |
+| TypeScript | 96777556 | 19.26% | 30 |
 | JavaScript | 18221218 | 3.63% | 45 |
-| HTML | 10774757 | 2.15% | 36 |
+| HTML | 10774757 | 2.14% | 36 |
 | Go | 8598365 | 1.71% | 7 |
 | PHP | 5011706 | 1.0% | 4 |
 | Vue | 4329562 | 0.86% | 3 |
@@ -22,14 +22,15 @@ Derived from repository language byte counts and dependency files.
 | Kotlin | 692218 | 0.14% | 2 |
 | SCSS | 519705 | 0.1% | 2 |
 | Java | 514459 | 0.1% | 3 |
+| Jupyter Notebook | 460613 | 0.09% | 4 |
 | Svelte | 433394 | 0.09% | 1 |
-| Jupyter Notebook | 368086 | 0.07% | 3 |
+| PowerShell | 253093 | 0.05% | 7 |
 | C# | 249794 | 0.05% | 2 |
-| PowerShell | 242188 | 0.05% | 6 |
 | R | 216465 | 0.04% | 1 |
 | Makefile | 188614 | 0.04% | 22 |
-| Dockerfile | 142575 | 0.03% | 42 |
+| Dockerfile | 143785 | 0.03% | 43 |
 | Rust | 135876 | 0.03% | 2 |
+| HCL | 78017 | 0.02% | 3 |
 | Go Template | 61955 | 0.01% | 8 |
 | Blade | 53443 | 0.01% | 1 |
 | Scala | 43926 | 0.01% | 1 |
@@ -41,7 +42,6 @@ Derived from repository language byte counts and dependency files.
 | Batchfile | 15149 | 0.0% | 6 |
 | Nix | 15083 | 0.0% | 3 |
 | Slim | 12767 | 0.0% | 2 |
-| HCL | 8866 | 0.0% | 2 |
 | Astro | 8841 | 0.0% | 1 |
 | C++ | 6259 | 0.0% | 1 |
 | Gherkin | 4958 | 0.0% | 1 |
@@ -66,8 +66,8 @@ Derived from repository language byte counts and dependency files.
 | MCP | 22 |
 | NumPy | 20 |
 | requests | 17 |
+| Streamlit | 13 |
 | Next.js | 12 |
-| Streamlit | 12 |
 | React | 11 |
 | OpenAI API | 10 |
 | SQLAlchemy | 8 |

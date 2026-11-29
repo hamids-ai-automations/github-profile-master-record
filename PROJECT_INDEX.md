@@ -1,14 +1,15 @@
 # Repository Index
 
-Generated from `MASTER_DATABASE.json` — 105 repositories (44 owned, 61 forked).
+Generated from `MASTER_DATABASE.json` — 106 repositories (44 owned, 62 forked).
 
 ## Owned repositories
 
 | Repository | Description | Language | Stars | Forks | Status | Last push |
 | --- | --- | --- | --- | --- | --- | --- |
+| [hamids-ai-automations](https://github.com/hamids-ai-automations/hamids-ai-automations) | AI Automation Engineer building open-source agentic systems: MCP servers, eval harnesses, Python automation and API integrations. Portfolio: marvis.web.app | - | 1 | 0 | active | 2026-11-29 |
+| [marvis-portfolio](https://github.com/hamids-ai-automations/marvis-portfolio) | Automated GitHub-driven portfolio for Muhammad Hamid — AI Automation Engineer. Static site generated from github-profile-master-record and deployed to Firebase Hosting. | TypeScript | 1 | 0 | active | 2026-11-29 |
+| [github-profile-master-record](https://github.com/hamids-ai-automations/github-profile-master-record) | Permanent, automatically synchronized master record of the hamids-ai-automations GitHub profile | Python | 1 | 0 | active | 2026-11-29 |
 | [proeventsolutions-pk](https://github.com/hamids-ai-automations/proeventsolutions-pk) | Production website repository for Pro Event Solutions (https://proeventsolutions.pk/) with automated cPanel deployment workflow. | HTML | 0 | 0 | active | 2026-11-28 |
-| [marvis-portfolio](https://github.com/hamids-ai-automations/marvis-portfolio) | Automated GitHub-driven portfolio for Muhammad Hamid — AI Automation Engineer. Static site generated from github-profile-master-record and deployed to Firebase Hosting. | TypeScript | 1 | 0 | active | 2026-11-28 |
-| [github-profile-master-record](https://github.com/hamids-ai-automations/github-profile-master-record) | Permanent, automatically synchronized master record of the hamids-ai-automations GitHub profile | Python | 1 | 0 | active | 2026-11-28 |
 | [marvis-commerce-os](https://github.com/hamids-ai-automations/marvis-commerce-os) | Marvis CommerceOS — AI-powered multi-vendor marketplace: reverse-engineering baseline and Phase 2 strategy | - | 0 | 0 | active | 2026-11-28 |
 | [marvis-streamlit-dashboard](https://github.com/hamids-ai-automations/marvis-streamlit-dashboard) | MARVIS - GitHub Profile & Professional Work Intelligence Dashboard powered by github-profile-master-record | Python | 0 | 0 | active | 2026-11-28 |
 | [firebase-ai-starter-kit](https://github.com/hamids-ai-automations/firebase-ai-starter-kit) | Secure Gemini AI on Firebase: Auth, Firestore ownership rules, hardened Cloud Functions, emulator-first tests, CI and guarded deploys. | TypeScript | 0 | 0 | active | 2026-11-28 |
@@ -19,7 +20,6 @@ Generated from `MASTER_DATABASE.json` — 105 repositories (44 owned, 61 forked)
 | [servicenow-ultimate-mcp](https://github.com/hamids-ai-automations/servicenow-ultimate-mcp) | Enterprise operations console and reference control plane for the ServiceNow Ultimate MCP server - ITSM, CMDB, workflows, analytics and an LLM-powered natural-language query console. | TypeScript | 1 | 0 | active | 2026-11-24 |
 | [shopify-growth-mcp](https://github.com/hamids-ai-automations/shopify-growth-mcp) | Production-grade Shopify Growth MCP Server: 61 MCP tools for AI store operations, SEO audits, GEO readiness, deterministic analytics, inventory intelligence, feed quality and safe marketing workflows. Model Context Protocol for Claude, Cursor, VS Code, Codex. TypeScript, MIT. | TypeScript | 1 | 0 | active | 2026-11-23 |
 | [leadflow-sentinel](https://github.com/hamids-ai-automations/leadflow-sentinel) | Read-only GoHighLevel CRM observability engine: deterministic findings, explainable health score, optional AI narrative layer. | Python | 0 | 0 | active | 2026-11-22 |
-| [hamids-ai-automations](https://github.com/hamids-ai-automations/hamids-ai-automations) | AI Automation Engineer building open-source agentic systems: MCP servers, eval harnesses, Python automation and API integrations. Portfolio: marvis.web.app | - | 1 | 0 | active | 2026-11-22 |
 | [ghl-automation-engine](https://github.com/hamids-ai-automations/ghl-automation-engine) | Contract-first HighLevel (GoHighLevel) engine: honest pagination, single-flight OAuth refresh, PII-safe logging, signed webhook intake with replay protection, and an offline mock with fault injection. 83 tests, zero runtime dependencies. | Python | 1 | 0 | active | 2026-11-22 |
 | [ghl-devops-toolkit](https://github.com/hamids-ai-automations/ghl-devops-toolkit) | The Open-Source Developer Platform for GoHighLevel Automations. Inspect APIs, debug webhooks, simulate workflows, run automated tests, and troubleshoot with AI. | TypeScript | 0 | 0 | active | 2026-11-22 |
 | [gemini-agent-reliability-kit](https://github.com/hamids-ai-automations/gemini-agent-reliability-kit) | Offline-first reliability harness for Gemini tool-calling agents: schema, tool choice, argument contracts, retry telemetry, latency and cost report cards. | Python | 0 | 0 | active | 2026-11-22 |
@@ -55,13 +55,14 @@ Generated from `MASTER_DATABASE.json` — 105 repositories (44 owned, 61 forked)
 
 | Repository | Description | Language | Stars | Forks | Status | Last push |
 | --- | --- | --- | --- | --- | --- | --- |
+| [cymbal-air-toolbox-demo](https://github.com/hamids-ai-automations/cymbal-air-toolbox-demo) | Demo of a customer service agent (Cymbal Air) using LangGraph, Tools, and RAG to interact with Google Cloud Databases via MCP Toolbox. | Python | 0 | 0 | fork | 2026-11-29 |
 | [mlflow](https://github.com/hamids-ai-automations/mlflow) | The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. | Python | 0 | 0 | fork | 2026-11-29 |
+| [fishid-studio](https://github.com/hamids-ai-automations/fishid-studio) | Open-source Computer Vision & Deep Learning platform for Marine Fish Identification, Fisheries Electronic Monitoring (EM), Video Tracking (ByteTrack + SAM 2) & Biometry \| Visão Computacional e Monitoramento Pesqueiro | Python | 0 | 0 | fork | 2026-11-29 |
 | [trio](https://github.com/hamids-ai-automations/trio) | Trio – a friendly Python library for async concurrency and I/O | Python | 0 | 0 | fork | 2026-11-28 |
 | [langchain-google-cloud-sql-pg-python](https://github.com/hamids-ai-automations/langchain-google-cloud-sql-pg-python) | - | Python | 0 | 0 | fork | 2026-11-22 |
 | [gohighlevel-php-sdk](https://github.com/hamids-ai-automations/gohighlevel-php-sdk) | php sdk for gohighlevel api. | PHP | 0 | 0 | fork | 2026-11-22 |
 | [Go-High-Level-MCP-2026-Complete](https://github.com/hamids-ai-automations/Go-High-Level-MCP-2026-Complete) | GoHighLevel from Claude, Codex & MCP apps — 927 tools, full v3 coverage, safe CRM automation, plus RealWave for native workflow building. | TypeScript | 0 | 0 | fork | 2026-11-22 |
 | [k8s-ai-bench](https://github.com/hamids-ai-automations/k8s-ai-bench) | A benchmark to evaluate LLMs on Kubernetes tasks | Go | 0 | 0 | fork | 2026-11-21 |
-| [cymbal-air-toolbox-demo](https://github.com/hamids-ai-automations/cymbal-air-toolbox-demo) | Demo of a customer service agent (Cymbal Air) using LangGraph, Tools, and RAG to interact with Google Cloud Databases via MCP Toolbox. | Python | 0 | 0 | fork | 2026-11-21 |
 | [pubchem-finder](https://github.com/hamids-ai-automations/pubchem-finder) | Molecular similarity search over PubChem with RDKit: CLI, MCP server for Claude, local fingerprint index | Python | 0 | 0 | fork | 2026-11-20 |
 | [ai-code-inspector](https://github.com/hamids-ai-automations/ai-code-inspector) | An automated AI code reviewer built with FastAPI, Google Gemini 1.5 Flash, and GitHub Webhooks that delivers instant code feedback on Pull Requests | Python | 0 | 0 | fork | 2026-11-15 |
 | [OpnForm](https://github.com/hamids-ai-automations/OpnForm) | Beautiful Open-Source Form Builder | PHP | 0 | 0 | fork | 2026-11-15 |

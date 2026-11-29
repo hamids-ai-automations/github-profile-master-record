@@ -1,0 +1,14 @@
+{
+  "full_name": "hamids-ai-automations/agent-ops",
+  "url": "https://github.com/hamids-ai-automations/agent-ops",
+  "description": "Tier-2 cloud scheduler + state ledger for the hamids-ai-automations 30-minute contribution loop",
+  "owner": "hamids-ai-automations",
+  "is_fork": false,
+  "stars": 0,
+  "language": "Python",
+  "commits": 10,
+  "pull_requests": 0,
+  "issues": 0,
+  "reviews": 0,
+  "owned_by_profile": true
+}

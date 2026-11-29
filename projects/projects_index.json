@@ -1,15 +1,15 @@
 {
   "generated_from": "MASTER_DATABASE.json",
-  "count": 105,
+  "count": 106,
   "projects": [
     {
-      "name": "proeventsolutions-pk",
-      "full_name": "hamids-ai-automations/proeventsolutions-pk",
-      "url": "https://github.com/hamids-ai-automations/proeventsolutions-pk",
-      "documentation": "projects/individual_projects/proeventsolutions-pk.md",
-      "live_url": null,
-      "language": "HTML",
-      "stars": 0,
+      "name": "hamids-ai-automations",
+      "full_name": "hamids-ai-automations/hamids-ai-automations",
+      "url": "https://github.com/hamids-ai-automations/hamids-ai-automations",
+      "documentation": "projects/individual_projects/hamids-ai-automations.md",
+      "live_url": "https://marvis.web.app/",
+      "language": null,
+      "stars": 1,
       "status": "active",
       "is_fork": false
     },
@@ -32,6 +32,17 @@
       "live_url": null,
       "language": "Python",
       "stars": 1,
+      "status": "active",
+      "is_fork": false
+    },
+    {
+      "name": "proeventsolutions-pk",
+      "full_name": "hamids-ai-automations/proeventsolutions-pk",
+      "url": "https://github.com/hamids-ai-automations/proeventsolutions-pk",
+      "documentation": "projects/individual_projects/proeventsolutions-pk.md",
+      "live_url": null,
+      "language": "HTML",
+      "stars": 0,
       "status": "active",
       "is_fork": false
     },
@@ -142,17 +153,6 @@
       "live_url": null,
       "language": "Python",
       "stars": 0,
-      "status": "active",
-      "is_fork": false
-    },
-    {
-      "name": "hamids-ai-automations",
-      "full_name": "hamids-ai-automations/hamids-ai-automations",
-      "url": "https://github.com/hamids-ai-automations/hamids-ai-automations",
-      "documentation": "projects/individual_projects/hamids-ai-automations.md",
-      "live_url": "https://marvis.web.app/",
-      "language": null,
-      "stars": 1,
       "status": "active",
       "is_fork": false
     },
@@ -487,11 +487,33 @@
       "is_fork": false
     },
     {
+      "name": "cymbal-air-toolbox-demo",
+      "full_name": "hamids-ai-automations/cymbal-air-toolbox-demo",
+      "url": "https://github.com/hamids-ai-automations/cymbal-air-toolbox-demo",
+      "documentation": "projects/individual_projects/cymbal-air-toolbox-demo.md",
+      "live_url": "https://github.com/googleapis/genai-toolbox/",
+      "language": "Python",
+      "stars": 0,
+      "status": "fork",
+      "is_fork": true
+    },
+    {
       "name": "mlflow",
       "full_name": "hamids-ai-automations/mlflow",
       "url": "https://github.com/hamids-ai-automations/mlflow",
       "documentation": "projects/individual_projects/mlflow.md",
       "live_url": "https://mlflow.org",
+      "language": "Python",
+      "stars": 0,
+      "status": "fork",
+      "is_fork": true
+    },
+    {
+      "name": "fishid-studio",
+      "full_name": "hamids-ai-automations/fishid-studio",
+      "url": "https://github.com/hamids-ai-automations/fishid-studio",
+      "documentation": "projects/individual_projects/fishid-studio.md",
+      "live_url": "https://fishid.tech",
       "language": "Python",
       "stars": 0,
       "status": "fork",
@@ -548,17 +570,6 @@
       "documentation": "projects/individual_projects/k8s-ai-bench.md",
       "live_url": "",
       "language": "Go",
-      "stars": 0,
-      "status": "fork",
-      "is_fork": true
-    },
-    {
-      "name": "cymbal-air-toolbox-demo",
-      "full_name": "hamids-ai-automations/cymbal-air-toolbox-demo",
-      "url": "https://github.com/hamids-ai-automations/cymbal-air-toolbox-demo",
-      "documentation": "projects/individual_projects/cymbal-air-toolbox-demo.md",
-      "live_url": "https://github.com/googleapis/genai-toolbox/",
-      "language": "Python",
       "stars": 0,
       "status": "fork",
       "is_fork": true

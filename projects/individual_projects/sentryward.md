@@ -18,7 +18,7 @@
 | Issues (open / closed) | 0 / 0 |
 | Pull requests (open / merged) | 0 / 0 |
 | Releases | 0 |
-| Contributors | 6 |
+| Contributors | 5 |
 | Size | 3403 KB |
 | Topics | - |
 

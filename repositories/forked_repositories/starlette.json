@@ -80,7 +80,7 @@
     "ci_enabled": true
   },
   "contributors": {
-    "count": 349,
+    "count": 348,
     "anonymous_included": false
   },
   "technology": {
@@ -114,6 +114,6 @@
     "https://pyyaml.org/wiki/PyYAMLDocumentation"
   ],
   "documentation_status": "documented",
-  "detail_refreshed_at": "2026-11-28T10:44:56+00:00",
-  "detail_source": "cached"
+  "detail_refreshed_at": "2026-11-29T10:49:24+00:00",
+  "detail_source": "api"
 }

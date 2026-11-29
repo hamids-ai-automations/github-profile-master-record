@@ -7,7 +7,7 @@
   "homepage": "https://mlflow.org",
   "created_at": "2026-11-29T03:30:14Z",
   "updated_at": "2026-11-29T03:30:14Z",
-  "pushed_at": "2026-11-29T03:28:24Z",
+  "pushed_at": "2026-11-29T05:58:41Z",
   "default_branch": "master",
   "last_commit_at": "2026-11-29T03:26:08Z",
   "visibility": "public",
@@ -47,7 +47,7 @@
   "releases_count": 0,
   "releases": [],
   "tags_count": 240,
-  "branches_count": 202,
+  "branches_count": 205,
   "discussions_count": 0,
   "deployments_count": 0,
   "environments_count": 0,
@@ -57,7 +57,7 @@
   "has_projects": true,
   "has_discussions": false,
   "topics": [],
-  "size_kb": 1524367,
+  "size_kb": 1524361,
   "readme": {
     "path": "README.md",
     "html_url": "https://github.com/hamids-ai-automations/mlflow/blob/master/README.md",
@@ -214,6 +214,6 @@
     "https://demo.mlflow.org/#/experiments/1/traces?startTimeLabel=CUSTOM&startTime=2026-04-17T16%3A47%3A15.258Z&endTime=2026-04-24T21%3A20%3A50.781Z"
   ],
   "documentation_status": "documented",
-  "detail_refreshed_at": "2026-11-29T03:45:20+00:00",
+  "detail_refreshed_at": "2026-11-29T10:48:58+00:00",
   "detail_source": "api"
 }

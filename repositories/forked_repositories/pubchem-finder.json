@@ -89,7 +89,7 @@
     "ci_enabled": true
   },
   "contributors": {
-    "count": 13,
+    "count": 12,
     "anonymous_included": false
   },
   "technology": {
@@ -126,6 +126,6 @@
     "http://127.0.0.1:8000/mcp"
   ],
   "documentation_status": "documented",
-  "detail_refreshed_at": "2026-11-28T10:44:47+00:00",
-  "detail_source": "cached"
+  "detail_refreshed_at": "2026-11-29T10:49:05+00:00",
+  "detail_source": "api"
 }

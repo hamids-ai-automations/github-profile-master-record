@@ -6,10 +6,11 @@
       "profile_website",
       "social_account",
       "profile_readme_link",
-      "repository_readme_link",
-      "repository_homepage"
+      "repository_homepage",
+      "repository_readme_link"
     ],
     "related_resources": [
+      "hamids-ai-automations/hamids-ai-automations",
       "hamids-ai-automations/marvis-portfolio",
       "hamids-ai-automations/github-profile-master-record",
       "hamids-ai-automations/marvis-streamlit-dashboard",
@@ -18,7 +19,6 @@
       "hamids-ai-automations/ghl-servicepro-theme",
       "hamids-ai-automations/servicenow-ultimate-mcp",
       "hamids-ai-automations/shopify-growth-mcp",
-      "hamids-ai-automations/hamids-ai-automations",
       "hamids-ai-automations/ghl-devops-toolkit",
       "hamids-ai-automations/envscope",
       "hamids-ai-automations/searchpulse-ai",
@@ -160,13 +160,13 @@
       "repository_readme_link"
     ],
     "related_resources": [
+      "hamids-ai-automations/hamids-ai-automations",
       "hamids-ai-automations/marvis-portfolio",
       "hamids-ai-automations/marvis-streamlit-dashboard",
       "hamids-ai-automations/firebase-ai-starter-kit",
       "hamids-ai-automations/adwaste-intelligence",
       "hamids-ai-automations/ghl-servicepro-theme",
       "hamids-ai-automations/servicenow-ultimate-mcp",
-      "hamids-ai-automations/hamids-ai-automations",
       "hamids-ai-automations/ghl-devops-toolkit",
       "hamids-ai-automations/searchpulse-ai",
       "hamids-ai-automations/pinvault-pinterest-downloader",
@@ -188,42 +188,6 @@
     ],
     "related_resources": [],
     "source": "profile README",
-    "verified": null
-  },
-  {
-    "url": "https://proeventsolutions.pk",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/proeventsolutions-pk"
-    ],
-    "source": "README of hamids-ai-automations/proeventsolutions-pk",
-    "verified": null
-  },
-  {
-    "url": "https://wa.me/923074647635",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/proeventsolutions-pk"
-    ],
-    "source": "README of hamids-ai-automations/proeventsolutions-pk",
-    "verified": null
-  },
-  {
-    "url": "https://wa.me/923074647635`",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/proeventsolutions-pk"
-    ],
-    "source": "README of hamids-ai-automations/proeventsolutions-pk",
     "verified": null
   },
   {
@@ -458,6 +422,42 @@
       "hamids-ai-automations/github-profile-master-record"
     ],
     "source": "README of hamids-ai-automations/github-profile-master-record",
+    "verified": null
+  },
+  {
+    "url": "https://proeventsolutions.pk",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/proeventsolutions-pk"
+    ],
+    "source": "README of hamids-ai-automations/proeventsolutions-pk",
+    "verified": null
+  },
+  {
+    "url": "https://wa.me/923074647635",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/proeventsolutions-pk"
+    ],
+    "source": "README of hamids-ai-automations/proeventsolutions-pk",
+    "verified": null
+  },
+  {
+    "url": "https://wa.me/923074647635`",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/proeventsolutions-pk"
+    ],
+    "source": "README of hamids-ai-automations/proeventsolutions-pk",
     "verified": null
   },
   {
@@ -1283,6 +1283,150 @@
     "verified": null
   },
   {
+    "url": "https://github.com/googleapis/genai-toolbox",
+    "type": "live_site",
+    "relationships": [
+      "repository_homepage"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/cymbal-air-toolbox-demo"
+    ],
+    "source": "repository hamids-ai-automations/cymbal-air-toolbox-demo",
+    "verified": null
+  },
+  {
+    "url": "https://forms.gle/dJUdMEbUu7k3TmT4A",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/cymbal-air-toolbox-demo"
+    ],
+    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
+    "verified": null
+  },
+  {
+    "url": "https://forms.gle/3AknwhhWv2pWw46Q8",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/cymbal-air-toolbox-demo"
+    ],
+    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
+    "verified": null
+  },
+  {
+    "url": "https://www.promptingguide.ai/techniques/rag",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/cymbal-air-toolbox-demo"
+    ],
+    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
+    "verified": null
+  },
+  {
+    "url": "https://www.promptingguide.ai/agents/introduction",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/cymbal-air-toolbox-demo"
+    ],
+    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
+    "verified": null
+  },
+  {
+    "url": "https://mcp-toolbox.dev/documentation/introduction",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/cymbal-air-toolbox-demo"
+    ],
+    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
+    "verified": null
+  },
+  {
+    "url": "https://mcp-toolbox.dev/documentation/introduction/#install-toolbox",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/cymbal-air-toolbox-demo"
+    ],
+    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
+    "verified": null
+  },
+  {
+    "url": "https://storage.googleapis.com/genai-toolbox/v$VERSION/linux/amd64/toolbox",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/cymbal-air-toolbox-demo"
+    ],
+    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
+    "verified": null
+  },
+  {
+    "url": "https://mcp-toolbox.dev/documentation/introduction/#run-toolbox",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/cymbal-air-toolbox-demo"
+    ],
+    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
+    "verified": null
+  },
+  {
+    "url": "https://mcp-toolbox.dev/documentation/deploy-to/cloud-run",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/cymbal-air-toolbox-demo"
+    ],
+    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
+    "verified": null
+  },
+  {
+    "url": "https://mcp-toolbox.dev/documentation/getting-started",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/cymbal-air-toolbox-demo"
+    ],
+    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
+    "verified": null
+  },
+  {
+    "url": "https://mcp-toolbox.dev/documentation/configuration",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/cymbal-air-toolbox-demo"
+    ],
+    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
+    "verified": null
+  },
+  {
     "url": "https://mlflow.org",
     "type": "live_site",
     "relationships": [
@@ -1631,6 +1775,105 @@
       "hamids-ai-automations/mlflow"
     ],
     "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://fishid.tech",
+    "type": "live_site",
+    "relationships": [
+      "repository_homepage",
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/fishid-studio"
+    ],
+    "source": "repository hamids-ai-automations/fishid-studio",
+    "verified": null
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.24451918",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/fishid-studio"
+    ],
+    "source": "README of hamids-ai-automations/fishid-studio",
+    "verified": null
+  },
+  {
+    "url": "https://zenodo.org/badge/1467922496.svg",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/fishid-studio"
+    ],
+    "source": "README of hamids-ai-automations/fishid-studio",
+    "verified": null
+  },
+  {
+    "url": "http://localhost:8080`",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/fishid-studio",
+      "hamids-ai-automations/AirKube",
+      "hamids-ai-automations/rag-docker"
+    ],
+    "source": "README of hamids-ai-automations/fishid-studio",
+    "verified": null
+  },
+  {
+    "url": "http://localhost:8000/docs`",
+    "type": "documentation",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/fishid-studio"
+    ],
+    "source": "README of hamids-ai-automations/fishid-studio",
+    "verified": null
+  },
+  {
+    "url": "https://www.linkedin.com/in/viniciecomp",
+    "type": "social",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/fishid-studio"
+    ],
+    "source": "README of hamids-ai-automations/fishid-studio",
+    "verified": null
+  },
+  {
+    "url": "https://contrib.rocks/image?repo=viniciusscience/fishid-studio",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/fishid-studio"
+    ],
+    "source": "README of hamids-ai-automations/fishid-studio",
+    "verified": null
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.24451918}",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/fishid-studio"
+    ],
+    "source": "README of hamids-ai-automations/fishid-studio",
     "verified": null
   },
   {
@@ -2116,150 +2359,6 @@
     "verified": null
   },
   {
-    "url": "https://github.com/googleapis/genai-toolbox",
-    "type": "live_site",
-    "relationships": [
-      "repository_homepage"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/cymbal-air-toolbox-demo"
-    ],
-    "source": "repository hamids-ai-automations/cymbal-air-toolbox-demo",
-    "verified": null
-  },
-  {
-    "url": "https://forms.gle/dJUdMEbUu7k3TmT4A",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/cymbal-air-toolbox-demo"
-    ],
-    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
-    "verified": null
-  },
-  {
-    "url": "https://forms.gle/3AknwhhWv2pWw46Q8",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/cymbal-air-toolbox-demo"
-    ],
-    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
-    "verified": null
-  },
-  {
-    "url": "https://www.promptingguide.ai/techniques/rag",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/cymbal-air-toolbox-demo"
-    ],
-    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
-    "verified": null
-  },
-  {
-    "url": "https://www.promptingguide.ai/agents/introduction",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/cymbal-air-toolbox-demo"
-    ],
-    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
-    "verified": null
-  },
-  {
-    "url": "https://mcp-toolbox.dev/documentation/introduction",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/cymbal-air-toolbox-demo"
-    ],
-    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
-    "verified": null
-  },
-  {
-    "url": "https://mcp-toolbox.dev/documentation/introduction/#install-toolbox",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/cymbal-air-toolbox-demo"
-    ],
-    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
-    "verified": null
-  },
-  {
-    "url": "https://storage.googleapis.com/genai-toolbox/v$VERSION/linux/amd64/toolbox",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/cymbal-air-toolbox-demo"
-    ],
-    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
-    "verified": null
-  },
-  {
-    "url": "https://mcp-toolbox.dev/documentation/introduction/#run-toolbox",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/cymbal-air-toolbox-demo"
-    ],
-    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
-    "verified": null
-  },
-  {
-    "url": "https://mcp-toolbox.dev/documentation/deploy-to/cloud-run",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/cymbal-air-toolbox-demo"
-    ],
-    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
-    "verified": null
-  },
-  {
-    "url": "https://mcp-toolbox.dev/documentation/getting-started",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/cymbal-air-toolbox-demo"
-    ],
-    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
-    "verified": null
-  },
-  {
-    "url": "https://mcp-toolbox.dev/documentation/configuration",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/cymbal-air-toolbox-demo"
-    ],
-    "source": "README of hamids-ai-automations/cymbal-air-toolbox-demo",
-    "verified": null
-  },
-  {
     "url": "https://pypi.org/project/pubchem-finder",
     "type": "live_site",
     "relationships": [
@@ -2652,19 +2751,6 @@
       "hamids-ai-automations/AirKube"
     ],
     "source": "repository hamids-ai-automations/AirKube",
-    "verified": null
-  },
-  {
-    "url": "http://localhost:8080`",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/AirKube",
-      "hamids-ai-automations/rag-docker"
-    ],
-    "source": "README of hamids-ai-automations/AirKube",
     "verified": null
   },
   {

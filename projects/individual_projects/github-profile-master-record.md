@@ -19,7 +19,7 @@
 | Pull requests (open / merged) | 0 / 0 |
 | Releases | 0 |
 | Contributors | 2 |
-| Size | 7422 KB |
+| Size | 7758 KB |
 | Topics | - |
 
 ## Objectives
@@ -33,7 +33,7 @@ No explicit feature list found in the README.
 ## Technical architecture
 
 - **Top-level directories:** .github, achievements, automation, contributions, history, profile, projects, repositories, resources
-- **Total files (tracked in default branch):** 450
+- **Total files (tracked in default branch):** 453
 - **CI workflows:** .github/workflows/automatic-profile-sync.yml, .github/workflows/initial-data-collection.yml, .github/workflows/scheduled-full-sync.yml, .github/workflows/validate-master-data.yml
 - **Test files detected:** 8
 
@@ -112,7 +112,7 @@ Full README: https://github.com/hamids-ai-automations/github-profile-master-reco
 ```markdown
 # Muhammad Hamid — GitHub Master Record
 
-> Single source of truth for the complete GitHub history of [@hamids-ai-automations](https://github.com/hamids-ai-automations). **Last synchronized:** 2026-11-29T10:49:45+00:00
+> Single source of truth for the complete GitHub history of [@hamids-ai-automations](https://github.com/hamids-ai-automations). **Last synchronized:** 2026-11-29T13:23:14+00:00
 
 AI Automation Engineer | MCP servers, agent evals and permission-gated automation | Python. Building open-source agent tooling for real business systems.
 
@@ -142,9 +142,9 @@ Python (68.39%), TypeScript (19.26%), JavaScript (3.63%), HTML (2.14%), Go (1.71
 
 | Repository | Description | Language | Stars | Forks | Status | Last push |
 | --- | --- | --- | --- | --- | --- | --- |
-| [hamids-ai-automations](https://github.com/hamids-ai-automations/hamids-ai-automations) | AI Automation Engineer building open-source agentic systems: MCP servers, eval harnesses, Python automation and API integrations. Portfolio: marvis.web.app | - | 1 | 0 | active | 2026-11-29 |
 | [marvis-portfolio](https://github.com/hamids-ai-automations/marvis-portfolio) | Automated GitHub-driven portfolio for Muhammad Hamid — AI Automation Engineer. Static site generated from github-profile-master-record and deployed to Firebase Hosting. | TypeScript | 1 | 0 | active | 2026-11-29 |
 | [github-profile-master-record](https://github.com/hamids-ai-automations/github-profile-master-record) | Permanent, automatically synchronized master record of the hamids-ai-automations GitHub profile | Python | 1 | 0 | active | 2026-11-29 |
+| [hamids-ai-automations](https://github.com/hamids-ai-automations/hamids-ai-automations) | AI Automation Engineer building open-source agentic systems: MCP servers, eval harnesses, Python automation and API integrations. Portfolio: marvis.web.app | - | 1 | 0 | active | 2026-11-29 |
 | [servicenow-ultimate-mcp](https://github.com/hamids-ai-automations/servicenow-ultimate-mcp) | Enterprise operations console and reference control plane for the ServiceNow Ultimate MCP server - ITSM, CMDB, workflows, analytics and an LLM-powered natural-language query console. | TypeScript | 1 | 0 | active | 2026-11-24 |
 | [shopify-growth-mcp](https://github.com/hamids-ai-automations/shopify-growth-mcp) | Production-grade Shopify Growth MCP Server: 61 MCP tools for AI store operations, SEO audits, GEO readiness, deterministic analytics, inventory intelligence, feed quality and safe marketing workflows. Model Context Protocol for Claude, Cursor, VS Code, Codex. TypeScript, MIT. | TypeScript | 1 | 0 | active | 2026-11-23 |
 | [ghl-automation-engine](https://github.com/hamids-ai-automations/ghl-automation-engine) | Contract-first HighLevel (GoHighLevel) engine: honest pagination, single-flight OAuth refresh, PII-safe logging, signed webhook intake with replay protection, and an offline mock with fault injection. 83 tests, zero runtime dependencies. | Python | 1 | 0 | active | 2026-11-22 |
@@ -195,26 +195,35 @@ python automation/validate.py                 # full gate: schema, links, tests
 
 ## Latest changes in this sync
 
-- **profile_updated** — Profile information changed: profile_readme
-- **repository_updated** — hamids-ai-automations/hamids-ai-automations updated: pushed_at, readme
 - **repository_updated** — hamids-ai-automations/marvis-portfolio updated: pushed_at
 - **repository_updated** — hamids-ai-automations/github-profile-master-record updated: pushed_at, readme
-- **repository_updated** — hamids-ai-automations/cymbal-air-toolbox-demo updated: pushed_at
-- **repository_updated** — hamids-ai-automations/mlflow updated: pushed_at
-- **repository_added** — New repository discovered: hamids-ai-automations/fishid-studio
-- **external_links_added** — 7 new external link(s) discovered.
-- **contributions_updated** — 1 new pull request / issue record(s) detected.
 
 ## Recently pushed repositories
 
 | Repository | Last push | Language |
 | --- | --- | --- |
-| [hamids-ai-automations](https://github.com/hamids-ai-automations/hamids-ai-automations) | 2026-11-29 | - |
 | [marvis-portfolio](https://github.com/hamids-ai-automations/marvis-portfolio) | 2026-11-29 | TypeScript |
 | [github-profile-master-record](https://github.com/hamids-ai-automations/github-profile-master-record) | 2026-11-29 | Python |
+| [hamids-ai-automations](https://github.com/hamids-ai-automations/hamids-ai-automations) | 2026-11-29 | - |
 | [proeventsolutions-pk](https://github.com/hamids-ai-automations/proeventsolutions-pk) | 2026-11-28 | HTML |
 | [marvis-commerce-os](https://github.com/hamids-ai-automations/marvis-commerce-os) | 2026-11-28 | - |
 | [marvis-streamlit-dashboard](https://github.com/hamids-ai-automations/marvis-streamlit-dashboard) | 2026-11-28 | Python |
 | [firebase-ai-starter-kit](https://github.com/hamids-ai-automations/firebase-ai-starter-kit) | 2026-11-28 | TypeScript |
-| [agentshield-ai](https://gi
+| [agentshield-ai](https://github.com/hamids-ai-automations/agentshield-ai) | 2026-11-27 | Python |
+
+## Data quality
+
+| Check | Value |
+| --- | --- |
+| total repositories discovered | 106 |
+| total repositories documented | 104 |
+| documentation coverage percent | 98.11 |
+| repositories without description | 7 |
+| total projects | 106 |
+| total contributions | 171 |
+| total external links | 856 |
+| total gists | 0 |
+| total releases | 7 |
+| total packages | 0 |
+| missing optional fields | ['hamids-ai-automations/ghl-servicepro-theme: description', 'hamids-ai-automations/langchain-goog
 ```

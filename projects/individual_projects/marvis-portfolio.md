@@ -19,7 +19,7 @@
 | Pull requests (open / merged) | 0 / 0 |
 | Releases | 0 |
 | Contributors | 2 |
-| Size | 886 KB |
+| Size | 891 KB |
 | Topics | - |
 
 ## Objectives
@@ -38,7 +38,7 @@
 ## Technical architecture
 
 - **Top-level directories:** .github, data, docs, public, scripts, src
-- **Total files (tracked in default branch):** 112
+- **Total files (tracked in default branch):** 113
 - **CI workflows:** .github/workflows/ci.yml, .github/workflows/firebase-deploy.yml, .github/workflows/live-check.yml, .github/workflows/sync-master-record.yml
 - **Test files detected:** 0
 
@@ -46,7 +46,7 @@
 
 | Language | Bytes |
 | --- | --- |
-| TypeScript | 374544 |
+| TypeScript | 376553 |
 | JavaScript | 12549 |
 | CSS | 6369 |
 

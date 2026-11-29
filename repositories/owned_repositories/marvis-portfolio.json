@@ -7,9 +7,9 @@
   "homepage": null,
   "created_at": "2026-11-25T01:04:26Z",
   "updated_at": "2026-11-26T14:57:57Z",
-  "pushed_at": "2026-11-29T12:57:03Z",
+  "pushed_at": "2026-11-29T19:17:32Z",
   "default_branch": "main",
-  "last_commit_at": "2026-11-29T12:57:02Z",
+  "last_commit_at": "2026-11-29T19:17:29Z",
   "visibility": "public",
   "is_private": false,
   "archived": false,
@@ -21,11 +21,11 @@
   "license_name": null,
   "language": "TypeScript",
   "languages": {
-    "TypeScript": 374544,
+    "TypeScript": 376553,
     "JavaScript": 12549,
     "CSS": 6369
   },
-  "language_total_size": 393462,
+  "language_total_size": 395471,
   "stars": 1,
   "forks": 0,
   "watchers": 0,
@@ -39,7 +39,7 @@
   "tags_count": 0,
   "branches_count": 1,
   "discussions_count": 0,
-  "deployments_count": 34,
+  "deployments_count": 37,
   "environments_count": 1,
   "packages_count": 0,
   "has_issues": true,
@@ -47,7 +47,7 @@
   "has_projects": true,
   "has_discussions": false,
   "topics": [],
-  "size_kb": 886,
+  "size_kb": 891,
   "readme": {
     "path": "README.md",
     "html_url": "https://github.com/hamids-ai-automations/marvis-portfolio/blob/main/README.md",
@@ -58,8 +58,8 @@
   },
   "tree": {
     "truncated": false,
-    "total_files": 112,
-    "total_entries": 138,
+    "total_files": 113,
+    "total_entries": 139,
     "top_level_directories": [
       ".github",
       "data",
@@ -132,6 +132,6 @@
     "https://wa.me/923167417135"
   ],
   "documentation_status": "documented",
-  "detail_refreshed_at": "2026-11-29T13:22:54+00:00",
+  "detail_refreshed_at": "2026-11-29T21:45:50+00:00",
   "detail_source": "api"
 }

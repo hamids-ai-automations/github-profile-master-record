@@ -1283,6 +1283,357 @@
     "verified": null
   },
   {
+    "url": "https://mlflow.org",
+    "type": "live_site",
+    "relationships": [
+      "repository_homepage",
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "repository hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/logo.svg",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://mlflow.org/llm-tracing",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://mlflow.org/llm-evaluation",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://mlflow.org/ai-monitoring",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://mlflow.org/prompt-optimization",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://mlflow.org/docs/latest/genai/tracing",
+    "type": "documentation",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://mlflow.org/docs/latest/genai/eval-monitor",
+    "type": "documentation",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://mlflow.org/docs/latest/genai/prompt-registry",
+    "type": "documentation",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://mlflow.org/docs/latest/genai/governance/ai-gateway",
+    "type": "documentation",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://mlflow.org/docs/latest/genai",
+    "type": "documentation",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://pypi.org/project/mlflow",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://pepy.tech/projects/mlflow",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://twitter.com/intent/follow?screen_name=mlflow",
+    "type": "social",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://www.linkedin.com/company/mlflow-org",
+    "type": "social",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow",
+      "hamids-ai-automations/hive"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://deepwiki.com/badge.svg",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow",
+      "hamids-ai-automations/mcp-memory-service"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://deepwiki.com/mlflow/mlflow",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://demo.mlflow.org",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://mlflow.org/docs/latest",
+    "type": "documentation",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://mlflow.org/blog",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://lu.ma/mlflow?k=c",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://mlflow.org/docs/latest/genai/tracing/quickstart",
+    "type": "documentation",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://mlflow.org/wizard/setup.sh",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "http://localhost:5000",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "http://localhost:5000`",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://opentelemetry.io",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/readme-tracing.png",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
+    "url": "https://demo.mlflow.org/#/experiments/1/traces?startTimeLabel=CUSTOM&startTime=2026-04-17T16%3A47%3A15.258Z&endTime=2026-04-24T21%3A20%3A50.781Z",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/mlflow"
+    ],
+    "source": "README of hamids-ai-automations/mlflow",
+    "verified": null
+  },
+  {
     "url": "https://trio.readthedocs.io",
     "type": "live_site",
     "relationships": [
@@ -4576,18 +4927,6 @@
   },
   {
     "url": "https://pypi.org/project/mcp-memory-service",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/mcp-memory-service"
-    ],
-    "source": "README of hamids-ai-automations/mcp-memory-service",
-    "verified": null
-  },
-  {
-    "url": "https://deepwiki.com/badge.svg",
     "type": "website",
     "relationships": [
       "repository_readme_link"
@@ -9346,18 +9685,6 @@
   {
     "url": "https://www.linkedin.com/company/teamaden",
     "type": "social",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/hive"
-    ],
-    "source": "README of hamids-ai-automations/hive",
-    "verified": null
-  },
-  {
-    "url": "https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff",
-    "type": "website",
     "relationships": [
       "repository_readme_link"
     ],

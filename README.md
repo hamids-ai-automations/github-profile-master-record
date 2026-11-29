@@ -1,6 +1,6 @@
 # Muhammad Hamid — GitHub Master Record
 
-> Single source of truth for the complete GitHub history of [@hamids-ai-automations](https://github.com/hamids-ai-automations). **Last synchronized:** 2026-11-28T22:48:19+00:00
+> Single source of truth for the complete GitHub history of [@hamids-ai-automations](https://github.com/hamids-ai-automations). **Last synchronized:** 2026-11-29T03:45:35+00:00
 
 AI Automation Engineer | MCP servers, agent evals and permission-gated automation | Python. Building open-source agent tooling for real business systems.
 
@@ -10,21 +10,21 @@ AI Automation Engineer | MCP servers, agent evals and permission-gated automatio
 
 | Metric | Value |
 | --- | --- |
-| Repositories (owned / forked) | 44 / 60 |
-| Projects documented | 104 |
+| Repositories (owned / forked) | 44 / 61 |
+| Projects documented | 105 |
 | Public gists | 0 |
-| Live websites | 68 |
+| Live websites | 69 |
 | Releases tracked | 7 |
-| External links | 822 |
+| External links | 849 |
 | Pull requests authored | 169 |
 | Issues authored | 1 |
 | Commits (last 12 months) | 314 |
-| Total contributions (last 12 months) | 585 |
+| Total contributions (last 12 months) | 586 |
 | Followers | 4 |
 
 ## Main technologies
 
-Python (69.89%), TypeScript (17.03%), JavaScript (3.35%), HTML (2.43%), Go (1.95%), PHP (1.14%), Vue (0.98%), Shell (0.66%)
+Python (68.39%), TypeScript (19.28%), JavaScript (3.63%), HTML (2.15%), Go (1.71%), PHP (1.0%), Vue (0.86%), Shell (0.61%)
 
 ## Important projects
 
@@ -83,12 +83,11 @@ python automation/validate.py                 # full gate: schema, links, tests
 
 ## Latest changes in this sync
 
-- **repository_updated** — hamids-ai-automations/proeventsolutions-pk updated: pushed_at
+- **repository_updated** — hamids-ai-automations/proeventsolutions-pk updated: languages, pushed_at
 - **repository_updated** — hamids-ai-automations/marvis-portfolio updated: pushed_at
 - **repository_updated** — hamids-ai-automations/github-profile-master-record updated: pushed_at, readme
-- **repository_added** — New repository discovered: hamids-ai-automations/trio
-- **external_links_added** — 21 new external link(s) discovered.
-- **contributions_updated** — 1 new pull request / issue record(s) detected.
+- **repository_added** — New repository discovered: hamids-ai-automations/mlflow
+- **external_links_added** — 27 new external link(s) discovered.
 
 ## Recently pushed repositories
 
@@ -107,13 +106,13 @@ python automation/validate.py                 # full gate: schema, links, tests
 
 | Check | Value |
 | --- | --- |
-| total repositories discovered | 104 |
-| total repositories documented | 102 |
-| documentation coverage percent | 98.08 |
+| total repositories discovered | 105 |
+| total repositories documented | 103 |
+| documentation coverage percent | 98.1 |
 | repositories without description | 7 |
-| total projects | 104 |
+| total projects | 105 |
 | total contributions | 170 |
-| total external links | 822 |
+| total external links | 849 |
 | total gists | 0 |
 | total releases | 7 |
 | total packages | 0 |
@@ -121,7 +120,7 @@ python automation/validate.py                 # full gate: schema, links, tests
 | unavailable sources | ['packages unavailable: HTTP 422 for https://api.github.com/users/hamids-ai-automations/packages?package_type=pypi: {"message":"The package_type parameter is invalid.","documentation_url":"https://docs.github.com/rest/packages/packages#list-packages-for-a-user","status":"422"}'] |
 | validation errors | 0 |
 | validation warnings | 2 |
-| last validated | 2026-11-28T22:48:19+00:00 |
+| last validated | 2026-11-29T03:45:35+00:00 |
 
 ## Documentation map
 

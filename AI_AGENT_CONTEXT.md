@@ -2,7 +2,7 @@
 
 **Owner:** Muhammad Hamid (@hamids-ai-automations) — AI Automation Engineer | MCP servers, agent evals and permission-gated automation | Python. Building open-source agent tooling for real business systems.
 
-**Last synchronized:** 2026-11-28T22:48:19+00:00
+**Last synchronized:** 2026-11-29T03:45:35+00:00
 
 ## How to use this repository
 
@@ -21,10 +21,10 @@
 
 ## Profile facts
 
-- Total repositories documented: 104 (44 owned, 60 forked)
+- Total repositories documented: 105 (44 owned, 61 forked)
 - Active owned repositories: 44; archived: 0
-- Live websites: 68
-- Languages in use: Python, TypeScript, JavaScript, HTML, Go, PHP, Vue, Shell, CSS, MDX, Swift, TLA, Jinja, Kotlin, SCSS, Svelte, Jupyter Notebook, Java, C#, PowerShell, Makefile, Dockerfile, Rust, Go Template, Blade, C, Handlebars, Dart, TSQL, PLpgSQL, Batchfile, Nix, Slim, HCL, Astro, C++, Gherkin, Ruby, Inno Setup, CMake, Mermaid, Mako, WGSL, Tape, Cython, Procfile, Rich Text Format
+- Live websites: 69
+- Languages in use: Python, TypeScript, JavaScript, HTML, Go, PHP, Vue, Shell, CSS, MDX, Swift, TLA, Jinja, Kotlin, SCSS, Java, Svelte, Jupyter Notebook, C#, PowerShell, R, Makefile, Dockerfile, Rust, Go Template, Blade, Scala, C, Handlebars, Dart, TSQL, PLpgSQL, Batchfile, Nix, Slim, HCL, Astro, C++, Gherkin, Mako, Ruby, Inno Setup, CMake, Mermaid, WGSL, Tape, Cython, Procfile, Rich Text Format
 
 ## Key repositories
 
@@ -73,6 +73,7 @@
 - https://marvis.web.app/projects/gemini-agent-automation-toolkit → hamids-ai-automations/github-profile-master-record, hamids-ai-automations/gemini-agent-automation-toolkit
 - https://marvis.web.app/projects/gemini-agent-automation-toolkit.html** → hamids-ai-automations/github-profile-master-record, hamids-ai-automations/gemini-agent-automation-toolkit
 - https://musheabdulhakim.github.io/gohighlevel-php-sdk → hamids-ai-automations/github-profile-master-record, hamids-ai-automations/gohighlevel-php-sdk
+- https://mlflow.org → hamids-ai-automations/mlflow
 - https://trio.readthedocs.io → hamids-ai-automations/trio
 - https://gke-labs.github.io/k8s-ai-bench → hamids-ai-automations/k8s-ai-bench
 - https://github.com/googleapis/genai-toolbox → hamids-ai-automations/cymbal-air-toolbox-demo
@@ -97,7 +98,6 @@
 - https://evoila.github.io/meho → hamids-ai-automations/meho
 - https://aws-samples.github.io/sample-aws-genai-db-modernizer → hamids-ai-automations/sample-aws-genai-db-modernizer
 - https://aws-samples.github.io/sample-aws-genai-db-modernizer/other-ways-to-run-it → hamids-ai-automations/sample-aws-genai-db-modernizer
-- https://aws-samples.github.io/sample-aws-genai-db-modernizer/use-claude-code/#analyzing-your-own-database → hamids-ai-automations/sample-aws-genai-db-modernizer
 
 ## Frequently asked questions
 

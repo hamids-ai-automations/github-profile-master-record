@@ -1,23 +1,23 @@
 # Sync Status
 
-- **Last successful sync:** 2026-11-28T22:48:19+00:00
+- **Last successful sync:** 2026-11-29T03:45:35+00:00
 - **Sync mode:** incremental
 - **Triggered by:** automatic profile sync
-- **API requests this run:** 362
+- **API requests this run:** 365
 - **Failed API requests:** 0
-- **Runtime:** 41.4s
+- **Runtime:** 36.2s
 
 ## Data quality
 
 | Check | Value |
 | --- | --- |
-| total repositories discovered | 104 |
-| total repositories documented | 102 |
-| documentation coverage percent | 98.08 |
+| total repositories discovered | 105 |
+| total repositories documented | 103 |
+| documentation coverage percent | 98.1 |
 | repositories without description | 7 |
-| total projects | 104 |
+| total projects | 105 |
 | total contributions | 170 |
-| total external links | 822 |
+| total external links | 849 |
 | total gists | 0 |
 | total releases | 7 |
 | total packages | 0 |
@@ -25,7 +25,7 @@
 | unavailable sources | ['packages unavailable: HTTP 422 for https://api.github.com/users/hamids-ai-automations/packages?package_type=pypi: {"message":"The package_type parameter is invalid.","documentation_url":"https://docs.github.com/rest/packages/packages#list-packages-for-a-user","status":"422"}'] |
 | validation errors | 0 |
 | validation warnings | 2 |
-| last validated | 2026-11-28T22:48:19+00:00 |
+| last validated | 2026-11-29T03:45:35+00:00 |
 
 ## Automation schedule
 

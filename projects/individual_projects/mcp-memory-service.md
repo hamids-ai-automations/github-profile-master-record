@@ -85,10 +85,10 @@ No deployment configuration detected.
 
 - http://localhost:8000
 - http://localhost:8000`
+- https://deepwiki.com/badge.svg
 - https://mcpmemory.services
 - https://opensource.org/licenses/Apache-2.0
 - https://pypi.org/project/mcp-memory-service
-- https://deepwiki.com/badge.svg
 - https://deepwiki.com/doobidoo/mcp-memory-service
 - https://mcpmemory.services/assets/videos/knowledge-graph-3d.mp4
 - https://mcpmemory.services/assets/images/knowledge-graph-3d-poster.png

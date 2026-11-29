@@ -2,7 +2,7 @@
   "metadata": {
     "schema_version": "1.0.0",
     "username": "hamids-ai-automations",
-    "generated_at": "2026-11-28T22:48:19+00:00",
+    "generated_at": "2026-11-29T03:45:35+00:00",
     "source": "GitHub REST API v3 + GraphQL API v4",
     "generator": "github-profile-master-record/automation/sync.py",
     "canonical": true,
@@ -11,9 +11,9 @@
     "run": {
       "mode": "incremental",
       "trigger": "automatic profile sync",
-      "api_requests": 362,
+      "api_requests": 365,
       "failed_requests": 0,
-      "duration_seconds": 41.4,
+      "duration_seconds": 36.2,
       "failures": [
         "packages unavailable: HTTP 422 for https://api.github.com/users/hamids-ai-automations/packages?package_type=pypi: {\"message\":\"The package_type parameter is invalid.\",\"documentation_url\":\"https://docs.github.com/rest/packages/packages#list-packages-for-a-user\",\"status\":\"422\"}"
       ]
@@ -59,11 +59,11 @@
       }
     },
     "statistics": {
-      "public_repos": 104,
+      "public_repos": 105,
       "public_gists": 0,
       "followers": 4,
       "following": 2,
-      "owned_repositories_graphql": 104,
+      "owned_repositories_graphql": 105,
       "starred_repositories": 25,
       "total_contributions_last_year": 586,
       "total_commit_contributions": 314,
@@ -167,7 +167,7 @@
         "hireable": true,
         "bio": "AI Automation Engineer | MCP servers, agent evals and permission-gated automation | Python. Building open-source agent tooling for real business systems.",
         "twitter_username": null,
-        "public_repos": 104,
+        "public_repos": 105,
         "public_gists": 0,
         "followers": 4,
         "following": 2,
@@ -176,7 +176,7 @@
         "private_gists": 0,
         "total_private_repos": 3,
         "owned_private_repos": 3,
-        "disk_usage": 41957,
+        "disk_usage": 42347,
         "collaborators": 0,
         "two_factor_authentication": true,
         "plan": {
@@ -208,7 +208,7 @@
           "totalCount": 2
         },
         "repositories": {
-          "totalCount": 104
+          "totalCount": 105
         },
         "starredRepositories": {
           "totalCount": 25
@@ -354,7 +354,7 @@
     ],
     "achievements_highlights": {},
     "achievements_source": "https://github.com/hamids-ai-automations?tab=achievements",
-    "last_synced": "2026-11-28T22:48:19+00:00"
+    "last_synced": "2026-11-29T03:45:35+00:00"
   },
   "repositories": [
     {
@@ -366,9 +366,9 @@
       "homepage": null,
       "created_at": "2026-11-17T10:59:48Z",
       "updated_at": "2026-11-20T01:21:12Z",
-      "pushed_at": "2026-11-28T22:29:55Z",
+      "pushed_at": "2026-11-28T23:48:50Z",
       "default_branch": "main",
-      "last_commit_at": "2026-11-28T22:29:24Z",
+      "last_commit_at": "2026-11-28T23:48:20Z",
       "visibility": "public",
       "is_private": false,
       "archived": false,
@@ -380,12 +380,12 @@
       "license_name": "MIT License",
       "language": "HTML",
       "languages": {
-        "HTML": 4565866,
+        "HTML": 4580280,
         "CSS": 41512,
-        "JavaScript": 10909,
+        "JavaScript": 11666,
         "Python": 4697
       },
-      "language_total_size": 4622984,
+      "language_total_size": 4638155,
       "stars": 0,
       "forks": 0,
       "watchers": 0,
@@ -411,7 +411,7 @@
         "responsive-design",
         "website"
       ],
-      "size_kb": 7608,
+      "size_kb": 7940,
       "readme": {
         "path": "README.md",
         "html_url": "https://github.com/hamids-ai-automations/proeventsolutions-pk/blob/main/README.md",
@@ -499,7 +499,7 @@
         "https://wa.me/923074647635`"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-28T22:48:00+00:00",
+      "detail_refreshed_at": "2026-11-29T03:45:19+00:00",
       "detail_source": "api"
     },
     {
@@ -511,9 +511,9 @@
       "homepage": null,
       "created_at": "2026-11-25T01:04:26Z",
       "updated_at": "2026-11-26T14:57:57Z",
-      "pushed_at": "2026-11-28T16:53:33Z",
+      "pushed_at": "2026-11-28T22:48:34Z",
       "default_branch": "main",
-      "last_commit_at": "2026-11-28T16:53:32Z",
+      "last_commit_at": "2026-11-28T22:48:33Z",
       "visibility": "public",
       "is_private": false,
       "archived": false,
@@ -543,7 +543,7 @@
       "tags_count": 0,
       "branches_count": 1,
       "discussions_count": 0,
-      "deployments_count": 31,
+      "deployments_count": 32,
       "environments_count": 1,
       "packages_count": 0,
       "has_issues": true,
@@ -551,7 +551,7 @@
       "has_projects": true,
       "has_discussions": false,
       "topics": [],
-      "size_kb": 883,
+      "size_kb": 884,
       "readme": {
         "path": "README.md",
         "html_url": "https://github.com/hamids-ai-automations/marvis-portfolio/blob/main/README.md",
@@ -637,7 +637,7 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-28T22:48:00+00:00",
+      "detail_refreshed_at": "2026-11-29T03:45:20+00:00",
       "detail_source": "api"
     },
     {
@@ -649,9 +649,9 @@
       "homepage": null,
       "created_at": "2026-11-23T05:13:38Z",
       "updated_at": "2026-11-26T14:57:56Z",
-      "pushed_at": "2026-11-28T16:53:20Z",
+      "pushed_at": "2026-11-28T22:48:20Z",
       "default_branch": "main",
-      "last_commit_at": "2026-11-28T16:53:19Z",
+      "last_commit_at": "2026-11-28T22:48:19Z",
       "visibility": "public",
       "is_private": false,
       "archived": false,
@@ -687,20 +687,20 @@
       "has_projects": true,
       "has_discussions": false,
       "topics": [],
-      "size_kb": 6877,
+      "size_kb": 6934,
       "readme": {
         "path": "README.md",
         "html_url": "https://github.com/hamids-ai-automations/github-profile-master-record/blob/main/README.md",
         "has_readme": true,
-        "length": 10092,
-        "excerpt": "# Muhammad Hamid — GitHub Master Record\n\n> Single source of truth for the complete GitHub history of [@hamids-ai-automations](https://github.com/hamids-ai-automations). **Last synchronized:** 2026-11-28T16:53:18+00:00\n\nAI Automation Engineer | MCP servers, agent evals and permission-gated automation | Python. Building open-source agent tooling for real business systems.\n\n[![Automatic Profile Sync](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/automatic-profile-sync.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/automatic-profile-sync.yml) [![Validate Master Data](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/validate-master-data.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/validate-master-data.yml) [![Scheduled Full Sync](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/scheduled-full-sync.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/scheduled-full-sync.yml)\n\n## Profile overview\n\n| Metric | Value |\n| --- | --- |\n| Repositories (owned / forked) | 44 / 59 |\n| Projects documented | 103 |\n| Public gists | 0 |\n| Live websites | 67 |\n| Releases tracked | 7 |\n| External links | 801 |\n| Pull requests authored | 168 |\n| Issues authored | 1 |\n| Commits (last 12 months) | 314 |\n| Total contributions (last 12 months) | 585 |\n| Followers | 4 |\n\n## Main technologies\n\nPython (69.76%), TypeScript (17.1%), JavaScript (3.37%), HTML (2.44%), Go (1.96%), PHP (1.14%), Vue (0.99%), Shell (0.66%)\n\n## Important projects\n\n| Repository | Description | Language | Stars | Forks | Status | Last push |\n| --- | --- | --- | --- | --- | --- | --- |\n| [marvis-portfolio](https://github.com/hamids-ai-automations/marvis-portfolio) | Automated GitHub-driven portfolio for Muhammad Hamid — AI Automation Engineer. Static site generated from github-profile-master-record and deployed to Firebase Hosting. | TypeScript | 1 | 0 | active | 2026-11-28 |\n| [github-profile-master-record](https://github.com/hamids-ai-automations/github-profile-master-record) | Permanent, automatically synchronized master record of the hamids-ai-automations GitHub profile | Python | 1 | 0 | active | 2026-11-28 |\n| [servicenow-ultimate-mcp](https://github.com/hamids-ai-automations/servicenow-ultimate-mcp) | Enterprise operations console and reference control plane for the ServiceNow Ultimate MCP server - ITSM, CMDB, workflows, analytics and an LLM-powered natural-language query console. | TypeScript | 1 | 0 | active | 2026-11-24 |\n| [shopify-growth-mcp](https://github.com/hamids-ai-automations/shopify-growth-mcp) | Production-grade Shopify Growth MCP Server: 61 MCP tools for AI store operations, SEO audits, GEO readiness, deterministic analytics, inventory intelligence, feed quality and safe marketing workflows. Model Context Protocol for Claude, Cursor, VS Code, Codex. TypeScript, MIT. | TypeScript | 1 | 0 | active | 2026-11-23 |\n| [hamids-ai-automations](https://github.com/hamids-ai-automations/hamids-ai-automations) | AI Automation Engineer building open-source agentic systems: MCP servers, eval harnesses, Python automation and API integrations. Portfolio: marvis.web.app | - | 1 | 0 | active | 2026-11-22 |\n| [ghl-automation-engine](https://github.com/hamids-ai-automations/ghl-automation-engine) | Contract-first HighLevel (GoHighLevel) engine: honest pagination, single-flight OAuth refresh, PII-safe logging, signed webhook intake with replay protection, and an offline mock with fault injection. 83 tests, zero runtime dependencies. | Python | 1 | 0 | active | 2026-11-22 |\n| [restock-radar](https://github.com/hamids-ai-automations/restock-radar) | Shopify app for back-in-stock alerts and preorder recovery | JavaScript | 1 | 0 | active | 2026-11-21 |\n| [pinvault-pinterest-downloader](https://github.com/h",
+        "length": 10120,
+        "excerpt": "# Muhammad Hamid — GitHub Master Record\n\n> Single source of truth for the complete GitHub history of [@hamids-ai-automations](https://github.com/hamids-ai-automations). **Last synchronized:** 2026-11-28T22:48:19+00:00\n\nAI Automation Engineer | MCP servers, agent evals and permission-gated automation | Python. Building open-source agent tooling for real business systems.\n\n[![Automatic Profile Sync](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/automatic-profile-sync.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/automatic-profile-sync.yml) [![Validate Master Data](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/validate-master-data.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/validate-master-data.yml) [![Scheduled Full Sync](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/scheduled-full-sync.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/scheduled-full-sync.yml)\n\n## Profile overview\n\n| Metric | Value |\n| --- | --- |\n| Repositories (owned / forked) | 44 / 60 |\n| Projects documented | 104 |\n| Public gists | 0 |\n| Live websites | 68 |\n| Releases tracked | 7 |\n| External links | 822 |\n| Pull requests authored | 169 |\n| Issues authored | 1 |\n| Commits (last 12 months) | 314 |\n| Total contributions (last 12 months) | 585 |\n| Followers | 4 |\n\n## Main technologies\n\nPython (69.89%), TypeScript (17.03%), JavaScript (3.35%), HTML (2.43%), Go (1.95%), PHP (1.14%), Vue (0.98%), Shell (0.66%)\n\n## Important projects\n\n| Repository | Description | Language | Stars | Forks | Status | Last push |\n| --- | --- | --- | --- | --- | --- | --- |\n| [marvis-portfolio](https://github.com/hamids-ai-automations/marvis-portfolio) | Automated GitHub-driven portfolio for Muhammad Hamid — AI Automation Engineer. Static site generated from github-profile-master-record and deployed to Firebase Hosting. | TypeScript | 1 | 0 | active | 2026-11-28 |\n| [github-profile-master-record](https://github.com/hamids-ai-automations/github-profile-master-record) | Permanent, automatically synchronized master record of the hamids-ai-automations GitHub profile | Python | 1 | 0 | active | 2026-11-28 |\n| [servicenow-ultimate-mcp](https://github.com/hamids-ai-automations/servicenow-ultimate-mcp) | Enterprise operations console and reference control plane for the ServiceNow Ultimate MCP server - ITSM, CMDB, workflows, analytics and an LLM-powered natural-language query console. | TypeScript | 1 | 0 | active | 2026-11-24 |\n| [shopify-growth-mcp](https://github.com/hamids-ai-automations/shopify-growth-mcp) | Production-grade Shopify Growth MCP Server: 61 MCP tools for AI store operations, SEO audits, GEO readiness, deterministic analytics, inventory intelligence, feed quality and safe marketing workflows. Model Context Protocol for Claude, Cursor, VS Code, Codex. TypeScript, MIT. | TypeScript | 1 | 0 | active | 2026-11-23 |\n| [hamids-ai-automations](https://github.com/hamids-ai-automations/hamids-ai-automations) | AI Automation Engineer building open-source agentic systems: MCP servers, eval harnesses, Python automation and API integrations. Portfolio: marvis.web.app | - | 1 | 0 | active | 2026-11-22 |\n| [ghl-automation-engine](https://github.com/hamids-ai-automations/ghl-automation-engine) | Contract-first HighLevel (GoHighLevel) engine: honest pagination, single-flight OAuth refresh, PII-safe logging, signed webhook intake with replay protection, and an offline mock with fault injection. 83 tests, zero runtime dependencies. | Python | 1 | 0 | active | 2026-11-22 |\n| [restock-radar](https://github.com/hamids-ai-automations/restock-radar) | Shopify app for back-in-stock alerts and preorder recovery | JavaScript | 1 | 0 | active | 2026-11-21 |\n| [pinvault-pinterest-downloader](https://github.com/",
         "full_content_path": null
       },
       "readme_full_content": null,
       "tree": {
         "truncated": false,
-        "total_files": 431,
-        "total_entries": 450,
+        "total_files": 436,
+        "total_entries": 455,
         "top_level_directories": [
           ".github",
           "achievements",
@@ -753,7 +753,7 @@
         "https://docs.github.com/rest/packages/packages#list-packages-for-a-user"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-28T22:48:01+00:00",
+      "detail_refreshed_at": "2026-11-29T03:45:20+00:00",
       "detail_source": "api"
     },
     {
@@ -5839,6 +5839,226 @@
       "detail_source": "cached"
     },
     {
+      "id": "R_kgDOV_1ZrQ",
+      "name": "mlflow",
+      "full_name": "hamids-ai-automations/mlflow",
+      "url": "https://github.com/hamids-ai-automations/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "homepage": "https://mlflow.org",
+      "created_at": "2026-11-29T03:30:14Z",
+      "updated_at": "2026-11-29T03:30:14Z",
+      "pushed_at": "2026-11-29T03:28:24Z",
+      "default_branch": "master",
+      "last_commit_at": "2026-11-29T03:26:08Z",
+      "visibility": "public",
+      "is_private": false,
+      "archived": false,
+      "fork": true,
+      "disabled": false,
+      "is_template": false,
+      "in_organization": false,
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "language": "Python",
+      "languages": {
+        "Python": 35226874,
+        "TypeScript": 21713533,
+        "JavaScript": 3439242,
+        "Java": 219102,
+        "R": 216465,
+        "Shell": 134165,
+        "CSS": 69732,
+        "HTML": 66528,
+        "Scala": 43926,
+        "Go Template": 2601,
+        "Mako": 940,
+        "Dockerfile": 331,
+        "TSQL": 211
+      },
+      "language_total_size": 61133650,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "closed_issues": 0,
+      "open_pull_requests": 0,
+      "merged_pull_requests": 0,
+      "closed_pull_requests": 0,
+      "releases_count": 0,
+      "releases": [],
+      "tags_count": 240,
+      "branches_count": 202,
+      "discussions_count": 0,
+      "deployments_count": 0,
+      "environments_count": 0,
+      "packages_count": 0,
+      "has_issues": false,
+      "has_wiki": true,
+      "has_projects": true,
+      "has_discussions": false,
+      "topics": [],
+      "size_kb": 1524367,
+      "readme": {
+        "path": "README.md",
+        "html_url": "https://github.com/hamids-ai-automations/mlflow/blob/master/README.md",
+        "has_readme": true,
+        "length": 33338,
+        "excerpt": "<h1 align=\"center\" style=\"border-bottom: none\">\n    <a href=\"https://mlflow.org/\">\n        <img alt=\"MLflow logo\" src=\"https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/logo.svg\" width=\"200\" />\n    </a>\n</h1>\n<h2 align=\"center\" style=\"border-bottom: none\">The Open Source AI Engineering Platform for Agents, LLMs & Models</h2>\n\nMLflow is the largest open source **AI engineering platform for agents, LLMs, and ML models**. MLflow enables teams of all sizes to [debug](https://mlflow.org/llm-tracing),\n[evaluate](https://mlflow.org/llm-evaluation), [monitor](https://mlflow.org/ai-monitoring), and [optimize](https://mlflow.org/prompt-optimization) production-quality AI applications while\ncontrolling costs and managing access to models and data. With over **60 million monthly downloads**,\nthousands of organizations rely on MLflow each day to ship AI to production with confidence.\n\nMLflow's comprehensive feature set for agents and LLM applications includes production-grade [observability](https://mlflow.org/docs/latest/genai/tracing), [evaluation](https://mlflow.org/docs/latest/genai/eval-monitor),\n[prompt management](https://mlflow.org/docs/latest/genai/prompt-registry), [prompt optimization](https://mlflow.org/prompt-optimization) and an [AI Gateway](https://mlflow.org/docs/latest/genai/governance/ai-gateway) for managing costs and model access.\nLearn more at [MLflow for LLMs and Agents](https://mlflow.org/docs/latest/genai).\n\n<div align=\"center\">\n\n[![Python SDK](https://img.shields.io/pypi/v/mlflow)](https://pypi.org/project/mlflow/)\n[![PyPI Downloads](https://img.shields.io/pypi/dm/mlflow)](https://pepy.tech/projects/mlflow)\n[![License](https://img.shields.io/github/license/mlflow/mlflow)](https://github.com/mlflow/mlflow/blob/master/LICENSE.txt)\n<a href=\"https://twitter.com/intent/follow?screen_name=mlflow\" target=\"_blank\">\n<img src=\"https://img.shields.io/twitter/follow/mlflow?logo=X&color=%20%23f5f5f5\"\n      alt=\"follow on X(Twitter)\"></a>\n<a href=\"https://www.linkedin.com/company/mlflow-org/\" target=\"_blank\">\n<img src=\"https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff\"\n      alt=\"follow on LinkedIn\"></a>\n[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/mlflow/mlflow)\n\n</div>\n\n<div align=\"center\">\n   <div>\n      <a href=\"https://mlflow.org/\"><strong>Website</strong></a> ·\n      <a href=\"https://demo.mlflow.org/\"><strong>Try Demo</strong></a> ·\n      <a href=\"https://mlflow.org/docs/latest\"><strong>Docs</strong></a> ·\n      <a href=\"https://mlflow.org/blog\"><strong>News</strong></a> ·\n      <a href=\"https://lu.ma/mlflow?k=c\"><strong>Events</strong></a>\n   </div>\n</div>\n\n<br>\n\n## Get Started in 3 Simple Steps\n\nFrom zero to full-stack LLMOps in minutes. No complex setup or major code changes required. [Get Started →](https://mlflow.org/docs/latest/genai/tracing/quickstart/)\n\n> **Fastest start — set up tracing with the MLflow setup wizard**\n>\n> ```bash\n> curl -LsSf https://mlflow.org/wizard/setup.sh | sh\n> ```\n>\n> Run this from your project's Git repository with Claude Code, Codex, or OpenCode installed. The wizard guides you through connecting to an MLflow server or Databricks workspace, then launches your coding agent to add tracing to your app. Prefer to wire it up yourself? Follow the three steps below.\n\n**1. Start MLflow Server**\n\n```bash\nuvx mlflow server\n```\n\n**2. Enable Logging**\n\n```python\nimport mlflow\n\nmlflow.set_tracking_uri(\"http://localhost:5000\")\nmlflow.openai.autolog()\n```\n\n**3. Run Your Code**\n\n```python\nfrom openai import OpenAI\n\nclient = OpenAI()\nclient.responses.create(\n    model=\"gpt-5.4-mini\",\n    input=\"Hello!\",\n)\n```\n\nExplore traces and metrics in the MLflow UI at `http://localhost:5000`.\n\n## LLMs & Agents\n\nMLflow provides everything you need to build, debug, evaluate, and deploy production-quality LLM applications and AI agents. Supports Python, TypeScript/JavaScript, Java and any other programming language. MLflow also ",
+        "full_content_path": null
+      },
+      "readme_full_content": null,
+      "tree": {
+        "truncated": false,
+        "total_files": 10487,
+        "total_entries": 11965,
+        "top_level_directories": [
+          ".agents",
+          ".claude",
+          ".claude-plugin",
+          ".github",
+          ".vscode",
+          "assets",
+          "bin",
+          "changelogs",
+          "charts",
+          "dev",
+          "docker",
+          "docker-compose",
+          "docs",
+          "examples",
+          "fs2db",
+          "libs",
+          "mlflow",
+          "requirements",
+          "tests"
+        ],
+        "important_files": [
+          ".claude/skills/pyproject.toml",
+          ".github/actions/check-component-ids/index.js",
+          ".github/actions/untracked/index.js",
+          ".github/ui-preview/app.py",
+          "dev/clint/pyproject.toml",
+          "dev/flavors/pyproject.toml",
+          "dev/pypi/pyproject.toml",
+          "dev/requirements.txt",
+          "docker-compose/docker-compose.yml",
+          "docs/eslint-plugin-mlflow-docs/index.js",
+          "docs/package.json",
+          "docs/tsconfig.json",
+          "examples/gateway/plugin/my-llm/pyproject.toml",
+          "examples/llama_index/workflow/pyproject.toml",
+          "examples/mlflow_artifacts/docker-compose.yml",
+          "examples/multistep_workflow/main.py",
+          "examples/uv-dependency-management/pyproject.toml",
+          "examples/virtualenv/project/requirements.txt",
+          "libs/skinny/pyproject.toml",
+          "libs/tracing/pyproject.toml",
+          "libs/typescript/core/package.json",
+          "libs/typescript/core/src/core/utils/json-bigint/index.js",
+          "libs/typescript/core/tsconfig.json",
+          "libs/typescript/integrations/anthropic/package.json",
+          "libs/typescript/integrations/anthropic/tsconfig.json",
+          "libs/typescript/integrations/claude-code/package.json",
+          "libs/typescript/integrations/claude-code/tsconfig.json",
+          "libs/typescript/integrations/codex/package.json",
+          "libs/typescript/integrations/codex/tsconfig.json",
+          "libs/typescript/integrations/gemini/package.json",
+          "libs/typescript/integrations/gemini/tsconfig.json",
+          "libs/typescript/integrations/openai/package.json",
+          "libs/typescript/integrations/openai/tsconfig.json",
+          "libs/typescript/integrations/openclaw/package.json",
+          "libs/typescript/integrations/openclaw/tsconfig.json",
+          "libs/typescript/integrations/opencode/package.json",
+          "libs/typescript/integrations/opencode/tsconfig.json",
+          "libs/typescript/integrations/qwen-code/package.json",
+          "libs/typescript/integrations/qwen-code/tsconfig.json",
+          "libs/typescript/integrations/typesafe/package.json"
+        ],
+        "workflow_files": [
+          ".github/workflows/advice.js",
+          ".github/workflows/advice.yml",
+          ".github/workflows/approval.js",
+          ".github/workflows/approval.yml",
+          ".github/workflows/author-stats.yml",
+          ".github/workflows/auto-assign.js",
+          ".github/workflows/auto-assign.yml",
+          ".github/workflows/auto-close-pr.js",
+          ".github/workflows/auto-close-pr.yml",
+          ".github/workflows/autoformat-label-notify.yml",
+          ".github/workflows/autoformat.js",
+          ".github/workflows/autoformat.md",
+          ".github/workflows/autoformat.yml",
+          ".github/workflows/build-docs.yml",
+          ".github/workflows/build-wheel.yml",
+          ".github/workflows/cherry-picks-warn.yml",
+          ".github/workflows/closing-pr.js",
+          ".github/workflows/closing-pr.yml",
+          ".github/workflows/community-label.yml",
+          ".github/workflows/copilot-agent.yml"
+        ],
+        "test_files_count": 2647,
+        "ci_enabled": true
+      },
+      "contributors": {
+        "count": 448,
+        "anonymous_included": false
+      },
+      "technology": {
+        "frameworks": [
+          "Express",
+          "FastAPI",
+          "Flask",
+          "LangChain",
+          "MCP",
+          "NumPy",
+          "OpenAI API",
+          "SQLAlchemy",
+          "pandas",
+          "pytest",
+          "requests"
+        ],
+        "dependencies": [],
+        "config_files": [
+          "pyproject.toml"
+        ]
+      },
+      "external_links": [
+        "https://mlflow.org/",
+        "https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/logo.svg",
+        "https://mlflow.org/llm-tracing",
+        "https://mlflow.org/llm-evaluation",
+        "https://mlflow.org/ai-monitoring",
+        "https://mlflow.org/prompt-optimization",
+        "https://mlflow.org/docs/latest/genai/tracing",
+        "https://mlflow.org/docs/latest/genai/eval-monitor",
+        "https://mlflow.org/docs/latest/genai/prompt-registry",
+        "https://mlflow.org/docs/latest/genai/governance/ai-gateway",
+        "https://mlflow.org/docs/latest/genai",
+        "https://pypi.org/project/mlflow/",
+        "https://pepy.tech/projects/mlflow",
+        "https://twitter.com/intent/follow?screen_name=mlflow",
+        "https://www.linkedin.com/company/mlflow-org/",
+        "https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff",
+        "https://deepwiki.com/badge.svg",
+        "https://deepwiki.com/mlflow/mlflow",
+        "https://demo.mlflow.org/",
+        "https://mlflow.org/docs/latest",
+        "https://mlflow.org/blog",
+        "https://lu.ma/mlflow?k=c",
+        "https://mlflow.org/docs/latest/genai/tracing/quickstart/",
+        "https://mlflow.org/wizard/setup.sh",
+        "http://localhost:5000",
+        "http://localhost:5000`",
+        "https://opentelemetry.io/",
+        "https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/readme-tracing.png",
+        "https://mlflow.org/docs/latest/genai/tracing/",
+        "https://demo.mlflow.org/#/experiments/1/traces?startTimeLabel=CUSTOM&startTime=2026-04-17T16%3A47%3A15.258Z&endTime=2026-04-24T21%3A20%3A50.781Z"
+      ],
+      "documentation_status": "documented",
+      "detail_refreshed_at": "2026-11-29T03:45:20+00:00",
+      "detail_source": "api"
+    },
+    {
       "id": "R_kgDOV_qYOA",
       "name": "trio",
       "full_name": "hamids-ai-automations/trio",
@@ -5887,7 +6107,7 @@
       "has_projects": true,
       "has_discussions": false,
       "topics": [],
-      "size_kb": 10285,
+      "size_kb": 10287,
       "readme": {
         "path": "README.rst",
         "html_url": "https://github.com/hamids-ai-automations/trio/blob/main/README.rst",
@@ -5963,7 +6183,7 @@
       ],
       "documentation_status": "documented",
       "detail_refreshed_at": "2026-11-28T22:48:00+00:00",
-      "detail_source": "api"
+      "detail_source": "cached"
     },
     {
       "id": "R_kgDOV3vOhA",
@@ -14578,6 +14798,13 @@
       "status": "active"
     },
     {
+      "name": "mlflow",
+      "full_name": "hamids-ai-automations/mlflow",
+      "url": "https://github.com/hamids-ai-automations/mlflow",
+      "documentation": null,
+      "status": "fork"
+    },
+    {
       "name": "trio",
       "full_name": "hamids-ai-automations/trio",
       "url": "https://github.com/hamids-ai-automations/trio",
@@ -17732,7 +17959,7 @@
     "discussions_authored": 0,
     "discussion_comments": 0,
     "commits_last_year": 314,
-    "contributions_last_year": 585
+    "contributions_last_year": 586
   },
   "reviews": {
     "total": 0,
@@ -17748,11 +17975,11 @@
   },
   "commits": {
     "window": {
-      "from": "2025-11-28T22:48:09Z",
-      "to": "2026-11-28T22:48:09Z"
+      "from": "2025-11-29T03:45:27Z",
+      "to": "2026-11-29T03:45:27Z"
     },
     "total_commits": 314,
-    "total_contributions": 585,
+    "total_contributions": 586,
     "by_repository": [
       {
         "repository": "hamids-ai-automations/marvis-portfolio",
@@ -18087,7 +18314,7 @@
       },
       {
         "date": "2026-10-12",
-        "count": 79
+        "count": 77
       },
       {
         "date": "2026-10-14",
@@ -18236,6 +18463,10 @@
       {
         "date": "2026-11-28",
         "count": 4
+      },
+      {
+        "date": "2026-11-29",
+        "count": 3
       }
     ]
   },
@@ -18737,7 +18968,7 @@
         "description": "Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and Claude. REST API + knowledge graph + autonomous consolidation.",
         "owner": "doobidoo",
         "is_fork": false,
-        "stars": 2166,
+        "stars": 2167,
         "language": "Python",
         "commits": 2,
         "pull_requests": 3,
@@ -18807,7 +19038,7 @@
         "description": "AI phone assistant | open-source ",
         "owner": "Dpro-at",
         "is_fork": false,
-        "stars": 1096,
+        "stars": 1097,
         "language": "Python",
         "commits": 2,
         "pull_requests": 2,
@@ -18863,7 +19094,7 @@
         "description": "Python & Command-line tool to gather text and metadata on the Web: Crawling, scraping, extraction, output as CSV, JSON, HTML, MD, TXT, XML",
         "owner": "adbar",
         "is_fork": false,
-        "stars": 7251,
+        "stars": 7254,
         "language": "Python",
         "commits": 1,
         "pull_requests": 2,
@@ -18891,7 +19122,7 @@
         "description": "Beautiful Open-Source Form Builder",
         "owner": "OpnForm",
         "is_fork": false,
-        "stars": 4040,
+        "stars": 4043,
         "language": "PHP",
         "commits": 1,
         "pull_requests": 2,
@@ -19031,7 +19262,7 @@
         "description": "Dex lets your agent build your analytics.",
         "owner": "exmergo",
         "is_fork": false,
-        "stars": 153,
+        "stars": 155,
         "language": "Python",
         "commits": 1,
         "pull_requests": 1,
@@ -19236,34 +19467,6 @@
         "owned_by_profile": true
       },
       {
-        "full_name": "date-fns/date-fns",
-        "url": "https://github.com/date-fns/date-fns",
-        "description": "⏳ Modern JavaScript date utility library ⌛️",
-        "owner": "date-fns",
-        "is_fork": false,
-        "stars": null,
-        "language": null,
-        "commits": 0,
-        "pull_requests": 1,
-        "issues": 0,
-        "reviews": 0,
-        "owned_by_profile": false
-      },
-      {
-        "full_name": "cuga-project/cuga-agent",
-        "url": "https://github.com/cuga-project/cuga-agent",
-        "description": "CUGA is an open-source generalist agent harness for the enterprise, supporting complex task execution on web and APIs, OpenAPI/MCP integrations, composable architecture, reasoning modes, and policy-aware features.",
-        "owner": "cuga-project",
-        "is_fork": false,
-        "stars": null,
-        "language": null,
-        "commits": 0,
-        "pull_requests": 1,
-        "issues": 0,
-        "reviews": 0,
-        "owned_by_profile": false
-      },
-      {
         "full_name": "prachi137/ai-code-inspector",
         "url": "https://github.com/prachi137/ai-code-inspector",
         "description": "An automated AI code reviewer built with FastAPI, Google Gemini 1.5 Flash, and GitHub Webhooks that delivers instant code feedback on Pull Requests",
@@ -19282,6 +19485,20 @@
         "url": "https://github.com/wemake-services/imgproxykit",
         "description": "A typed Python toolkit for building imgproxy URLs",
         "owner": "wemake-services",
+        "is_fork": false,
+        "stars": null,
+        "language": null,
+        "commits": 0,
+        "pull_requests": 1,
+        "issues": 0,
+        "reviews": 0,
+        "owned_by_profile": false
+      },
+      {
+        "full_name": "python-trio/trio",
+        "url": "https://github.com/python-trio/trio",
+        "description": "Trio – a friendly Python library for async concurrency and I/O",
+        "owner": "python-trio",
         "is_fork": false,
         "stars": null,
         "language": null,
@@ -19320,6 +19537,20 @@
         "owned_by_profile": false
       },
       {
+        "full_name": "hamids-ai-automations/openlibrary",
+        "url": "https://github.com/hamids-ai-automations/openlibrary",
+        "description": "One webpage for every book ever published!",
+        "owner": "hamids-ai-automations",
+        "is_fork": true,
+        "stars": null,
+        "language": null,
+        "commits": 0,
+        "pull_requests": 1,
+        "issues": 0,
+        "reviews": 0,
+        "owned_by_profile": true
+      },
+      {
         "full_name": "google/sbsim",
         "url": "https://github.com/google/sbsim",
         "description": null,
@@ -19334,18 +19565,32 @@
         "owned_by_profile": false
       },
       {
-        "full_name": "hamids-ai-automations/openlibrary",
-        "url": "https://github.com/hamids-ai-automations/openlibrary",
-        "description": "One webpage for every book ever published!",
-        "owner": "hamids-ai-automations",
-        "is_fork": true,
+        "full_name": "cuga-project/cuga-agent",
+        "url": "https://github.com/cuga-project/cuga-agent",
+        "description": "CUGA is an open-source generalist agent harness for the enterprise, supporting complex task execution on web and APIs, OpenAPI/MCP integrations, composable architecture, reasoning modes, and policy-aware features.",
+        "owner": "cuga-project",
+        "is_fork": false,
         "stars": null,
         "language": null,
         "commits": 0,
         "pull_requests": 1,
         "issues": 0,
         "reviews": 0,
-        "owned_by_profile": true
+        "owned_by_profile": false
+      },
+      {
+        "full_name": "date-fns/date-fns",
+        "url": "https://github.com/date-fns/date-fns",
+        "description": "⏳ Modern JavaScript date utility library ⌛️",
+        "owner": "date-fns",
+        "is_fork": false,
+        "stars": null,
+        "language": null,
+        "commits": 0,
+        "pull_requests": 1,
+        "issues": 0,
+        "reviews": 0,
+        "owned_by_profile": false
       },
       {
         "full_name": "MusheAbdulHakim/gohighlevel-php-sdk",
@@ -19545,8 +19790,8 @@
       }
     ],
     "window": {
-      "from": "2025-11-28T22:48:10Z",
-      "to": "2026-11-28T22:48:10Z"
+      "from": "2025-11-29T03:45:28Z",
+      "to": "2026-11-29T03:45:28Z"
     }
   },
   "external_links": [
@@ -20831,6 +21076,357 @@
         "hamids-ai-automations/simple_invoicing"
       ],
       "source": "README of hamids-ai-automations/ai-marketing-mix-copilot",
+      "verified": null
+    },
+    {
+      "url": "https://mlflow.org",
+      "type": "live_site",
+      "relationships": [
+        "repository_homepage",
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "repository hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/logo.svg",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://mlflow.org/llm-tracing",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://mlflow.org/llm-evaluation",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://mlflow.org/ai-monitoring",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://mlflow.org/prompt-optimization",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://mlflow.org/docs/latest/genai/tracing",
+      "type": "documentation",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://mlflow.org/docs/latest/genai/eval-monitor",
+      "type": "documentation",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://mlflow.org/docs/latest/genai/prompt-registry",
+      "type": "documentation",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://mlflow.org/docs/latest/genai/governance/ai-gateway",
+      "type": "documentation",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://mlflow.org/docs/latest/genai",
+      "type": "documentation",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://pypi.org/project/mlflow",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://pepy.tech/projects/mlflow",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://twitter.com/intent/follow?screen_name=mlflow",
+      "type": "social",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://www.linkedin.com/company/mlflow-org",
+      "type": "social",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow",
+        "hamids-ai-automations/hive"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://deepwiki.com/badge.svg",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow",
+        "hamids-ai-automations/mcp-memory-service"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://deepwiki.com/mlflow/mlflow",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://demo.mlflow.org",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://mlflow.org/docs/latest",
+      "type": "documentation",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://mlflow.org/blog",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://lu.ma/mlflow?k=c",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://mlflow.org/docs/latest/genai/tracing/quickstart",
+      "type": "documentation",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://mlflow.org/wizard/setup.sh",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "http://localhost:5000",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "http://localhost:5000`",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://opentelemetry.io",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/readme-tracing.png",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
+      "verified": null
+    },
+    {
+      "url": "https://demo.mlflow.org/#/experiments/1/traces?startTimeLabel=CUSTOM&startTime=2026-04-17T16%3A47%3A15.258Z&endTime=2026-04-24T21%3A20%3A50.781Z",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/mlflow"
+      ],
+      "source": "README of hamids-ai-automations/mlflow",
       "verified": null
     },
     {
@@ -24127,18 +24723,6 @@
     },
     {
       "url": "https://pypi.org/project/mcp-memory-service",
-      "type": "website",
-      "relationships": [
-        "repository_readme_link"
-      ],
-      "related_resources": [
-        "hamids-ai-automations/mcp-memory-service"
-      ],
-      "source": "README of hamids-ai-automations/mcp-memory-service",
-      "verified": null
-    },
-    {
-      "url": "https://deepwiki.com/badge.svg",
       "type": "website",
       "relationships": [
         "repository_readme_link"
@@ -28907,18 +29491,6 @@
       "verified": null
     },
     {
-      "url": "https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff",
-      "type": "website",
-      "relationships": [
-        "repository_readme_link"
-      ],
-      "related_resources": [
-        "hamids-ai-automations/hive"
-      ],
-      "source": "README of hamids-ai-automations/hive",
-      "verified": null
-    },
-    {
       "url": "http://127.0.0.1:8787`",
       "type": "website",
       "relationships": [
@@ -29675,134 +30247,134 @@
     {
       "name": "Python",
       "category": "language",
-      "total_bytes": 308093576,
-      "percentage": 69.89,
-      "repository_count": 85
+      "total_bytes": 343320450,
+      "percentage": 68.39,
+      "repository_count": 86
     },
     {
       "name": "TypeScript",
       "category": "language",
-      "total_bytes": 75064023,
-      "percentage": 17.03,
-      "repository_count": 29
+      "total_bytes": 96777556,
+      "percentage": 19.28,
+      "repository_count": 30
     },
     {
       "name": "JavaScript",
       "category": "language",
-      "total_bytes": 14781219,
-      "percentage": 3.35,
-      "repository_count": 44
+      "total_bytes": 18221218,
+      "percentage": 3.63,
+      "repository_count": 45
     },
     {
       "name": "HTML",
       "category": "language",
-      "total_bytes": 10693815,
-      "percentage": 2.43,
-      "repository_count": 35
+      "total_bytes": 10774757,
+      "percentage": 2.15,
+      "repository_count": 36
     },
     {
       "name": "Go",
       "category": "language",
       "total_bytes": 8598365,
-      "percentage": 1.95,
+      "percentage": 1.71,
       "repository_count": 7
     },
     {
       "name": "PHP",
       "category": "language",
       "total_bytes": 5011706,
-      "percentage": 1.14,
+      "percentage": 1.0,
       "repository_count": 4
     },
     {
       "name": "Vue",
       "category": "language",
       "total_bytes": 4329562,
-      "percentage": 0.98,
+      "percentage": 0.86,
       "repository_count": 3
     },
     {
       "name": "Shell",
       "category": "language",
-      "total_bytes": 2922473,
-      "percentage": 0.66,
-      "repository_count": 33
+      "total_bytes": 3056638,
+      "percentage": 0.61,
+      "repository_count": 34
     },
     {
       "name": "CSS",
       "category": "language",
-      "total_bytes": 2120788,
-      "percentage": 0.48,
-      "repository_count": 28
+      "total_bytes": 2190520,
+      "percentage": 0.44,
+      "repository_count": 29
     },
     {
       "name": "MDX",
       "category": "language",
       "total_bytes": 1922688,
-      "percentage": 0.44,
+      "percentage": 0.38,
       "repository_count": 2
     },
     {
       "name": "Swift",
       "category": "language",
       "total_bytes": 1922018,
-      "percentage": 0.44,
+      "percentage": 0.38,
       "repository_count": 1
     },
     {
       "name": "TLA",
       "category": "language",
       "total_bytes": 962792,
-      "percentage": 0.22,
+      "percentage": 0.19,
       "repository_count": 2
     },
     {
       "name": "Jinja",
       "category": "language",
       "total_bytes": 817985,
-      "percentage": 0.19,
+      "percentage": 0.16,
       "repository_count": 8
     },
     {
       "name": "Kotlin",
       "category": "language",
       "total_bytes": 692218,
-      "percentage": 0.16,
+      "percentage": 0.14,
       "repository_count": 2
     },
     {
       "name": "SCSS",
       "category": "language",
       "total_bytes": 519705,
-      "percentage": 0.12,
+      "percentage": 0.1,
       "repository_count": 2
+    },
+    {
+      "name": "Java",
+      "category": "language",
+      "total_bytes": 514459,
+      "percentage": 0.1,
+      "repository_count": 3
     },
     {
       "name": "Svelte",
       "category": "language",
       "total_bytes": 433394,
-      "percentage": 0.1,
+      "percentage": 0.09,
       "repository_count": 1
     },
     {
       "name": "Jupyter Notebook",
       "category": "language",
       "total_bytes": 368086,
-      "percentage": 0.08,
-      "repository_count": 3
-    },
-    {
-      "name": "Java",
-      "category": "language",
-      "total_bytes": 295357,
       "percentage": 0.07,
-      "repository_count": 2
+      "repository_count": 3
     },
     {
       "name": "C#",
       "category": "language",
       "total_bytes": 249794,
-      "percentage": 0.06,
+      "percentage": 0.05,
       "repository_count": 2
     },
     {
@@ -29811,6 +30383,13 @@
       "total_bytes": 242188,
       "percentage": 0.05,
       "repository_count": 6
+    },
+    {
+      "name": "R",
+      "category": "language",
+      "total_bytes": 216465,
+      "percentage": 0.04,
+      "repository_count": 1
     },
     {
       "name": "Makefile",
@@ -29822,9 +30401,9 @@
     {
       "name": "Dockerfile",
       "category": "language",
-      "total_bytes": 142244,
+      "total_bytes": 142575,
       "percentage": 0.03,
-      "repository_count": 41
+      "repository_count": 42
     },
     {
       "name": "Rust",
@@ -29836,14 +30415,21 @@
     {
       "name": "Go Template",
       "category": "language",
-      "total_bytes": 59354,
+      "total_bytes": 61955,
       "percentage": 0.01,
-      "repository_count": 7
+      "repository_count": 8
     },
     {
       "name": "Blade",
       "category": "language",
       "total_bytes": 53443,
+      "percentage": 0.01,
+      "repository_count": 1
+    },
+    {
+      "name": "Scala",
+      "category": "language",
+      "total_bytes": 43926,
       "percentage": 0.01,
       "repository_count": 1
     },
@@ -29871,15 +30457,15 @@
     {
       "name": "TSQL",
       "category": "language",
-      "total_bytes": 23967,
-      "percentage": 0.01,
-      "repository_count": 1
+      "total_bytes": 24178,
+      "percentage": 0.0,
+      "repository_count": 2
     },
     {
       "name": "PLpgSQL",
       "category": "language",
       "total_bytes": 23309,
-      "percentage": 0.01,
+      "percentage": 0.0,
       "repository_count": 4
     },
     {
@@ -29932,6 +30518,13 @@
       "repository_count": 1
     },
     {
+      "name": "Mako",
+      "category": "language",
+      "total_bytes": 4337,
+      "percentage": 0.0,
+      "repository_count": 5
+    },
+    {
       "name": "Ruby",
       "category": "language",
       "total_bytes": 4294,
@@ -29958,13 +30551,6 @@
       "total_bytes": 3514,
       "percentage": 0.0,
       "repository_count": 1
-    },
-    {
-      "name": "Mako",
-      "category": "language",
-      "total_bytes": 3397,
-      "percentage": 0.0,
-      "repository_count": 4
     },
     {
       "name": "WGSL",
@@ -30006,7 +30592,7 @@
       "category": "framework",
       "total_bytes": null,
       "percentage": null,
-      "repository_count": 58,
+      "repository_count": 59,
       "repositories": [
         "Gulliver",
         "Tel-Agent",
@@ -30035,7 +30621,7 @@
       "category": "framework",
       "total_bytes": null,
       "percentage": null,
-      "repository_count": 27,
+      "repository_count": 28,
       "repositories": [
         "AirKube",
         "Tel-Agent",
@@ -30053,10 +30639,10 @@
         "leadflow-sentinel",
         "mcp-memory-service",
         "meta-lead-quality-analyzer",
+        "mlflow",
         "open-resource-broker",
         "opencomplai",
-        "openlibrary",
-        "openmed"
+        "openlibrary"
       ]
     },
     {
@@ -30064,7 +30650,7 @@
       "category": "framework",
       "total_bytes": null,
       "percentage": null,
-      "repository_count": 26,
+      "repository_count": 27,
       "repositories": [
         "Smart_CSV_Toolkit",
         "ab-lab",
@@ -30080,12 +30666,12 @@
         "geo-visibility-lab",
         "marvis-streamlit-dashboard",
         "meta-lead-quality-analyzer",
+        "mlflow",
         "openlibrary",
         "openmed",
         "ppc-performance-dashboard",
         "ppc-waste-detector",
-        "pysad",
-        "rai-toolkit"
+        "pysad"
       ]
     },
     {
@@ -30093,7 +30679,7 @@
       "category": "framework",
       "total_bytes": null,
       "percentage": null,
-      "repository_count": 21,
+      "repository_count": 22,
       "repositories": [
         "Go-High-Level-MCP-2026-Complete",
         "Gulliver",
@@ -30108,13 +30694,13 @@
         "google-services-mcp",
         "marvis-portfolio",
         "mcp-memory-service",
+        "mlflow",
         "open-resource-broker",
         "openmed",
         "protean",
         "pubchem-finder",
         "pyrite",
-        "rag-docker",
-        "servicenow-ultimate-mcp"
+        "rag-docker"
       ]
     },
     {
@@ -30122,7 +30708,7 @@
       "category": "framework",
       "total_bytes": null,
       "percentage": null,
-      "repository_count": 19,
+      "repository_count": 20,
       "repositories": [
         "Smart_CSV_Toolkit",
         "TermXtract",
@@ -30136,6 +30722,7 @@
         "geniebot",
         "langchain-google-cloud-sql-pg-python",
         "mcp-memory-service",
+        "mlflow",
         "openlibrary",
         "openmed",
         "pubchem-finder",
@@ -30150,7 +30737,7 @@
       "category": "framework",
       "total_bytes": null,
       "percentage": null,
-      "repository_count": 16,
+      "repository_count": 17,
       "repositories": [
         "AirKube",
         "Smart_CSV_Toolkit",
@@ -30161,6 +30748,7 @@
         "geniebot",
         "marvis-streamlit-dashboard",
         "mcp-memory-service",
+        "mlflow",
         "open-resource-broker",
         "openlibrary",
         "pysad",
@@ -30237,7 +30825,7 @@
       "category": "framework",
       "total_bytes": null,
       "percentage": null,
-      "repository_count": 9,
+      "repository_count": 10,
       "repositories": [
         "AirKube",
         "Smart_CSV_Toolkit",
@@ -30245,9 +30833,44 @@
         "ai-marketing-shared",
         "algen-agent-runtime",
         "cuga-agent",
+        "mlflow",
         "pyrite",
         "rai-toolkit",
         "sentryward"
+      ]
+    },
+    {
+      "name": "SQLAlchemy",
+      "category": "framework",
+      "total_bytes": null,
+      "percentage": null,
+      "repository_count": 8,
+      "repositories": [
+        "Tel-Agent",
+        "ai-marketing-mix-copilot",
+        "mlflow",
+        "open-resource-broker",
+        "openmed",
+        "protean",
+        "pyrite",
+        "sqlalchemy-cubrid"
+      ]
+    },
+    {
+      "name": "Express",
+      "category": "framework",
+      "total_bytes": null,
+      "percentage": null,
+      "repository_count": 8,
+      "repositories": [
+        "Go-High-Level-MCP-2026-Complete",
+        "cymbal-air-toolbox-demo",
+        "datamodel-code-generator",
+        "frappe",
+        "mlflow",
+        "openlibrary",
+        "protean",
+        "tsoa"
       ]
     },
     {
@@ -30267,35 +30890,19 @@
       ]
     },
     {
-      "name": "SQLAlchemy",
+      "name": "LangChain",
       "category": "framework",
       "total_bytes": null,
       "percentage": null,
       "repository_count": 7,
       "repositories": [
-        "Tel-Agent",
-        "ai-marketing-mix-copilot",
-        "open-resource-broker",
-        "openmed",
-        "protean",
-        "pyrite",
-        "sqlalchemy-cubrid"
-      ]
-    },
-    {
-      "name": "Express",
-      "category": "framework",
-      "total_bytes": null,
-      "percentage": null,
-      "repository_count": 7,
-      "repositories": [
-        "Go-High-Level-MCP-2026-Complete",
+        "AirKube",
+        "Smart_CSV_Toolkit",
+        "cuga-agent",
         "cymbal-air-toolbox-demo",
-        "datamodel-code-generator",
-        "frappe",
-        "openlibrary",
-        "protean",
-        "tsoa"
+        "langchain-google-cloud-sql-pg-python",
+        "mlflow",
+        "openmed"
       ]
     },
     {
@@ -30311,21 +30918,6 @@
         "pyrite",
         "rai-toolkit",
         "sentryward"
-      ]
-    },
-    {
-      "name": "LangChain",
-      "category": "framework",
-      "total_bytes": null,
-      "percentage": null,
-      "repository_count": 6,
-      "repositories": [
-        "AirKube",
-        "Smart_CSV_Toolkit",
-        "cuga-agent",
-        "cymbal-air-toolbox-demo",
-        "langchain-google-cloud-sql-pg-python",
-        "openmed"
       ]
     },
     {
@@ -30356,6 +30948,19 @@
       ]
     },
     {
+      "name": "Flask",
+      "category": "framework",
+      "total_bytes": null,
+      "percentage": null,
+      "repository_count": 4,
+      "repositories": [
+        "cuga-agent",
+        "mlflow",
+        "openlibrary",
+        "protean"
+      ]
+    },
+    {
       "name": "Google APIs",
       "category": "framework",
       "total_bytes": null,
@@ -30377,18 +30982,6 @@
         "Go-High-Level-MCP-2026-Complete",
         "dayjs",
         "opencomplai"
-      ]
-    },
-    {
-      "name": "Flask",
-      "category": "framework",
-      "total_bytes": null,
-      "percentage": null,
-      "repository_count": 3,
-      "repositories": [
-        "cuga-agent",
-        "openlibrary",
-        "protean"
       ]
     },
     {
@@ -31585,16 +32178,111 @@
         ]
       },
       "detected_at": "2026-11-28T22:48:19+00:00"
+    },
+    {
+      "type": "repository_updated",
+      "resource": "hamids-ai-automations/proeventsolutions-pk",
+      "url": "https://github.com/hamids-ai-automations/proeventsolutions-pk",
+      "summary": "hamids-ai-automations/proeventsolutions-pk updated: languages, pushed_at",
+      "fields": {
+        "pushed_at": {
+          "old": "2026-11-28T22:29:55Z",
+          "new": "2026-11-28T23:48:50Z"
+        },
+        "languages": {
+          "old": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Python"
+          ],
+          "new": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Python"
+          ]
+        }
+      },
+      "detected_at": "2026-11-29T03:45:35+00:00"
+    },
+    {
+      "type": "repository_updated",
+      "resource": "hamids-ai-automations/marvis-portfolio",
+      "url": "https://github.com/hamids-ai-automations/marvis-portfolio",
+      "summary": "hamids-ai-automations/marvis-portfolio updated: pushed_at",
+      "fields": {
+        "pushed_at": {
+          "old": "2026-11-28T16:53:33Z",
+          "new": "2026-11-28T22:48:34Z"
+        }
+      },
+      "detected_at": "2026-11-29T03:45:35+00:00"
+    },
+    {
+      "type": "repository_updated",
+      "resource": "hamids-ai-automations/github-profile-master-record",
+      "url": "https://github.com/hamids-ai-automations/github-profile-master-record",
+      "summary": "hamids-ai-automations/github-profile-master-record updated: pushed_at, readme",
+      "fields": {
+        "pushed_at": {
+          "old": "2026-11-28T16:53:20Z",
+          "new": "2026-11-28T22:48:20Z"
+        },
+        "readme": {
+          "old": 10092,
+          "new": 10120
+        }
+      },
+      "detected_at": "2026-11-29T03:45:35+00:00"
+    },
+    {
+      "type": "repository_added",
+      "resource": "hamids-ai-automations/mlflow",
+      "url": "https://github.com/hamids-ai-automations/mlflow",
+      "summary": "New repository discovered: hamids-ai-automations/mlflow",
+      "fields": {},
+      "detected_at": "2026-11-29T03:45:35+00:00"
+    },
+    {
+      "type": "external_links_added",
+      "resource": "external_links",
+      "summary": "27 new external link(s) discovered.",
+      "fields": {
+        "added": [
+          "http://localhost:5000",
+          "http://localhost:5000`",
+          "https://deepwiki.com/mlflow/mlflow",
+          "https://demo.mlflow.org",
+          "https://demo.mlflow.org/#/experiments/1/traces?startTimeLabel=CUSTOM&startTime=2026-04-17T16%3A47%3A15.258Z&endTime=2026-04-24T21%3A20%3A50.781Z",
+          "https://lu.ma/mlflow?k=c",
+          "https://mlflow.org",
+          "https://mlflow.org/ai-monitoring",
+          "https://mlflow.org/blog",
+          "https://mlflow.org/docs/latest",
+          "https://mlflow.org/docs/latest/genai",
+          "https://mlflow.org/docs/latest/genai/eval-monitor",
+          "https://mlflow.org/docs/latest/genai/governance/ai-gateway",
+          "https://mlflow.org/docs/latest/genai/prompt-registry",
+          "https://mlflow.org/docs/latest/genai/tracing",
+          "https://mlflow.org/docs/latest/genai/tracing/quickstart",
+          "https://mlflow.org/llm-evaluation",
+          "https://mlflow.org/llm-tracing",
+          "https://mlflow.org/prompt-optimization",
+          "https://mlflow.org/wizard/setup.sh"
+        ]
+      },
+      "detected_at": "2026-11-29T03:45:35+00:00"
     }
   ],
   "data_quality": {
-    "total_repositories_discovered": 104,
-    "total_repositories_documented": 102,
-    "documentation_coverage_percent": 98.08,
+    "total_repositories_discovered": 105,
+    "total_repositories_documented": 103,
+    "documentation_coverage_percent": 98.1,
     "repositories_without_description": 7,
-    "total_projects": 104,
+    "total_projects": 105,
     "total_contributions": 170,
-    "total_external_links": 822,
+    "total_external_links": 849,
     "total_gists": 0,
     "total_releases": 7,
     "total_packages": 0,
@@ -31612,6 +32300,6 @@
     ],
     "validation_errors": 0,
     "validation_warnings": 2,
-    "last_validated": "2026-11-28T22:48:19+00:00"
+    "last_validated": "2026-11-29T03:45:35+00:00"
   }
 }

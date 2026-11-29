@@ -1,6 +1,6 @@
 {
   "generated_from": "MASTER_DATABASE.json",
-  "count": 104,
+  "count": 105,
   "projects": [
     {
       "name": "proeventsolutions-pk",
@@ -485,6 +485,17 @@
       "stars": 1,
       "status": "active",
       "is_fork": false
+    },
+    {
+      "name": "mlflow",
+      "full_name": "hamids-ai-automations/mlflow",
+      "url": "https://github.com/hamids-ai-automations/mlflow",
+      "documentation": "projects/individual_projects/mlflow.md",
+      "live_url": "https://mlflow.org",
+      "language": "Python",
+      "stars": 0,
+      "status": "fork",
+      "is_fork": true
     },
     {
       "name": "trio",

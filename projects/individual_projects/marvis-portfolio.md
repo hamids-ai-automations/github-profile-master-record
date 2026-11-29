@@ -19,7 +19,7 @@
 | Pull requests (open / merged) | 0 / 0 |
 | Releases | 0 |
 | Contributors | 2 |
-| Size | 883 KB |
+| Size | 884 KB |
 | Topics | - |
 
 ## Objectives

@@ -47,7 +47,7 @@
   "has_projects": true,
   "has_discussions": false,
   "topics": [],
-  "size_kb": 10285,
+  "size_kb": 10287,
   "readme": {
     "path": "README.rst",
     "html_url": "https://github.com/hamids-ai-automations/trio/blob/main/README.rst",
@@ -122,5 +122,5 @@
   ],
   "documentation_status": "documented",
   "detail_refreshed_at": "2026-11-28T22:48:00+00:00",
-  "detail_source": "api"
+  "detail_source": "cached"
 }

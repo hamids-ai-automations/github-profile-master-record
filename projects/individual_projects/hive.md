@@ -97,12 +97,12 @@ No deployment configuration detected.
 
 ## Documentation links
 
+- https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff
 - https://agentskills.io
 - https://www.ycombinator.com/companies/aden
 - https://discord.com/invite/MXE49hrKDk
 - https://x.com/aden_hq
 - https://www.linkedin.com/company/teamaden
-- https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff
 - http://127.0.0.1:8787`
 - https://docs.litellm.ai/docs/providers
 - https://docs.adenhq.com

@@ -1,0 +1,14 @@
+{
+  "full_name": "python-trio/trio",
+  "url": "https://github.com/python-trio/trio",
+  "description": "Trio – a friendly Python library for async concurrency and I/O",
+  "owner": "python-trio",
+  "is_fork": false,
+  "stars": null,
+  "language": null,
+  "commits": 0,
+  "pull_requests": 1,
+  "issues": 0,
+  "reviews": 0,
+  "owned_by_profile": false
+}

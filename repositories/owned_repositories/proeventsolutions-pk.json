@@ -21,12 +21,12 @@
   "license_name": "MIT License",
   "language": "HTML",
   "languages": {
-    "HTML": 4580280,
+    "HTML": 4654862,
     "CSS": 41512,
     "JavaScript": 11666,
     "Python": 4697
   },
-  "language_total_size": 4638155,
+  "language_total_size": 4712737,
   "stars": 0,
   "forks": 0,
   "watchers": 0,
@@ -52,7 +52,7 @@
     "responsive-design",
     "website"
   ],
-  "size_kb": 7940,
+  "size_kb": 7959,
   "readme": {
     "path": "README.md",
     "html_url": "https://github.com/hamids-ai-automations/proeventsolutions-pk/blob/main/README.md",
@@ -139,6 +139,6 @@
     "https://wa.me/923074647635`"
   ],
   "documentation_status": "documented",
-  "detail_refreshed_at": "2026-11-30T03:27:01+00:00",
+  "detail_refreshed_at": "2026-11-30T12:03:08+00:00",
   "detail_source": "api"
 }

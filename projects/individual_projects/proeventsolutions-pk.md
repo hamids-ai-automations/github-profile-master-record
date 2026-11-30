@@ -19,7 +19,7 @@
 | Pull requests (open / merged) | 0 / 2 |
 | Releases | 0 |
 | Contributors | 1 |
-| Size | 7940 KB |
+| Size | 7959 KB |
 | Topics | client-project, responsive-design, website |
 
 ## Objectives
@@ -41,7 +41,7 @@ No explicit feature list found in the README.
 
 | Language | Bytes |
 | --- | --- |
-| HTML | 4580280 |
+| HTML | 4654862 |
 | CSS | 41512 |
 | JavaScript | 11666 |
 | Python | 4697 |

@@ -2,18 +2,18 @@
   "metadata": {
     "schema_version": "1.0.0",
     "username": "hamids-ai-automations",
-    "generated_at": "2026-11-30T03:27:18+00:00",
+    "generated_at": "2026-11-30T12:03:56+00:00",
     "source": "GitHub REST API v3 + GraphQL API v4",
     "generator": "github-profile-master-record/automation/sync.py",
     "canonical": true,
-    "mode": "incremental",
-    "trigger": "automatic profile sync",
+    "mode": "full",
+    "trigger": "scheduled full sync",
     "run": {
-      "mode": "incremental",
-      "trigger": "automatic profile sync",
-      "api_requests": 361,
+      "mode": "full",
+      "trigger": "scheduled full sync",
+      "api_requests": 1187,
       "failed_requests": 0,
-      "duration_seconds": 51.1,
+      "duration_seconds": 115.2,
       "failures": [
         "packages unavailable: HTTP 422 for https://api.github.com/users/hamids-ai-automations/packages?package_type=pypi: {\"message\":\"The package_type parameter is invalid.\",\"documentation_url\":\"https://docs.github.com/rest/packages/packages#list-packages-for-a-user\",\"status\":\"422\"}"
       ]
@@ -176,7 +176,7 @@
         "private_gists": 0,
         "total_private_repos": 4,
         "owned_private_repos": 4,
-        "disk_usage": 43235,
+        "disk_usage": 43343,
         "collaborators": 0,
         "two_factor_authentication": true,
         "plan": {
@@ -354,9 +354,263 @@
     ],
     "achievements_highlights": {},
     "achievements_source": "https://github.com/hamids-ai-automations?tab=achievements",
-    "last_synced": "2026-11-30T03:27:18+00:00"
+    "last_synced": "2026-11-30T12:03:56+00:00"
   },
   "repositories": [
+    {
+      "id": "R_kgDOV6509w",
+      "name": "marvis-portfolio",
+      "full_name": "hamids-ai-automations/marvis-portfolio",
+      "url": "https://github.com/hamids-ai-automations/marvis-portfolio",
+      "description": "Automated GitHub-driven portfolio for Muhammad Hamid — AI Automation Engineer. Static site generated from github-profile-master-record and deployed to Firebase Hosting.",
+      "homepage": null,
+      "created_at": "2026-11-25T01:04:26Z",
+      "updated_at": "2026-11-26T14:57:57Z",
+      "pushed_at": "2026-11-30T03:27:33Z",
+      "default_branch": "main",
+      "last_commit_at": "2026-11-30T03:27:32Z",
+      "visibility": "public",
+      "is_private": false,
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "is_template": false,
+      "in_organization": false,
+      "license": null,
+      "license_name": null,
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 376553,
+        "JavaScript": 12549,
+        "CSS": 6369
+      },
+      "language_total_size": 395471,
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "closed_issues": 0,
+      "open_pull_requests": 0,
+      "merged_pull_requests": 0,
+      "closed_pull_requests": 0,
+      "releases_count": 0,
+      "releases": [],
+      "tags_count": 0,
+      "branches_count": 1,
+      "discussions_count": 0,
+      "deployments_count": 39,
+      "environments_count": 1,
+      "packages_count": 0,
+      "has_issues": true,
+      "has_wiki": true,
+      "has_projects": true,
+      "has_discussions": false,
+      "topics": [],
+      "size_kb": 893,
+      "readme": {
+        "path": "README.md",
+        "html_url": "https://github.com/hamids-ai-automations/marvis-portfolio/blob/main/README.md",
+        "has_readme": true,
+        "length": 9842,
+        "excerpt": "# Marvis Portfolio — Muhammad Hamid\n\n> **AI Automation Engineer | Gemini Developer | AI Agent Builder | GoHighLevel Automation Developer**\n\n[![Deploy to Firebase Hosting](https://github.com/hamids-ai-automations/marvis-portfolio/actions/workflows/firebase-deploy.yml/badge.svg)](https://github.com/hamids-ai-automations/marvis-portfolio/actions/workflows/firebase-deploy.yml)\n[![CI](https://github.com/hamids-ai-automations/marvis-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/hamids-ai-automations/marvis-portfolio/actions/workflows/ci.yml)\n\n**Live site: <https://marvis.web.app>** — the personal portfolio of **Muhammad Hamid** (Lahore, Pakistan).\n\nThis repository is the single source of truth for the site: every push to `main` that changes site files runs the full quality gate (lint → typecheck → OG generation → static export → SEO/link validation) and, if the checks pass, deploys itself to Firebase Hosting and verifies the live URLs.\n\n> **Screenshots:** coming soon — binaries can't be committed from every environment; capture and add them to the README per [NEXT_STEPS.md](docs/NEXT_STEPS.md) #5.\n\n## What this is\n\nA **Next.js 16 static export** — no server runtime, no database, no client-side data fetching. The site presents 46 indexable URLs:\n\n- **10 service landing pages** — AI automation, AI agent development, Gemini development, LLM development, AI integration, MCP development, GoHighLevel automation, marketing technology, Python automation, AI security — each with benefits, use cases, process, evidence, FAQ, and structured data.\n- **19 project case pages** — real open-source repositories (98 public repos on [GitHub](https://github.com/hamids-ai-automations)), with facts curated from the GitHub API (frozen 2026-11-25). No invented clients, testimonials, or metrics.\n- **14 technical articles** — long-form, internally linked, funneling readers to the matching services.\n- Home, about, contact, privacy, terms — every existing URL from the previous site preserved, with all legacy 301 redirects kept.\n\n**Conversion is WhatsApp-only:** contextual CTAs throughout, plus a client-side project brief builder on the contact page that opens `wa.me` with a prefilled message. Nothing is stored, nothing is sent — enforced by CSP `form-action 'none'`.\n\n## Technology stack\n\n| Layer | Technology |\n| --- | --- |\n| Framework | Next.js 16 (App Router) + React 19, static export (`NEXT_OUTPUT=export`) |\n| Language | TypeScript |\n| Styling | Tailwind CSS 4 + shadcn/ui (Radix primitives) |\n| Animation | framer-motion |\n| Theming | next-themes (dark-first emerald-on-charcoal, light mode) |\n| Content | react-markdown, typed content model in `src/data/` |\n| Fonts | Space Grotesk / Inter / JetBrains Mono — self-hosted via `next/font` |\n| Icons | lucide-react |\n| Build/OG | sharp (rasterizes committed SVG → `og.png` 1200×630 + touch icon) |\n| Tooling | Bun (`bun.lock`), ESLint, `tsc` |\n| Hosting | Firebase Hosting — site `marvis`, project `my-1st-web-app-ef52d` (Spark plan) |\n\n## Features\n\n- **Every page is a landing page** — unique title, meta description, canonical URL, OG/Twitter cards, exactly one H1, WhatsApp CTA.\n- **Structured data** — JSON-LD: Person, WebSite, ProfilePage, BreadcrumbList, FAQPage, Service, BlogPosting, SoftwareSourceCode, ContactPage.\n- **Machine surface** — `sitemap.xml` and `robots.txt` generated from the same data as the pages, `llms.txt` for AI crawlers, manifest, custom 404.\n- **Enforced, not promised** — a dependency-free validation gate (`scripts/validate.mjs`) checks the built `out/`: metadata uniqueness, canonicals, single H1, OG tags, WhatsApp presence, internal link resolution, sitemap↔page match. Exit 1 blocks deploy.\n- **Fast by default** — fully static HTML, self-hosted fonts with `font-display: swap`, ~zero CLS.\n- **Secure headers** — strict CSP, nosniff, frame protection, referrer policy; no forms, no external scripts.\n\n## Page inventory (46 routes)\n\n| Section | Routes |\n| --- | --- |\n| Home | `/` |\n",
+        "full_content_path": null
+      },
+      "readme_full_content": null,
+      "tree": {
+        "truncated": false,
+        "total_files": 113,
+        "total_entries": 139,
+        "top_level_directories": [
+          ".github",
+          "data",
+          "docs",
+          "public",
+          "scripts",
+          "src"
+        ],
+        "important_files": [
+          ".firebaserc",
+          "firebase.json",
+          "package.json",
+          "tsconfig.json"
+        ],
+        "workflow_files": [
+          ".github/workflows/ci.yml",
+          ".github/workflows/firebase-deploy.yml",
+          ".github/workflows/live-check.yml",
+          ".github/workflows/sync-master-record.yml"
+        ],
+        "test_files_count": 0,
+        "ci_enabled": true
+      },
+      "contributors": {
+        "count": 2,
+        "anonymous_included": false
+      },
+      "technology": {
+        "frameworks": [
+          "Firebase",
+          "MCP",
+          "Next.js",
+          "React",
+          "Tailwind CSS"
+        ],
+        "dependencies": [
+          "@radix-ui/react-accordion",
+          "@radix-ui/react-dialog",
+          "@radix-ui/react-navigation-menu",
+          "@radix-ui/react-select",
+          "@tailwindcss/postcss",
+          "@types/react",
+          "@types/react-dom",
+          "bun-types",
+          "class-variance-authority",
+          "clsx",
+          "eslint",
+          "eslint-config-next",
+          "framer-motion",
+          "lucide-react",
+          "next",
+          "next-themes",
+          "react",
+          "react-dom",
+          "react-markdown",
+          "sharp",
+          "tailwind-merge",
+          "tailwindcss",
+          "tw-animate-css",
+          "typescript"
+        ],
+        "config_files": [
+          "package.json",
+          "firebase.json"
+        ]
+      },
+      "external_links": [
+        "https://marvis.web.app",
+        "http://localhost:3000",
+        "https://wa.me/923167417135"
+      ],
+      "documentation_status": "documented",
+      "detail_refreshed_at": "2026-11-30T12:03:08+00:00",
+      "detail_source": "api"
+    },
+    {
+      "id": "R_kgDOV4S7nw",
+      "name": "github-profile-master-record",
+      "full_name": "hamids-ai-automations/github-profile-master-record",
+      "url": "https://github.com/hamids-ai-automations/github-profile-master-record",
+      "description": "Permanent, automatically synchronized master record of the hamids-ai-automations GitHub profile",
+      "homepage": null,
+      "created_at": "2026-11-23T05:13:38Z",
+      "updated_at": "2026-11-26T14:57:56Z",
+      "pushed_at": "2026-11-30T03:27:19Z",
+      "default_branch": "main",
+      "last_commit_at": "2026-11-30T03:27:18Z",
+      "visibility": "public",
+      "is_private": false,
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "is_template": false,
+      "in_organization": false,
+      "license": null,
+      "license_name": null,
+      "language": "Python",
+      "languages": {
+        "Python": 145275
+      },
+      "language_total_size": 145275,
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "closed_issues": 0,
+      "open_pull_requests": 0,
+      "merged_pull_requests": 0,
+      "closed_pull_requests": 0,
+      "releases_count": 0,
+      "releases": [],
+      "tags_count": 0,
+      "branches_count": 1,
+      "discussions_count": 0,
+      "deployments_count": 0,
+      "environments_count": 0,
+      "packages_count": 0,
+      "has_issues": true,
+      "has_wiki": true,
+      "has_projects": true,
+      "has_discussions": false,
+      "topics": [],
+      "size_kb": 7875,
+      "readme": {
+        "path": "README.md",
+        "html_url": "https://github.com/hamids-ai-automations/github-profile-master-record/blob/main/README.md",
+        "has_readme": true,
+        "length": 9897,
+        "excerpt": "# Muhammad Hamid — GitHub Master Record\n\n> Single source of truth for the complete GitHub history of [@hamids-ai-automations](https://github.com/hamids-ai-automations). **Last synchronized:** 2026-11-30T03:27:18+00:00\n\nAI Automation Engineer | MCP servers, agent evals and permission-gated automation | Python. Building open-source agent tooling for real business systems.\n\n[![Automatic Profile Sync](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/automatic-profile-sync.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/automatic-profile-sync.yml) [![Validate Master Data](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/validate-master-data.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/validate-master-data.yml) [![Scheduled Full Sync](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/scheduled-full-sync.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/scheduled-full-sync.yml)\n\n## Profile overview\n\n| Metric | Value |\n| --- | --- |\n| Repositories (owned / forked) | 44 / 62 |\n| Projects documented | 106 |\n| Public gists | 0 |\n| Live websites | 70 |\n| Releases tracked | 7 |\n| External links | 856 |\n| Pull requests authored | 170 |\n| Issues authored | 1 |\n| Commits (last 12 months) | 328 |\n| Total contributions (last 12 months) | 601 |\n| Followers | 4 |\n\n## Main technologies\n\nPython (68.39%), TypeScript (19.26%), JavaScript (3.63%), HTML (2.14%), Go (1.71%), PHP (1.0%), Vue (0.86%), Shell (0.61%)\n\n## Important projects\n\n| Repository | Description | Language | Stars | Forks | Status | Last push |\n| --- | --- | --- | --- | --- | --- | --- |\n| [marvis-portfolio](https://github.com/hamids-ai-automations/marvis-portfolio) | Automated GitHub-driven portfolio for Muhammad Hamid — AI Automation Engineer. Static site generated from github-profile-master-record and deployed to Firebase Hosting. | TypeScript | 1 | 0 | active | 2026-11-29 |\n| [github-profile-master-record](https://github.com/hamids-ai-automations/github-profile-master-record) | Permanent, automatically synchronized master record of the hamids-ai-automations GitHub profile | Python | 1 | 0 | active | 2026-11-29 |\n| [hamids-ai-automations](https://github.com/hamids-ai-automations/hamids-ai-automations) | AI Automation Engineer building open-source agentic systems: MCP servers, eval harnesses, Python automation and API integrations. Portfolio: marvis.web.app | - | 1 | 0 | active | 2026-11-29 |\n| [servicenow-ultimate-mcp](https://github.com/hamids-ai-automations/servicenow-ultimate-mcp) | Enterprise operations console and reference control plane for the ServiceNow Ultimate MCP server - ITSM, CMDB, workflows, analytics and an LLM-powered natural-language query console. | TypeScript | 1 | 0 | active | 2026-11-24 |\n| [shopify-growth-mcp](https://github.com/hamids-ai-automations/shopify-growth-mcp) | Production-grade Shopify Growth MCP Server: 61 MCP tools for AI store operations, SEO audits, GEO readiness, deterministic analytics, inventory intelligence, feed quality and safe marketing workflows. Model Context Protocol for Claude, Cursor, VS Code, Codex. TypeScript, MIT. | TypeScript | 1 | 0 | active | 2026-11-23 |\n| [ghl-automation-engine](https://github.com/hamids-ai-automations/ghl-automation-engine) | Contract-first HighLevel (GoHighLevel) engine: honest pagination, single-flight OAuth refresh, PII-safe logging, signed webhook intake with replay protection, and an offline mock with fault injection. 83 tests, zero runtime dependencies. | Python | 1 | 0 | active | 2026-11-22 |\n| [restock-radar](https://github.com/hamids-ai-automations/restock-radar) | Shopify app for back-in-stock alerts and preorder recovery | JavaScript | 1 | 0 | active | 2026-11-21 |\n| [pinvault-pinterest-downloader](https://github.com/h",
+        "full_content_path": null
+      },
+      "readme_full_content": null,
+      "tree": {
+        "truncated": false,
+        "total_files": 460,
+        "total_entries": 479,
+        "top_level_directories": [
+          ".github",
+          "achievements",
+          "automation",
+          "contributions",
+          "history",
+          "profile",
+          "projects",
+          "repositories",
+          "resources"
+        ],
+        "important_files": [
+          "automation/requirements.txt"
+        ],
+        "workflow_files": [
+          ".github/workflows/automatic-profile-sync.yml",
+          ".github/workflows/initial-data-collection.yml",
+          ".github/workflows/scheduled-full-sync.yml",
+          ".github/workflows/validate-master-data.yml"
+        ],
+        "test_files_count": 8,
+        "ci_enabled": true
+      },
+      "contributors": {
+        "count": 2,
+        "anonymous_included": false
+      },
+      "technology": {
+        "frameworks": [],
+        "dependencies": [],
+        "config_files": []
+      },
+      "external_links": [
+        "https://marvis.web.app",
+        "https://fb-ai-starter-kit.web.app",
+        "https://marvis.web.app/projects/firebase-ai-starter-kit",
+        "https://hamid-agentshield.streamlit.app",
+        "https://hamid-seo-intelligence-ai.streamlit.app",
+        "https://adwaste-intelligence.streamlit.app",
+        "https://adwaste-intelligence.streamlit.app`",
+        "https://agentshield-ai.streamlit.app`",
+        "https://hamid-resume.web.app",
+        "https://marvis.web.app**",
+        "https://marvis.web.app/projects/leadflow-sentinel",
+        "https://abouthamid.web.app",
+        "https://marvis.web.app/projects/gemini-agent-automation-toolkit",
+        "https://marvis.web.app/projects/gemini-agent-automation-toolkit.html**",
+        "https://musheabdulhakim.github.io/gohighlevel-php-sdk",
+        "https://api.github.com/users/hamids-ai-automations/packages?package_type=pypi",
+        "https://docs.github.com/rest/packages/packages#list-packages-for-a-user"
+      ],
+      "documentation_status": "documented",
+      "detail_refreshed_at": "2026-11-30T12:03:08+00:00",
+      "detail_source": "api"
+    },
     {
       "id": "R_kgDOVxlzHg",
       "name": "proeventsolutions-pk",
@@ -380,12 +634,12 @@
       "license_name": "MIT License",
       "language": "HTML",
       "languages": {
-        "HTML": 4580280,
+        "HTML": 4654862,
         "CSS": 41512,
         "JavaScript": 11666,
         "Python": 4697
       },
-      "language_total_size": 4638155,
+      "language_total_size": 4712737,
       "stars": 0,
       "forks": 0,
       "watchers": 0,
@@ -411,7 +665,7 @@
         "responsive-design",
         "website"
       ],
-      "size_kb": 7940,
+      "size_kb": 7959,
       "readme": {
         "path": "README.md",
         "html_url": "https://github.com/hamids-ai-automations/proeventsolutions-pk/blob/main/README.md",
@@ -499,261 +753,7 @@
         "https://wa.me/923074647635`"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T03:27:01+00:00",
-      "detail_source": "api"
-    },
-    {
-      "id": "R_kgDOV6509w",
-      "name": "marvis-portfolio",
-      "full_name": "hamids-ai-automations/marvis-portfolio",
-      "url": "https://github.com/hamids-ai-automations/marvis-portfolio",
-      "description": "Automated GitHub-driven portfolio for Muhammad Hamid — AI Automation Engineer. Static site generated from github-profile-master-record and deployed to Firebase Hosting.",
-      "homepage": null,
-      "created_at": "2026-11-25T01:04:26Z",
-      "updated_at": "2026-11-26T14:57:57Z",
-      "pushed_at": "2026-11-29T21:46:18Z",
-      "default_branch": "main",
-      "last_commit_at": "2026-11-29T21:46:17Z",
-      "visibility": "public",
-      "is_private": false,
-      "archived": false,
-      "fork": false,
-      "disabled": false,
-      "is_template": false,
-      "in_organization": false,
-      "license": null,
-      "license_name": null,
-      "language": "TypeScript",
-      "languages": {
-        "TypeScript": 376553,
-        "JavaScript": 12549,
-        "CSS": 6369
-      },
-      "language_total_size": 395471,
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "open_issues": 0,
-      "closed_issues": 0,
-      "open_pull_requests": 0,
-      "merged_pull_requests": 0,
-      "closed_pull_requests": 0,
-      "releases_count": 0,
-      "releases": [],
-      "tags_count": 0,
-      "branches_count": 1,
-      "discussions_count": 0,
-      "deployments_count": 38,
-      "environments_count": 1,
-      "packages_count": 0,
-      "has_issues": true,
-      "has_wiki": true,
-      "has_projects": true,
-      "has_discussions": false,
-      "topics": [],
-      "size_kb": 892,
-      "readme": {
-        "path": "README.md",
-        "html_url": "https://github.com/hamids-ai-automations/marvis-portfolio/blob/main/README.md",
-        "has_readme": true,
-        "length": 9842,
-        "excerpt": "# Marvis Portfolio — Muhammad Hamid\n\n> **AI Automation Engineer | Gemini Developer | AI Agent Builder | GoHighLevel Automation Developer**\n\n[![Deploy to Firebase Hosting](https://github.com/hamids-ai-automations/marvis-portfolio/actions/workflows/firebase-deploy.yml/badge.svg)](https://github.com/hamids-ai-automations/marvis-portfolio/actions/workflows/firebase-deploy.yml)\n[![CI](https://github.com/hamids-ai-automations/marvis-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/hamids-ai-automations/marvis-portfolio/actions/workflows/ci.yml)\n\n**Live site: <https://marvis.web.app>** — the personal portfolio of **Muhammad Hamid** (Lahore, Pakistan).\n\nThis repository is the single source of truth for the site: every push to `main` that changes site files runs the full quality gate (lint → typecheck → OG generation → static export → SEO/link validation) and, if the checks pass, deploys itself to Firebase Hosting and verifies the live URLs.\n\n> **Screenshots:** coming soon — binaries can't be committed from every environment; capture and add them to the README per [NEXT_STEPS.md](docs/NEXT_STEPS.md) #5.\n\n## What this is\n\nA **Next.js 16 static export** — no server runtime, no database, no client-side data fetching. The site presents 46 indexable URLs:\n\n- **10 service landing pages** — AI automation, AI agent development, Gemini development, LLM development, AI integration, MCP development, GoHighLevel automation, marketing technology, Python automation, AI security — each with benefits, use cases, process, evidence, FAQ, and structured data.\n- **19 project case pages** — real open-source repositories (98 public repos on [GitHub](https://github.com/hamids-ai-automations)), with facts curated from the GitHub API (frozen 2026-11-25). No invented clients, testimonials, or metrics.\n- **14 technical articles** — long-form, internally linked, funneling readers to the matching services.\n- Home, about, contact, privacy, terms — every existing URL from the previous site preserved, with all legacy 301 redirects kept.\n\n**Conversion is WhatsApp-only:** contextual CTAs throughout, plus a client-side project brief builder on the contact page that opens `wa.me` with a prefilled message. Nothing is stored, nothing is sent — enforced by CSP `form-action 'none'`.\n\n## Technology stack\n\n| Layer | Technology |\n| --- | --- |\n| Framework | Next.js 16 (App Router) + React 19, static export (`NEXT_OUTPUT=export`) |\n| Language | TypeScript |\n| Styling | Tailwind CSS 4 + shadcn/ui (Radix primitives) |\n| Animation | framer-motion |\n| Theming | next-themes (dark-first emerald-on-charcoal, light mode) |\n| Content | react-markdown, typed content model in `src/data/` |\n| Fonts | Space Grotesk / Inter / JetBrains Mono — self-hosted via `next/font` |\n| Icons | lucide-react |\n| Build/OG | sharp (rasterizes committed SVG → `og.png` 1200×630 + touch icon) |\n| Tooling | Bun (`bun.lock`), ESLint, `tsc` |\n| Hosting | Firebase Hosting — site `marvis`, project `my-1st-web-app-ef52d` (Spark plan) |\n\n## Features\n\n- **Every page is a landing page** — unique title, meta description, canonical URL, OG/Twitter cards, exactly one H1, WhatsApp CTA.\n- **Structured data** — JSON-LD: Person, WebSite, ProfilePage, BreadcrumbList, FAQPage, Service, BlogPosting, SoftwareSourceCode, ContactPage.\n- **Machine surface** — `sitemap.xml` and `robots.txt` generated from the same data as the pages, `llms.txt` for AI crawlers, manifest, custom 404.\n- **Enforced, not promised** — a dependency-free validation gate (`scripts/validate.mjs`) checks the built `out/`: metadata uniqueness, canonicals, single H1, OG tags, WhatsApp presence, internal link resolution, sitemap↔page match. Exit 1 blocks deploy.\n- **Fast by default** — fully static HTML, self-hosted fonts with `font-display: swap`, ~zero CLS.\n- **Secure headers** — strict CSP, nosniff, frame protection, referrer policy; no forms, no external scripts.\n\n## Page inventory (46 routes)\n\n| Section | Routes |\n| --- | --- |\n| Home | `/` |\n",
-        "full_content_path": null
-      },
-      "readme_full_content": null,
-      "tree": {
-        "truncated": false,
-        "total_files": 113,
-        "total_entries": 139,
-        "top_level_directories": [
-          ".github",
-          "data",
-          "docs",
-          "public",
-          "scripts",
-          "src"
-        ],
-        "important_files": [
-          ".firebaserc",
-          "firebase.json",
-          "package.json",
-          "tsconfig.json"
-        ],
-        "workflow_files": [
-          ".github/workflows/ci.yml",
-          ".github/workflows/firebase-deploy.yml",
-          ".github/workflows/live-check.yml",
-          ".github/workflows/sync-master-record.yml"
-        ],
-        "test_files_count": 0,
-        "ci_enabled": true
-      },
-      "contributors": {
-        "count": 2,
-        "anonymous_included": false
-      },
-      "technology": {
-        "frameworks": [
-          "Firebase",
-          "MCP",
-          "Next.js",
-          "React",
-          "Tailwind CSS"
-        ],
-        "dependencies": [
-          "@radix-ui/react-accordion",
-          "@radix-ui/react-dialog",
-          "@radix-ui/react-navigation-menu",
-          "@radix-ui/react-select",
-          "@tailwindcss/postcss",
-          "@types/react",
-          "@types/react-dom",
-          "bun-types",
-          "class-variance-authority",
-          "clsx",
-          "eslint",
-          "eslint-config-next",
-          "framer-motion",
-          "lucide-react",
-          "next",
-          "next-themes",
-          "react",
-          "react-dom",
-          "react-markdown",
-          "sharp",
-          "tailwind-merge",
-          "tailwindcss",
-          "tw-animate-css",
-          "typescript"
-        ],
-        "config_files": [
-          "package.json",
-          "firebase.json"
-        ]
-      },
-      "external_links": [
-        "https://marvis.web.app",
-        "http://localhost:3000",
-        "https://wa.me/923167417135"
-      ],
-      "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T03:27:02+00:00",
-      "detail_source": "api"
-    },
-    {
-      "id": "R_kgDOV4S7nw",
-      "name": "github-profile-master-record",
-      "full_name": "hamids-ai-automations/github-profile-master-record",
-      "url": "https://github.com/hamids-ai-automations/github-profile-master-record",
-      "description": "Permanent, automatically synchronized master record of the hamids-ai-automations GitHub profile",
-      "homepage": null,
-      "created_at": "2026-11-23T05:13:38Z",
-      "updated_at": "2026-11-26T14:57:56Z",
-      "pushed_at": "2026-11-29T21:46:07Z",
-      "default_branch": "main",
-      "last_commit_at": "2026-11-29T21:46:06Z",
-      "visibility": "public",
-      "is_private": false,
-      "archived": false,
-      "fork": false,
-      "disabled": false,
-      "is_template": false,
-      "in_organization": false,
-      "license": null,
-      "license_name": null,
-      "language": "Python",
-      "languages": {
-        "Python": 145275
-      },
-      "language_total_size": 145275,
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "open_issues": 0,
-      "closed_issues": 0,
-      "open_pull_requests": 0,
-      "merged_pull_requests": 0,
-      "closed_pull_requests": 0,
-      "releases_count": 0,
-      "releases": [],
-      "tags_count": 0,
-      "branches_count": 1,
-      "discussions_count": 0,
-      "deployments_count": 0,
-      "environments_count": 0,
-      "packages_count": 0,
-      "has_issues": true,
-      "has_wiki": true,
-      "has_projects": true,
-      "has_discussions": false,
-      "topics": [],
-      "size_kb": 7789,
-      "readme": {
-        "path": "README.md",
-        "html_url": "https://github.com/hamids-ai-automations/github-profile-master-record/blob/main/README.md",
-        "has_readme": true,
-        "length": 9819,
-        "excerpt": "# Muhammad Hamid — GitHub Master Record\n\n> Single source of truth for the complete GitHub history of [@hamids-ai-automations](https://github.com/hamids-ai-automations). **Last synchronized:** 2026-11-29T21:46:05+00:00\n\nAI Automation Engineer | MCP servers, agent evals and permission-gated automation | Python. Building open-source agent tooling for real business systems.\n\n[![Automatic Profile Sync](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/automatic-profile-sync.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/automatic-profile-sync.yml) [![Validate Master Data](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/validate-master-data.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/validate-master-data.yml) [![Scheduled Full Sync](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/scheduled-full-sync.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/scheduled-full-sync.yml)\n\n## Profile overview\n\n| Metric | Value |\n| --- | --- |\n| Repositories (owned / forked) | 44 / 62 |\n| Projects documented | 106 |\n| Public gists | 0 |\n| Live websites | 70 |\n| Releases tracked | 7 |\n| External links | 856 |\n| Pull requests authored | 170 |\n| Issues authored | 1 |\n| Commits (last 12 months) | 327 |\n| Total contributions (last 12 months) | 600 |\n| Followers | 4 |\n\n## Main technologies\n\nPython (68.39%), TypeScript (19.26%), JavaScript (3.63%), HTML (2.14%), Go (1.71%), PHP (1.0%), Vue (0.86%), Shell (0.61%)\n\n## Important projects\n\n| Repository | Description | Language | Stars | Forks | Status | Last push |\n| --- | --- | --- | --- | --- | --- | --- |\n| [marvis-portfolio](https://github.com/hamids-ai-automations/marvis-portfolio) | Automated GitHub-driven portfolio for Muhammad Hamid — AI Automation Engineer. Static site generated from github-profile-master-record and deployed to Firebase Hosting. | TypeScript | 1 | 0 | active | 2026-11-29 |\n| [github-profile-master-record](https://github.com/hamids-ai-automations/github-profile-master-record) | Permanent, automatically synchronized master record of the hamids-ai-automations GitHub profile | Python | 1 | 0 | active | 2026-11-29 |\n| [hamids-ai-automations](https://github.com/hamids-ai-automations/hamids-ai-automations) | AI Automation Engineer building open-source agentic systems: MCP servers, eval harnesses, Python automation and API integrations. Portfolio: marvis.web.app | - | 1 | 0 | active | 2026-11-29 |\n| [servicenow-ultimate-mcp](https://github.com/hamids-ai-automations/servicenow-ultimate-mcp) | Enterprise operations console and reference control plane for the ServiceNow Ultimate MCP server - ITSM, CMDB, workflows, analytics and an LLM-powered natural-language query console. | TypeScript | 1 | 0 | active | 2026-11-24 |\n| [shopify-growth-mcp](https://github.com/hamids-ai-automations/shopify-growth-mcp) | Production-grade Shopify Growth MCP Server: 61 MCP tools for AI store operations, SEO audits, GEO readiness, deterministic analytics, inventory intelligence, feed quality and safe marketing workflows. Model Context Protocol for Claude, Cursor, VS Code, Codex. TypeScript, MIT. | TypeScript | 1 | 0 | active | 2026-11-23 |\n| [ghl-automation-engine](https://github.com/hamids-ai-automations/ghl-automation-engine) | Contract-first HighLevel (GoHighLevel) engine: honest pagination, single-flight OAuth refresh, PII-safe logging, signed webhook intake with replay protection, and an offline mock with fault injection. 83 tests, zero runtime dependencies. | Python | 1 | 0 | active | 2026-11-22 |\n| [restock-radar](https://github.com/hamids-ai-automations/restock-radar) | Shopify app for back-in-stock alerts and preorder recovery | JavaScript | 1 | 0 | active | 2026-11-21 |\n| [pinvault-pinterest-downloader](https://github.com/h",
-        "full_content_path": null
-      },
-      "readme_full_content": null,
-      "tree": {
-        "truncated": false,
-        "total_files": 456,
-        "total_entries": 475,
-        "top_level_directories": [
-          ".github",
-          "achievements",
-          "automation",
-          "contributions",
-          "history",
-          "profile",
-          "projects",
-          "repositories",
-          "resources"
-        ],
-        "important_files": [
-          "automation/requirements.txt"
-        ],
-        "workflow_files": [
-          ".github/workflows/automatic-profile-sync.yml",
-          ".github/workflows/initial-data-collection.yml",
-          ".github/workflows/scheduled-full-sync.yml",
-          ".github/workflows/validate-master-data.yml"
-        ],
-        "test_files_count": 8,
-        "ci_enabled": true
-      },
-      "contributors": {
-        "count": 2,
-        "anonymous_included": false
-      },
-      "technology": {
-        "frameworks": [],
-        "dependencies": [],
-        "config_files": []
-      },
-      "external_links": [
-        "https://marvis.web.app",
-        "https://fb-ai-starter-kit.web.app",
-        "https://marvis.web.app/projects/firebase-ai-starter-kit",
-        "https://hamid-agentshield.streamlit.app",
-        "https://hamid-seo-intelligence-ai.streamlit.app",
-        "https://adwaste-intelligence.streamlit.app",
-        "https://adwaste-intelligence.streamlit.app`",
-        "https://agentshield-ai.streamlit.app`",
-        "https://hamid-resume.web.app",
-        "https://marvis.web.app**",
-        "https://marvis.web.app/projects/leadflow-sentinel",
-        "https://abouthamid.web.app",
-        "https://marvis.web.app/projects/gemini-agent-automation-toolkit",
-        "https://marvis.web.app/projects/gemini-agent-automation-toolkit.html**",
-        "https://musheabdulhakim.github.io/gohighlevel-php-sdk",
-        "https://api.github.com/users/hamids-ai-automations/packages?package_type=pypi",
-        "https://docs.github.com/rest/packages/packages#list-packages-for-a-user"
-      ],
-      "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T03:27:01+00:00",
+      "detail_refreshed_at": "2026-11-30T12:03:08+00:00",
       "detail_source": "api"
     },
     {
@@ -847,8 +847,8 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:48:57+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:08+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV_L7Tw",
@@ -935,8 +935,8 @@
       },
       "external_links": [],
       "documentation_status": "no_readme",
-      "detail_refreshed_at": "2026-11-29T10:48:59+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:10+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV_LhkA",
@@ -1051,8 +1051,8 @@
         "https://share.streamlit.io/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:48:59+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:10+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV2ULAA",
@@ -1182,8 +1182,8 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:48:59+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:10+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV9cK6w",
@@ -1303,8 +1303,8 @@
         "https://marvis.web.app"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:48:59+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:10+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV9cB4g",
@@ -1423,8 +1423,8 @@
         "http://localhost:8501"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:48:59+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:11+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV9bh8w",
@@ -1551,8 +1551,8 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:48:59+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:11+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV7aKCg",
@@ -1708,8 +1708,8 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:48:59+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:11+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV5Z3EA",
@@ -1899,8 +1899,8 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:00+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:12+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVaAF6A",
@@ -2038,8 +2038,8 @@
         "https://m8ven.ai/mcp/hamid-digitalmarketer-shopify-growth-mcp-14q9ul?s=readme"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:01+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:12+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV3mnag",
@@ -2143,8 +2143,8 @@
         "https://marvis.web.app/projects/leadflow-sentinel"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:01+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:13+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV294pA",
@@ -2251,8 +2251,8 @@
       },
       "external_links": [],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:01+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:13+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV3y_UA",
@@ -2451,8 +2451,8 @@
         "https://marvis.web.app/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:01+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:13+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV2H9tg",
@@ -2556,8 +2556,8 @@
         "https://me.developers.google.com/u/hamidautomations"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:01+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:13+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVXn9SQ",
@@ -2681,8 +2681,8 @@
         "https://restock-radar.example.com"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:03+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:15+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVedz1A",
@@ -2860,8 +2860,8 @@
         "http://localhost:3000"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:03+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:15+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVdUKGQ",
@@ -2961,8 +2961,8 @@
       },
       "external_links": [],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:04+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:15+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVOCTiA",
@@ -3106,8 +3106,8 @@
         "https://www.googleapis.com/auth/webmasters.readonly`"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:03+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:15+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVQvC9A",
@@ -3219,8 +3219,8 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:03+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:15+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVOhebA",
@@ -3343,8 +3343,8 @@
         "https://hamid-resume.web.app/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:03+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:15+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV2rQCQ",
@@ -3445,8 +3445,8 @@
       },
       "external_links": [],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:04+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:16+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV2gYQw",
@@ -3557,8 +3557,8 @@
         "https://modelcontextprotocol.io"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:05+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:17+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV1l5hw",
@@ -3677,8 +3677,8 @@
         "https://marvis.web.app/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:05+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:17+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV1pT_w",
@@ -3779,8 +3779,8 @@
       },
       "external_links": [],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:05+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:17+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVIk0wQ",
@@ -3894,8 +3894,8 @@
         "https://wa.me/923167417135?text=Hello%20Hamid%2C%20I%20reviewed%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20job%20opportunity%20or%20project"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:26+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:33+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVPAntw",
@@ -4020,8 +4020,8 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:26+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:33+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVO_MQw",
@@ -4155,8 +4155,8 @@
         "https://example.com/consultation"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:26+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:34+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVFaXWw",
@@ -4273,8 +4273,8 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:27+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:34+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVFa1rg",
@@ -4388,8 +4388,8 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:27+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:34+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVFgywQ",
@@ -4502,8 +4502,8 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:27+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:35+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVFi44A",
@@ -4630,8 +4630,8 @@
         "http://localhost:8000/dashboard"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:28+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:35+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVMt_Sg",
@@ -4746,8 +4746,8 @@
       },
       "external_links": [],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:28+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:35+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVK72jg",
@@ -4848,8 +4848,8 @@
         "https://python.org"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:28+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:35+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVN1Lzg",
@@ -4960,8 +4960,8 @@
         "https://example.com"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:28+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:36+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVK72GA",
@@ -5080,8 +5080,8 @@
         "https://docs.pydantic.dev"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:28+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:36+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVFpFUA",
@@ -5204,8 +5204,8 @@
         "http://127.0.0.1:8000/sitemap.xml"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:29+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:36+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVFr4KQ",
@@ -5326,8 +5326,8 @@
         "https://www.apexdentalcare-example.com"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:29+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:36+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVFr30w",
@@ -5449,8 +5449,8 @@
         "http://localhost:8000`"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:29+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:37+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVFr3iA",
@@ -5573,8 +5573,8 @@
         "http://localhost:8000`"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:30+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:37+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVFr3Pg",
@@ -5696,8 +5696,8 @@
         "http://localhost:8000`"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:30+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:37+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVFlfWg",
@@ -5835,8 +5835,8 @@
         "http://localhost:8000/docs"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:30+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:37+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV2rUiQ",
@@ -5979,8 +5979,8 @@
         "https://mcp-toolbox.dev/documentation/configuration/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:48:57+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:09+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV_1ZrQ",
@@ -6199,8 +6199,8 @@
         "https://demo.mlflow.org/#/experiments/1/traces?startTimeLabel=CUSTOM&startTime=2026-04-17T16%3A47%3A15.258Z&endTime=2026-04-24T21%3A20%3A50.781Z"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:48:58+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:10+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV_4JAQ",
@@ -6318,8 +6318,8 @@
         "https://doi.org/10.5281/zenodo.24451918}"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:48:57+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:08+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV_qYOA",
@@ -6445,8 +6445,8 @@
         "https://trio.readthedocs.io/en/stable/code-of-conduct.html"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:48:57+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:08+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV3vOhA",
@@ -6567,8 +6567,8 @@
         "https://docs.python.org/3/library/asyncio.html"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:01+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:13+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV3VphQ",
@@ -6664,8 +6664,8 @@
         "https://pestphp.com/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:01+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:13+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV3QmVQ",
@@ -6795,8 +6795,8 @@
         "http://localhost:3001/preview`"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:02+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:14+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV2KJ9Q",
@@ -6902,8 +6902,8 @@
         "http://localhost:8000"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:04+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:15+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVqInGQ",
@@ -7034,8 +7034,8 @@
         "http://127.0.0.1:8000/mcp"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:05+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:17+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVb74mg",
@@ -7163,8 +7163,8 @@
       },
       "external_links": [],
       "documentation_status": "no_readme",
-      "detail_refreshed_at": "2026-11-29T10:49:05+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:17+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVaeg9w",
@@ -7294,8 +7294,8 @@
         "https://opnform.com/terms-conditions"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:06+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:18+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbCIDw",
@@ -7421,8 +7421,8 @@
         "http://localhost:8080`"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:06+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:17+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVa_nmw",
@@ -7530,8 +7530,8 @@
         "https://www.tensorflow.org/agents"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:06+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:18+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVcAOcw",
@@ -7744,8 +7744,8 @@
         "https://vibgrate.com/glossary/sbom"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:07+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:19+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVhZr5g",
@@ -7856,8 +7856,8 @@
         "https://raw.githubusercontent.com/pygrpc/pygrpc-native/main/assets/benchmark.gif"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:08+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:19+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVa_XHg",
@@ -7974,8 +7974,8 @@
         "https://linkedin.com/in/iamvisheshsrivastava"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:07+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:19+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbA2Xw",
@@ -8090,8 +8090,8 @@
         "https://render.com"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:08+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:19+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVdPeuQ",
@@ -8218,8 +8218,8 @@
         "https://www.sigwac.org.uk/wiki/WAC-X"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:08+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:20+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVfSanA",
@@ -8334,8 +8334,8 @@
         "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-15"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:08+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:20+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVdxCCQ",
@@ -8486,8 +8486,8 @@
         "https://example.com/api/docs-feedback"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:08+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:20+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVdK0qA",
@@ -8656,8 +8656,8 @@
         "https://finos.github.io/open-resource-broker/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:09+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:21+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVnyV-A",
@@ -8775,8 +8775,8 @@
         "https://contrib.rocks/image?repo=laaielichter/Gulliver"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:09+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:22+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVnwqrw",
@@ -8994,8 +8994,8 @@
         "https://openmed.life"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:11+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:22+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVa4tyw",
@@ -9120,8 +9120,8 @@
         "https://tsoa-community.github.io/docs/getting-started"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:10+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:22+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVfBCbw",
@@ -9241,8 +9241,8 @@
         "https://sentryward.example.com/api/reviews/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:10+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:22+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVfFbRw",
@@ -9381,8 +9381,8 @@
         "http://collector:4318`"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:10+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:23+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVe6D3A",
@@ -9545,8 +9545,8 @@
         "https://discord.gg/zrsNMEzmCj"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:10+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:22+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOViPt6A",
@@ -9658,8 +9658,8 @@
         "https://shields.io/badges/endpoint-badge"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:10+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:22+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOViRvyA",
@@ -9803,8 +9803,8 @@
         "https://docs.proteanhq.com/community/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:11+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:24+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVh4owg",
@@ -9932,8 +9932,8 @@
         "https://doi.org/10.5281/zenodo.23426564"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:17+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:24+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVh8piQ",
@@ -10027,8 +10027,8 @@
       },
       "external_links": [],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:17+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:24+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVaje3w",
@@ -10147,8 +10147,8 @@
         "https://docs.astral.sh/uv/concepts/projects/workspaces/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:17+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:24+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVfVgTg",
@@ -10296,8 +10296,8 @@
         "https://keepachangelog.com/en/1.1.0/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:17+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:25+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVfPVrQ",
@@ -10445,8 +10445,8 @@
         "https://aws.amazon.com/migration-evaluator/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:18+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:25+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVfRj2Q",
@@ -10594,8 +10594,8 @@
         "http://127.0.0.1:8000/agent-ui`"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:18+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:25+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVdzo-A",
@@ -10706,8 +10706,8 @@
         "https://stellar.org/community"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:18+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:25+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVaXvgg",
@@ -10863,8 +10863,8 @@
         "https://opencomplai.com"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:19+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:26+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVdipwg",
@@ -11020,8 +11020,8 @@
         "https://reuse.software/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:19+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:26+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVe8Vnw",
@@ -11165,8 +11165,8 @@
         "https://transparencycascade.org"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:20+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:26+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVaBbDA",
@@ -11329,8 +11329,8 @@
         "https://kossnocorp.mit-license.org/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:20+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:27+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVblopw",
@@ -11444,8 +11444,8 @@
         "https://tallysolutions.com/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:20+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:27+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVcAUPQ",
@@ -11550,8 +11550,8 @@
         "https://avatars.githubusercontent.com/u/210186755?v=4?s=80"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:20+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:27+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVd6BKw",
@@ -11797,8 +11797,8 @@
         "https://frappe.io/files/Frappe-black.png"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:21+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:28+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVd2yZA",
@@ -11896,8 +11896,8 @@
       },
       "external_links": [],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:20+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:27+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVdkUng",
@@ -12090,8 +12090,8 @@
         "https://datamodel-code-generator.koxudaxi.dev/python-client/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:22+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:29+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVazoEQ",
@@ -12290,8 +12290,8 @@
         "https://opencollective.com/dayjs#backers"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:21+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:28+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbMBzw",
@@ -12437,8 +12437,8 @@
         "https://trunkbaseddevelopment.com/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:22+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:29+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVdUBjQ",
@@ -12706,8 +12706,8 @@
         "https://docs.agent-swarm.dev/docs/architecture/overview"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:22+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:29+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVdDTHg",
@@ -12804,8 +12804,8 @@
         "https://pypi.org/project/wn/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:22+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:29+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbzSeA",
@@ -12920,8 +12920,8 @@
         "https://imgproxykit.readthedocs.io/en/latest/pages/changelog.html"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:22+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:29+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbVT7g",
@@ -13061,8 +13061,8 @@
         "https://render.com"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:23+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:29+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbrDOw",
@@ -13207,8 +13207,8 @@
         "https://www.exmergo.com/connectors/duckdb.png"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:23+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:31+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbu1Pg",
@@ -13336,8 +13336,8 @@
         "https://peps.python.org/pep-0619/#310-lifespan"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:24+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:31+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbnOlw",
@@ -13434,8 +13434,8 @@
         "https://docs.astral.sh/uv/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:24+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:31+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbPBCg",
@@ -13563,8 +13563,8 @@
         "https://en.wikipedia.org/wiki/Pure_function"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:24+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:31+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbSz2g",
@@ -13683,8 +13683,8 @@
         "https://pyyaml.org/wiki/PyYAMLDocumentation"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:24+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:31+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbFNvA",
@@ -13781,8 +13781,8 @@
         "https://medium.com/@dirk.avery/securing-files-on-windows-macos-and-linux-7b2b9899992"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:24+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:32+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVaB_dA",
@@ -14018,8 +14018,8 @@
         "https://www.gnu.org/licenses/agpl-3.0.html"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:25+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:32+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVapqEA",
@@ -14155,8 +14155,8 @@
         "https://api.star-history.com/chart?repos=aden-hive/hive&type=date&legend=top-left&sealed_token=vfX1DG8w_KTkonUUtIEjFRLvBopgDzxQpyb8hiYT22sobcDIpvQiMciZghLsDu5hyU3LJs-ZddFjl8eYFx5zRrY-kcMRsfyQ3vAiacsroPoqgRYmZaES3Q"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:25+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:32+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVa7HZw",
@@ -14295,8 +14295,8 @@
         "https://rich.readthedocs.io/en/latest/traceback.html"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:25+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:33+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVafrQA",
@@ -14470,8 +14470,8 @@
         "https://docs.cuga.dev/docs/build/cuga-agent/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:26+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:33+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVaZ20Q",
@@ -14603,18 +14603,11 @@
         "https://api.star-history.com/chart?repos=dpro-at/tel-agent&type=date&legend=top-left"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-29T10:49:26+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-11-30T12:03:34+00:00",
+      "detail_source": "api"
     }
   ],
   "projects": [
-    {
-      "name": "proeventsolutions-pk",
-      "full_name": "hamids-ai-automations/proeventsolutions-pk",
-      "url": "https://github.com/hamids-ai-automations/proeventsolutions-pk",
-      "documentation": null,
-      "status": "active"
-    },
     {
       "name": "marvis-portfolio",
       "full_name": "hamids-ai-automations/marvis-portfolio",
@@ -14626,6 +14619,13 @@
       "name": "github-profile-master-record",
       "full_name": "hamids-ai-automations/github-profile-master-record",
       "url": "https://github.com/hamids-ai-automations/github-profile-master-record",
+      "documentation": null,
+      "status": "active"
+    },
+    {
+      "name": "proeventsolutions-pk",
+      "full_name": "hamids-ai-automations/proeventsolutions-pk",
+      "url": "https://github.com/hamids-ai-automations/proeventsolutions-pk",
       "documentation": null,
       "status": "active"
     },
@@ -18117,8 +18117,8 @@
   },
   "commits": {
     "window": {
-      "from": "2025-11-30T03:27:09Z",
-      "to": "2026-11-30T03:27:09Z"
+      "from": "2025-11-30T12:03:44Z",
+      "to": "2026-11-30T12:03:44Z"
     },
     "total_commits": 328,
     "total_contributions": 601,
@@ -18732,7 +18732,7 @@
         "description": "Free, open-source GST billing software & invoice maker for India. GST invoices, quotations, credit notes and e-way bills as PDF; GSTR-1 JSON export; inventory, ledgers and UPI payments. A Tally alternative: self-host free, or use the hosted app.",
         "owner": "nikhilb2",
         "is_fork": false,
-        "stars": 39,
+        "stars": 40,
         "language": "Python",
         "commits": 5,
         "pull_requests": 6,
@@ -19138,7 +19138,7 @@
         "description": "Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and Claude. REST API + knowledge graph + autonomous consolidation.",
         "owner": "doobidoo",
         "is_fork": false,
-        "stars": 2168,
+        "stars": 2170,
         "language": "Python",
         "commits": 2,
         "pull_requests": 3,
@@ -19208,7 +19208,7 @@
         "description": "AI phone assistant | open-source ",
         "owner": "Dpro-at",
         "is_fork": false,
-        "stars": 1095,
+        "stars": 1096,
         "language": "Python",
         "commits": 2,
         "pull_requests": 2,
@@ -19264,7 +19264,7 @@
         "description": "Python & Command-line tool to gather text and metadata on the Web: Crawling, scraping, extraction, output as CSV, JSON, HTML, MD, TXT, XML",
         "owner": "adbar",
         "is_fork": false,
-        "stars": 7263,
+        "stars": 7265,
         "language": "Python",
         "commits": 1,
         "pull_requests": 2,
@@ -19278,7 +19278,7 @@
         "description": "Beautiful Open-Source Form Builder",
         "owner": "OpnForm",
         "is_fork": false,
-        "stars": 4043,
+        "stars": 4044,
         "language": "PHP",
         "commits": 1,
         "pull_requests": 2,
@@ -19974,8 +19974,8 @@
       }
     ],
     "window": {
-      "from": "2025-11-30T03:27:11Z",
-      "to": "2026-11-30T03:27:11Z"
+      "from": "2025-11-30T12:03:47Z",
+      "to": "2026-11-30T12:03:47Z"
     }
   },
   "external_links": [
@@ -20168,42 +20168,6 @@
       ],
       "related_resources": [],
       "source": "profile README",
-      "verified": null
-    },
-    {
-      "url": "https://proeventsolutions.pk",
-      "type": "website",
-      "relationships": [
-        "repository_readme_link"
-      ],
-      "related_resources": [
-        "hamids-ai-automations/proeventsolutions-pk"
-      ],
-      "source": "README of hamids-ai-automations/proeventsolutions-pk",
-      "verified": null
-    },
-    {
-      "url": "https://wa.me/923074647635",
-      "type": "website",
-      "relationships": [
-        "repository_readme_link"
-      ],
-      "related_resources": [
-        "hamids-ai-automations/proeventsolutions-pk"
-      ],
-      "source": "README of hamids-ai-automations/proeventsolutions-pk",
-      "verified": null
-    },
-    {
-      "url": "https://wa.me/923074647635`",
-      "type": "website",
-      "relationships": [
-        "repository_readme_link"
-      ],
-      "related_resources": [
-        "hamids-ai-automations/proeventsolutions-pk"
-      ],
-      "source": "README of hamids-ai-automations/proeventsolutions-pk",
       "verified": null
     },
     {
@@ -20438,6 +20402,42 @@
         "hamids-ai-automations/github-profile-master-record"
       ],
       "source": "README of hamids-ai-automations/github-profile-master-record",
+      "verified": null
+    },
+    {
+      "url": "https://proeventsolutions.pk",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/proeventsolutions-pk"
+      ],
+      "source": "README of hamids-ai-automations/proeventsolutions-pk",
+      "verified": null
+    },
+    {
+      "url": "https://wa.me/923074647635",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/proeventsolutions-pk"
+      ],
+      "source": "README of hamids-ai-automations/proeventsolutions-pk",
+      "verified": null
+    },
+    {
+      "url": "https://wa.me/923074647635`",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/proeventsolutions-pk"
+      ],
+      "source": "README of hamids-ai-automations/proeventsolutions-pk",
       "verified": null
     },
     {
@@ -30518,7 +30518,7 @@
       "name": "Python",
       "category": "language",
       "total_bytes": 343681030,
-      "percentage": 68.39,
+      "percentage": 68.38,
       "repository_count": 87
     },
     {
@@ -30538,8 +30538,8 @@
     {
       "name": "HTML",
       "category": "language",
-      "total_bytes": 10774757,
-      "percentage": 2.14,
+      "total_bytes": 10849339,
+      "percentage": 2.16,
       "repository_count": 36
     },
     {
@@ -32780,6 +32780,59 @@
         }
       },
       "detected_at": "2026-11-30T03:27:18+00:00"
+    },
+    {
+      "type": "repository_updated",
+      "resource": "hamids-ai-automations/marvis-portfolio",
+      "url": "https://github.com/hamids-ai-automations/marvis-portfolio",
+      "summary": "hamids-ai-automations/marvis-portfolio updated: pushed_at",
+      "fields": {
+        "pushed_at": {
+          "old": "2026-11-29T21:46:18Z",
+          "new": "2026-11-30T03:27:33Z"
+        }
+      },
+      "detected_at": "2026-11-30T12:03:56+00:00"
+    },
+    {
+      "type": "repository_updated",
+      "resource": "hamids-ai-automations/github-profile-master-record",
+      "url": "https://github.com/hamids-ai-automations/github-profile-master-record",
+      "summary": "hamids-ai-automations/github-profile-master-record updated: pushed_at, readme",
+      "fields": {
+        "pushed_at": {
+          "old": "2026-11-29T21:46:07Z",
+          "new": "2026-11-30T03:27:19Z"
+        },
+        "readme": {
+          "old": 9819,
+          "new": 9897
+        }
+      },
+      "detected_at": "2026-11-30T12:03:56+00:00"
+    },
+    {
+      "type": "repository_updated",
+      "resource": "hamids-ai-automations/proeventsolutions-pk",
+      "url": "https://github.com/hamids-ai-automations/proeventsolutions-pk",
+      "summary": "hamids-ai-automations/proeventsolutions-pk updated: languages",
+      "fields": {
+        "languages": {
+          "old": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Python"
+          ],
+          "new": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Python"
+          ]
+        }
+      },
+      "detected_at": "2026-11-30T12:03:56+00:00"
     }
   ],
   "data_quality": {
@@ -32807,6 +32860,6 @@
     ],
     "validation_errors": 0,
     "validation_warnings": 2,
-    "last_validated": "2026-11-30T03:27:18+00:00"
+    "last_validated": "2026-11-30T12:03:56+00:00"
   }
 }

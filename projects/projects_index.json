@@ -3,17 +3,6 @@
   "count": 106,
   "projects": [
     {
-      "name": "proeventsolutions-pk",
-      "full_name": "hamids-ai-automations/proeventsolutions-pk",
-      "url": "https://github.com/hamids-ai-automations/proeventsolutions-pk",
-      "documentation": "projects/individual_projects/proeventsolutions-pk.md",
-      "live_url": null,
-      "language": "HTML",
-      "stars": 0,
-      "status": "active",
-      "is_fork": false
-    },
-    {
       "name": "marvis-portfolio",
       "full_name": "hamids-ai-automations/marvis-portfolio",
       "url": "https://github.com/hamids-ai-automations/marvis-portfolio",
@@ -32,6 +21,17 @@
       "live_url": null,
       "language": "Python",
       "stars": 1,
+      "status": "active",
+      "is_fork": false
+    },
+    {
+      "name": "proeventsolutions-pk",
+      "full_name": "hamids-ai-automations/proeventsolutions-pk",
+      "url": "https://github.com/hamids-ai-automations/proeventsolutions-pk",
+      "documentation": "projects/individual_projects/proeventsolutions-pk.md",
+      "live_url": null,
+      "language": "HTML",
+      "stars": 0,
       "status": "active",
       "is_fork": false
     },

@@ -33,7 +33,7 @@ No explicit feature list found in the README.
 ## Technical architecture
 
 - **Top-level directories:** .github, achievements, automation, contributions, history, profile, projects, repositories, resources
-- **Total files (tracked in default branch):** 463
+- **Total files (tracked in default branch):** 466
 - **CI workflows:** .github/workflows/automatic-profile-sync.yml, .github/workflows/initial-data-collection.yml, .github/workflows/scheduled-full-sync.yml, .github/workflows/validate-master-data.yml
 - **Test files detected:** 8
 
@@ -112,7 +112,7 @@ Full README: https://github.com/hamids-ai-automations/github-profile-master-reco
 ```markdown
 # Muhammad Hamid — GitHub Master Record
 
-> Single source of truth for the complete GitHub history of [@hamids-ai-automations](https://github.com/hamids-ai-automations). **Last synchronized:** 2026-11-30T12:03:56+00:00
+> Single source of truth for the complete GitHub history of [@hamids-ai-automations](https://github.com/hamids-ai-automations). **Last synchronized:** 2026-11-30T14:29:38+00:00
 
 AI Automation Engineer | MCP servers, agent evals and permission-gated automation | Python. Building open-source agent tooling for real business systems.
 
@@ -196,8 +196,7 @@ python automation/validate.py                 # full gate: schema, links, tests
 ## Latest changes in this sync
 
 - **repository_updated** — hamids-ai-automations/marvis-portfolio updated: pushed_at
-- **repository_updated** — hamids-ai-automations/github-profile-master-record updated: pushed_at, readme
-- **repository_updated** — hamids-ai-automations/proeventsolutions-pk updated: languages
+- **repository_updated** — hamids-ai-automations/github-profile-master-record updated: pushed_at
 
 ## Recently pushed repositories
 
@@ -226,5 +225,5 @@ python automation/validate.py                 # full gate: schema, links, tests
 | total gists | 0 |
 | total releases | 7 |
 | total packages | 0 |
-| missing optional fields | ['hamids
+| missing optional fields | ['hamids-ai-automations/ghl-servicepro-theme: description', 'hamids-ai-automations/langchain-google-cloud
 ```

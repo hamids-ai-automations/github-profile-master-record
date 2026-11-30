@@ -1,11 +1,11 @@
 # Sync Status
 
-- **Last successful sync:** 2026-11-30T14:29:38+00:00
-- **Sync mode:** full
-- **Triggered by:** scheduled full sync
-- **API requests this run:** 1184
+- **Last successful sync:** 2026-11-30T15:27:13+00:00
+- **Sync mode:** incremental
+- **Triggered by:** automatic profile sync
+- **API requests this run:** 358
 - **Failed API requests:** 0
-- **Runtime:** 81.5s
+- **Runtime:** 139.7s
 
 ## Data quality
 
@@ -25,7 +25,7 @@
 | unavailable sources | ['packages unavailable: HTTP 422 for https://api.github.com/users/hamids-ai-automations/packages?package_type=pypi: {"message":"The package_type parameter is invalid.","documentation_url":"https://docs.github.com/rest/packages/packages#list-packages-for-a-user","status":"422"}'] |
 | validation errors | 0 |
 | validation warnings | 2 |
-| last validated | 2026-11-30T14:29:38+00:00 |
+| last validated | 2026-11-30T15:27:13+00:00 |
 
 ## Automation schedule
 

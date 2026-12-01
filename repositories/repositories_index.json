@@ -1,23 +1,23 @@
 {
   "generated_from": "MASTER_DATABASE.json",
-  "count": 106,
-  "owned_count": 44,
+  "count": 107,
+  "owned_count": 45,
   "forked_count": 62,
   "repositories": [
     {
-      "id": "R_kgDOV6509w",
-      "name": "marvis-portfolio",
-      "full_name": "hamids-ai-automations/marvis-portfolio",
-      "url": "https://github.com/hamids-ai-automations/marvis-portfolio",
-      "description": "Automated GitHub-driven portfolio for Muhammad Hamid — AI Automation Engineer. Static site generated from github-profile-master-record and deployed to Firebase Hosting.",
+      "id": "R_kgDOWCpoXA",
+      "name": "voicepilot-ai",
+      "full_name": "hamids-ai-automations/voicepilot-ai",
+      "url": "https://github.com/hamids-ai-automations/voicepilot-ai",
+      "description": "Open-source AI voice calling platform for automated outbound campaigns, 24/7 inbound AI receptionist, real-time lead scoring & RAG knowledge base. Next.js 16, TypeScript, Prisma & Tailwind CSS.",
       "language": "TypeScript",
-      "stars": 1,
+      "stars": 0,
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-01T04:02:18Z",
+      "pushed_at": "2026-12-01T16:20:58Z",
       "homepage": null,
-      "documentation": "projects/individual_projects/marvis-portfolio.md"
+      "documentation": "projects/individual_projects/voicepilot-ai.md"
     },
     {
       "id": "R_kgDOVxlzHg",
@@ -30,9 +30,24 @@
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-01T00:07:30Z",
+      "pushed_at": "2026-12-01T08:21:06Z",
       "homepage": null,
       "documentation": "projects/individual_projects/proeventsolutions-pk.md"
+    },
+    {
+      "id": "R_kgDOV6509w",
+      "name": "marvis-portfolio",
+      "full_name": "hamids-ai-automations/marvis-portfolio",
+      "url": "https://github.com/hamids-ai-automations/marvis-portfolio",
+      "description": "Automated GitHub-driven portfolio for Muhammad Hamid — AI Automation Engineer. Static site generated from github-profile-master-record and deployed to Firebase Hosting.",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "archived": false,
+      "fork": false,
+      "pushed_at": "2026-12-01T06:54:25Z",
+      "homepage": null,
+      "documentation": "projects/individual_projects/marvis-portfolio.md"
     },
     {
       "id": "R_kgDOV4S7nw",
@@ -45,7 +60,7 @@
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-11-30T15:27:16Z",
+      "pushed_at": "2026-12-01T06:54:07Z",
       "homepage": null,
       "documentation": "projects/individual_projects/github-profile-master-record.md"
     },

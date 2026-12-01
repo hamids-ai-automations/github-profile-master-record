@@ -97,11 +97,11 @@ Fork of another project; see upstream for original authorship.
 
 ## Related projects
 
+- hamids-ai-automations/voicepilot-ai
 - hamids-ai-automations/marvis-portfolio
 - hamids-ai-automations/firebase-ai-starter-kit
 - hamids-ai-automations/ghl-servicepro-theme
 - hamids-ai-automations/servicenow-ultimate-mcp
-- hamids-ai-automations/shopify-growth-mcp
 
 ## Known issues and limitations
 

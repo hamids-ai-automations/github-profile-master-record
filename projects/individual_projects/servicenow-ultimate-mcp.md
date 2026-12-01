@@ -70,9 +70,9 @@ Firebase/other hosting declared via homepage field: https://marvis.web.app
 
 - https://marvis.web.app
 - https://wa.me/923167417135
-- http://localhost:3000
 - https://nextjs.org
 - https://www.typescriptlang.org
+- http://localhost:3000
 - https://modelcontextprotocol.io
 - https://your-instance.service-now.com
 
@@ -88,11 +88,11 @@ Active — last push 2026-11-24
 
 ## Related projects
 
+- hamids-ai-automations/voicepilot-ai
 - hamids-ai-automations/marvis-portfolio
 - hamids-ai-automations/firebase-ai-starter-kit
 - hamids-ai-automations/ghl-servicepro-theme
 - hamids-ai-automations/shopify-growth-mcp
-- hamids-ai-automations/ghl-devops-toolkit
 
 ## Known issues and limitations
 

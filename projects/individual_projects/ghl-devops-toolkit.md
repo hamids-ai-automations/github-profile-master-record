@@ -70,13 +70,13 @@ Firebase/other hosting declared via homepage field: https://marvis.web.app/
 
 - https://marvis.web.app
 - https://wa.me/923167417135
-- http://localhost:3000
 - https://nextjs.org
+- https://react.dev
 - https://www.typescriptlang.org
 - https://www.prisma.io
-- https://react.dev
 - https://tailwindcss.com
 - https://ui.shadcn.com
+- http://localhost:3000
 
 ## Development status
 
@@ -90,11 +90,11 @@ Active — last push 2026-11-22
 
 ## Related projects
 
+- hamids-ai-automations/voicepilot-ai
 - hamids-ai-automations/marvis-portfolio
 - hamids-ai-automations/firebase-ai-starter-kit
 - hamids-ai-automations/ghl-servicepro-theme
 - hamids-ai-automations/servicenow-ultimate-mcp
-- hamids-ai-automations/shopify-growth-mcp
 
 ## Known issues and limitations
 

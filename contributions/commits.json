@@ -1,10 +1,10 @@
 {
   "window": {
-    "from": "2025-12-01T06:53:56Z",
-    "to": "2026-12-01T06:53:56Z"
+    "from": "2025-12-01T19:45:36Z",
+    "to": "2026-12-01T19:45:36Z"
   },
-  "total_commits": 328,
-  "total_contributions": 601,
+  "total_commits": 331,
+  "total_contributions": 604,
   "by_repository": [
     {
       "repository": "hamids-ai-automations/marvis-portfolio",
@@ -27,13 +27,18 @@
       "commits": 11
     },
     {
+      "repository": "hamids-ai-automations/seo-doctor",
+      "url": "https://github.com/hamids-ai-automations/seo-doctor",
+      "commits": 10
+    },
+    {
       "repository": "hamids-ai-automations/agent-ops",
       "url": "https://github.com/hamids-ai-automations/agent-ops",
       "commits": 10
     },
     {
-      "repository": "hamids-ai-automations/seo-doctor",
-      "url": "https://github.com/hamids-ai-automations/seo-doctor",
+      "repository": "hamids-ai-automations/ghl-automation-engine",
+      "url": "https://github.com/hamids-ai-automations/ghl-automation-engine",
       "commits": 10
     },
     {
@@ -47,23 +52,8 @@
       "commits": 10
     },
     {
-      "repository": "hamids-ai-automations/ghl-automation-engine",
-      "url": "https://github.com/hamids-ai-automations/ghl-automation-engine",
-      "commits": 10
-    },
-    {
-      "repository": "hamids-ai-automations/seo-audit-pro",
-      "url": "https://github.com/hamids-ai-automations/seo-audit-pro",
-      "commits": 9
-    },
-    {
       "repository": "hamids-ai-automations/ppc-waste-detector",
       "url": "https://github.com/hamids-ai-automations/ppc-waste-detector",
-      "commits": 9
-    },
-    {
-      "repository": "hamids-ai-automations/conversion-tracking-doctor",
-      "url": "https://github.com/hamids-ai-automations/conversion-tracking-doctor",
       "commits": 9
     },
     {
@@ -72,14 +62,19 @@
       "commits": 9
     },
     {
-      "repository": "hamids-ai-automations/hamid-resume",
-      "url": "https://github.com/hamids-ai-automations/hamid-resume",
+      "repository": "hamids-ai-automations/conversion-tracking-doctor",
+      "url": "https://github.com/hamids-ai-automations/conversion-tracking-doctor",
       "commits": 9
     },
     {
-      "repository": "vibgrate/cli",
-      "url": "https://github.com/vibgrate/cli",
-      "commits": 8
+      "repository": "hamids-ai-automations/seo-audit-pro",
+      "url": "https://github.com/hamids-ai-automations/seo-audit-pro",
+      "commits": 9
+    },
+    {
+      "repository": "hamids-ai-automations/hamid-resume",
+      "url": "https://github.com/hamids-ai-automations/hamid-resume",
+      "commits": 9
     },
     {
       "repository": "hamids-ai-automations/ecommerce-seo-optimizer",
@@ -102,13 +97,13 @@
       "commits": 8
     },
     {
-      "repository": "hamids-ai-automations/pinvault-pinterest-downloader",
-      "url": "https://github.com/hamids-ai-automations/pinvault-pinterest-downloader",
-      "commits": 7
+      "repository": "vibgrate/cli",
+      "url": "https://github.com/vibgrate/cli",
+      "commits": 8
     },
     {
-      "repository": "hamids-ai-automations/ai-marketing-mix-copilot",
-      "url": "https://github.com/hamids-ai-automations/ai-marketing-mix-copilot",
+      "repository": "hamids-ai-automations/pinvault-pinterest-downloader",
+      "url": "https://github.com/hamids-ai-automations/pinvault-pinterest-downloader",
       "commits": 7
     },
     {
@@ -117,13 +112,18 @@
       "commits": 7
     },
     {
+      "repository": "hamids-ai-automations/ai-marketing-mix-copilot",
+      "url": "https://github.com/hamids-ai-automations/ai-marketing-mix-copilot",
+      "commits": 7
+    },
+    {
       "repository": "hamids-ai-automations/seo-audit-tool",
       "url": "https://github.com/hamids-ai-automations/seo-audit-tool",
       "commits": 6
     },
     {
-      "repository": "lukeautry/tsoa",
-      "url": "https://github.com/lukeautry/tsoa",
+      "repository": "hamids-ai-automations/nexgen-financial-experts",
+      "url": "https://github.com/hamids-ai-automations/nexgen-financial-experts",
       "commits": 5
     },
     {
@@ -132,13 +132,13 @@
       "commits": 5
     },
     {
-      "repository": "hamids-ai-automations/nexgen-financial-experts",
-      "url": "https://github.com/hamids-ai-automations/nexgen-financial-experts",
+      "repository": "lukeautry/tsoa",
+      "url": "https://github.com/lukeautry/tsoa",
       "commits": 5
     },
     {
-      "repository": "MysterionRise/pubchem-finder",
-      "url": "https://github.com/MysterionRise/pubchem-finder",
+      "repository": "selimfirat/pysad",
+      "url": "https://github.com/selimfirat/pysad",
       "commits": 4
     },
     {
@@ -147,9 +147,44 @@
       "commits": 4
     },
     {
-      "repository": "selimfirat/pysad",
-      "url": "https://github.com/selimfirat/pysad",
+      "repository": "MysterionRise/pubchem-finder",
+      "url": "https://github.com/MysterionRise/pubchem-finder",
       "commits": 4
+    },
+    {
+      "repository": "rdlugs/sentryward",
+      "url": "https://github.com/rdlugs/sentryward",
+      "commits": 3
+    },
+    {
+      "repository": "mikesilvers/rag-docker",
+      "url": "https://github.com/mikesilvers/rag-docker",
+      "commits": 3
+    },
+    {
+      "repository": "markline-dev/markline",
+      "url": "https://github.com/markline-dev/markline",
+      "commits": 3
+    },
+    {
+      "repository": "iamvisheshsrivastava/Smart_CSV_Toolkit",
+      "url": "https://github.com/iamvisheshsrivastava/Smart_CSV_Toolkit",
+      "commits": 3
+    },
+    {
+      "repository": "hamids-ai-automations/voicepilot-ai",
+      "url": "https://github.com/hamids-ai-automations/voicepilot-ai",
+      "commits": 3
+    },
+    {
+      "repository": "iamvisheshsrivastava/AirKube",
+      "url": "https://github.com/iamvisheshsrivastava/AirKube",
+      "commits": 3
+    },
+    {
+      "repository": "hamids-ai-automations/envscope",
+      "url": "https://github.com/hamids-ai-automations/envscope",
+      "commits": 3
     },
     {
       "repository": "hamids-ai-automations/seo-intelligence-ai",
@@ -162,48 +197,13 @@
       "commits": 3
     },
     {
-      "repository": "iamvisheshsrivastava/AirKube",
-      "url": "https://github.com/iamvisheshsrivastava/AirKube",
-      "commits": 3
-    },
-    {
-      "repository": "mikesilvers/rag-docker",
-      "url": "https://github.com/mikesilvers/rag-docker",
-      "commits": 3
-    },
-    {
-      "repository": "iamvisheshsrivastava/Smart_CSV_Toolkit",
-      "url": "https://github.com/iamvisheshsrivastava/Smart_CSV_Toolkit",
-      "commits": 3
-    },
-    {
-      "repository": "markline-dev/markline",
-      "url": "https://github.com/markline-dev/markline",
-      "commits": 3
-    },
-    {
-      "repository": "rdlugs/sentryward",
-      "url": "https://github.com/rdlugs/sentryward",
-      "commits": 3
-    },
-    {
-      "repository": "hamids-ai-automations/envscope",
-      "url": "https://github.com/hamids-ai-automations/envscope",
-      "commits": 3
-    },
-    {
-      "repository": "doobidoo/mcp-memory-service",
-      "url": "https://github.com/doobidoo/mcp-memory-service",
+      "repository": "hamids-ai-automations/ai-marketing-portfolio-meta",
+      "url": "https://github.com/hamids-ai-automations/ai-marketing-portfolio-meta",
       "commits": 2
     },
     {
       "repository": "hamids-ai-automations/conversionbridge",
       "url": "https://github.com/hamids-ai-automations/conversionbridge",
-      "commits": 2
-    },
-    {
-      "repository": "hamids-ai-automations/ai-marketing-portfolio-meta",
-      "url": "https://github.com/hamids-ai-automations/ai-marketing-portfolio-meta",
       "commits": 2
     },
     {
@@ -222,18 +222,18 @@
       "commits": 2
     },
     {
+      "repository": "hamids-ai-automations/searchpulse-ai",
+      "url": "https://github.com/hamids-ai-automations/searchpulse-ai",
+      "commits": 2
+    },
+    {
       "repository": "hamids-ai-automations/ghl-servicepro-theme",
       "url": "https://github.com/hamids-ai-automations/ghl-servicepro-theme",
       "commits": 2
     },
     {
-      "repository": "Dpro-at/Tel-Agent",
-      "url": "https://github.com/Dpro-at/Tel-Agent",
-      "commits": 2
-    },
-    {
-      "repository": "hamids-ai-automations/searchpulse-ai",
-      "url": "https://github.com/hamids-ai-automations/searchpulse-ai",
+      "repository": "doobidoo/mcp-memory-service",
+      "url": "https://github.com/doobidoo/mcp-memory-service",
       "commits": 2
     },
     {
@@ -242,18 +242,13 @@
       "commits": 2
     },
     {
+      "repository": "Dpro-at/Tel-Agent",
+      "url": "https://github.com/Dpro-at/Tel-Agent",
+      "commits": 2
+    },
+    {
       "repository": "Opencomplai/opencomplai",
       "url": "https://github.com/Opencomplai/opencomplai",
-      "commits": 2
-    },
-    {
-      "repository": "iamvisheshsrivastava/ab-lab",
-      "url": "https://github.com/iamvisheshsrivastava/ab-lab",
-      "commits": 2
-    },
-    {
-      "repository": "iamvisheshsrivastava/geniebot",
-      "url": "https://github.com/iamvisheshsrivastava/geniebot",
       "commits": 2
     },
     {
@@ -262,9 +257,14 @@
       "commits": 2
     },
     {
-      "repository": "viniciusscience/fishid-studio",
-      "url": "https://github.com/viniciusscience/fishid-studio",
-      "commits": 1
+      "repository": "iamvisheshsrivastava/geniebot",
+      "url": "https://github.com/iamvisheshsrivastava/geniebot",
+      "commits": 2
+    },
+    {
+      "repository": "iamvisheshsrivastava/ab-lab",
+      "url": "https://github.com/iamvisheshsrivastava/ab-lab",
+      "commits": 2
     },
     {
       "repository": "hamids-ai-automations/marvis-streamlit-dashboard",
@@ -272,28 +272,13 @@
       "commits": 1
     },
     {
-      "repository": "hamids-ai-automations/dynamic-schema-generator",
-      "url": "https://github.com/hamids-ai-automations/dynamic-schema-generator",
+      "repository": "viniciusscience/fishid-studio",
+      "url": "https://github.com/viniciusscience/fishid-studio",
       "commits": 1
     },
     {
-      "repository": "pygrpc/pygrpc-native",
-      "url": "https://github.com/pygrpc/pygrpc-native",
-      "commits": 1
-    },
-    {
-      "repository": "hamids-ai-automations/restock-radar",
-      "url": "https://github.com/hamids-ai-automations/restock-radar",
-      "commits": 1
-    },
-    {
-      "repository": "adbar/trafilatura",
-      "url": "https://github.com/adbar/trafilatura",
-      "commits": 1
-    },
-    {
-      "repository": "laaielichter/Gulliver",
-      "url": "https://github.com/laaielichter/Gulliver",
+      "repository": "hamids-ai-automations/gemini-agent-reliability-kit",
+      "url": "https://github.com/hamids-ai-automations/gemini-agent-reliability-kit",
       "commits": 1
     },
     {
@@ -302,8 +287,8 @@
       "commits": 1
     },
     {
-      "repository": "hamids-ai-automations/gemini-agent-reliability-kit",
-      "url": "https://github.com/hamids-ai-automations/gemini-agent-reliability-kit",
+      "repository": "hamids-ai-automations/restock-radar",
+      "url": "https://github.com/hamids-ai-automations/restock-radar",
       "commits": 1
     },
     {
@@ -317,8 +302,8 @@
       "commits": 1
     },
     {
-      "repository": "connabyss/bite",
-      "url": "https://github.com/connabyss/bite",
+      "repository": "hamids-ai-automations/dynamic-schema-generator",
+      "url": "https://github.com/hamids-ai-automations/dynamic-schema-generator",
       "commits": 1
     },
     {
@@ -327,8 +312,13 @@
       "commits": 1
     },
     {
-      "repository": "VOLPAROSSA/volparossa-code",
-      "url": "https://github.com/VOLPAROSSA/volparossa-code",
+      "repository": "supabase/supabase-py",
+      "url": "https://github.com/supabase/supabase-py",
+      "commits": 1
+    },
+    {
+      "repository": "pygrpc/pygrpc-native",
+      "url": "https://github.com/pygrpc/pygrpc-native",
       "commits": 1
     },
     {
@@ -337,8 +327,23 @@
       "commits": 1
     },
     {
-      "repository": "supabase/supabase-py",
-      "url": "https://github.com/supabase/supabase-py",
+      "repository": "VOLPAROSSA/volparossa-code",
+      "url": "https://github.com/VOLPAROSSA/volparossa-code",
+      "commits": 1
+    },
+    {
+      "repository": "connabyss/bite",
+      "url": "https://github.com/connabyss/bite",
+      "commits": 1
+    },
+    {
+      "repository": "laaielichter/Gulliver",
+      "url": "https://github.com/laaielichter/Gulliver",
+      "commits": 1
+    },
+    {
+      "repository": "adbar/trafilatura",
+      "url": "https://github.com/adbar/trafilatura",
       "commits": 1
     }
   ],
@@ -349,7 +354,7 @@
     },
     {
       "date": "2026-10-12",
-      "count": 75
+      "count": 73
     },
     {
       "date": "2026-10-14",
@@ -506,6 +511,10 @@
     {
       "date": "2026-11-30",
       "count": 1
+    },
+    {
+      "date": "2026-12-01",
+      "count": 5
     }
   ]
 }

@@ -19,7 +19,7 @@
 | Pull requests (open / merged) | 0 / 0 |
 | Releases | 0 |
 | Contributors | 2 |
-| Size | 897 KB |
+| Size | 898 KB |
 | Topics | - |
 
 ## Objectives
@@ -93,11 +93,11 @@ Active — last push 2026-12-01
 
 ## Related projects
 
+- hamids-ai-automations/voicepilot-ai
 - hamids-ai-automations/firebase-ai-starter-kit
 - hamids-ai-automations/ghl-servicepro-theme
 - hamids-ai-automations/servicenow-ultimate-mcp
 - hamids-ai-automations/shopify-growth-mcp
-- hamids-ai-automations/ghl-devops-toolkit
 
 ## Known issues and limitations
 

@@ -2,18 +2,18 @@
   "metadata": {
     "schema_version": "1.0.0",
     "username": "hamids-ai-automations",
-    "generated_at": "2026-12-01T06:54:06+00:00",
+    "generated_at": "2026-12-01T19:45:47+00:00",
     "source": "GitHub REST API v3 + GraphQL API v4",
     "generator": "github-profile-master-record/automation/sync.py",
     "canonical": true,
-    "mode": "incremental",
-    "trigger": "automatic profile sync",
+    "mode": "full",
+    "trigger": "scheduled full sync",
     "run": {
-      "mode": "incremental",
-      "trigger": "automatic profile sync",
-      "api_requests": 366,
+      "mode": "full",
+      "trigger": "scheduled full sync",
+      "api_requests": 1199,
       "failed_requests": 0,
-      "duration_seconds": 135.1,
+      "duration_seconds": 132.2,
       "failures": [
         "packages unavailable: HTTP 422 for https://api.github.com/users/hamids-ai-automations/packages?package_type=pypi: {\"message\":\"The package_type parameter is invalid.\",\"documentation_url\":\"https://docs.github.com/rest/packages/packages#list-packages-for-a-user\",\"status\":\"422\"}"
       ]
@@ -59,18 +59,18 @@
       }
     },
     "statistics": {
-      "public_repos": 106,
+      "public_repos": 107,
       "public_gists": 0,
       "followers": 4,
       "following": 2,
-      "owned_repositories_graphql": 106,
+      "owned_repositories_graphql": 107,
       "starred_repositories": 25,
-      "total_contributions_last_year": 601,
-      "total_commit_contributions": 328,
+      "total_contributions_last_year": 604,
+      "total_commit_contributions": 331,
       "total_issue_contributions": 1,
       "total_pull_request_contributions": 170,
       "total_pull_request_review_contributions": 0,
-      "repositories_with_contributed_commits": 67,
+      "repositories_with_contributed_commits": 68,
       "restricted_contributions": 0
     },
     "pinned_repositories": [
@@ -167,16 +167,16 @@
         "hireable": true,
         "bio": "AI Automation Engineer | MCP servers, agent evals and permission-gated automation | Python. Building open-source agent tooling for real business systems.",
         "twitter_username": null,
-        "public_repos": 106,
+        "public_repos": 107,
         "public_gists": 0,
         "followers": 4,
         "following": 2,
         "created_at": "2026-10-11T17:10:26Z",
         "updated_at": "2026-11-30T12:41:34Z",
         "private_gists": 0,
-        "total_private_repos": 4,
-        "owned_private_repos": 4,
-        "disk_usage": 43803,
+        "total_private_repos": 5,
+        "owned_private_repos": 5,
+        "disk_usage": 45578,
         "collaborators": 0,
         "two_factor_authentication": true,
         "plan": {
@@ -208,7 +208,7 @@
           "totalCount": 2
         },
         "repositories": {
-          "totalCount": 106
+          "totalCount": 107
         },
         "starredRepositories": {
           "totalCount": 25
@@ -302,14 +302,14 @@
           ]
         },
         "contributionsCollection": {
-          "totalCommitContributions": 328,
+          "totalCommitContributions": 331,
           "totalIssueContributions": 1,
           "totalPullRequestContributions": 170,
           "totalPullRequestReviewContributions": 0,
-          "totalRepositoriesWithContributedCommits": 67,
+          "totalRepositoriesWithContributedCommits": 68,
           "restrictedContributionsCount": 0,
           "contributionCalendar": {
-            "totalContributions": 601
+            "totalContributions": 604
           }
         }
       }
@@ -354,9 +354,347 @@
     ],
     "achievements_highlights": {},
     "achievements_source": "https://github.com/hamids-ai-automations?tab=achievements",
-    "last_synced": "2026-12-01T06:54:06+00:00"
+    "last_synced": "2026-12-01T19:45:47+00:00"
   },
   "repositories": [
+    {
+      "id": "R_kgDOWCpoXA",
+      "name": "voicepilot-ai",
+      "full_name": "hamids-ai-automations/voicepilot-ai",
+      "url": "https://github.com/hamids-ai-automations/voicepilot-ai",
+      "description": "Open-source AI voice calling platform for automated outbound campaigns, 24/7 inbound AI receptionist, real-time lead scoring & RAG knowledge base. Next.js 16, TypeScript, Prisma & Tailwind CSS.",
+      "homepage": null,
+      "created_at": "2026-12-01T10:47:22Z",
+      "updated_at": "2026-12-01T15:47:23Z",
+      "pushed_at": "2026-12-01T16:20:58Z",
+      "default_branch": "main",
+      "last_commit_at": "2026-12-01T16:18:56Z",
+      "visibility": "public",
+      "is_private": false,
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "is_template": false,
+      "in_organization": false,
+      "license": "MIT",
+      "license_name": "MIT License",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 344387,
+        "CSS": 4913,
+        "JavaScript": 1761
+      },
+      "language_total_size": 351061,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "closed_issues": 0,
+      "open_pull_requests": 0,
+      "merged_pull_requests": 0,
+      "closed_pull_requests": 0,
+      "releases_count": 0,
+      "releases": [],
+      "tags_count": 0,
+      "branches_count": 1,
+      "discussions_count": 0,
+      "deployments_count": 0,
+      "environments_count": 0,
+      "packages_count": 0,
+      "has_issues": true,
+      "has_wiki": false,
+      "has_projects": true,
+      "has_discussions": false,
+      "topics": [
+        "ai-voice-agents",
+        "call-center-automation",
+        "lead-intelligence",
+        "llm",
+        "nextjs",
+        "prisma",
+        "saas-platform",
+        "self-hosted",
+        "shadcn-ui",
+        "tailwindcss",
+        "typescript",
+        "voice-ai",
+        "ai-agents",
+        "ai-receptionist",
+        "conversational-ai",
+        "lead-qualification",
+        "open-source",
+        "outbound-calling",
+        "rag",
+        "voice-calling"
+      ],
+      "size_kb": 1466,
+      "readme": {
+        "path": "README.md",
+        "html_url": "https://github.com/hamids-ai-automations/voicepilot-ai/blob/main/README.md",
+        "has_readme": true,
+        "length": 21763,
+        "excerpt": "<div align=\"center\">\n\n<img src=\"docs/screenshots/logo.png\" width=\"108\" alt=\"VoicePilot AI — Open-source AI voice calling agents logo\" />\n\n# VoicePilot AI\n\n### Open-Source AI Voice Calling Agents & Lead Intelligence Platform\n\n**Automate outbound calling campaigns, run a 24/7 inbound AI receptionist, and score every lead in real time — self-hosted on Next.js 16, TypeScript, Prisma, and Tailwind CSS.**\n\n[![Try Live AI Call](https://img.shields.io/badge/%F0%9F%8E%A7-Try_the_Live_AI_Call-10b981?style=for-the-badge)](#-try-the-live-ai-call) [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](LICENSE) [![Hire the Developer](https://img.shields.io/badge/Built_by-Muhammad_Hamid-0f172a?style=for-the-badge&labelColor=334155)](#-hire-the-developer)\n\n[![Next.js 16](https://img.shields.io/badge/Next.js%2016-000000?style=flat-square&logo=next.js&logoColor=white)](https://nextjs.org)\n[![React 19](https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev)\n[![TypeScript 5](https://img.shields.io/badge/TypeScript%205-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)\n[![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)](https://www.prisma.io)\n[![Tailwind CSS 4](https://img.shields.io/badge/Tailwind%20CSS%204-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)\n[![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-111111?style=flat-square)](https://ui.shadcn.com)\n[![GitHub stars](https://img.shields.io/github/stars/hamids-ai-automations/voicepilot-ai?style=flat-square&logo=github&color=10b981)](https://github.com/hamids-ai-automations/voicepilot-ai/stargazers)\n[![GitHub forks](https://img.shields.io/github/forks/hamids-ai-automations/voicepilot-ai?style=flat-square&logo=github&color=334155)](https://github.com/hamids-ai-automations/voicepilot-ai/network/members)\n[![GitHub issues](https://img.shields.io/github/issues/hamids-ai-automations/voicepilot-ai?style=flat-square&logo=github&color=f59e0b)](https://github.com/hamids-ai-automations/voicepilot-ai/issues)\n\n<img src=\"docs/screenshots/banner.png\" alt=\"VoicePilot AI banner showing AI voice agents, real-time lead scoring, campaign automation, call analytics, and RAG knowledge base\" width=\"100%\" />\n\n**Open Source · Self-Hosted · MIT Licensed · Commercial-Ready SaaS Foundation**\n\n[Features](#-features) · [Architecture](#-architecture) · [Use Cases](#-use-cases) · [Live Demo](#-try-the-live-ai-call) · [Screenshots](#-screenshots) · [Quick Start](#-quick-start) · [REST API](#-rest-api) · [FAQ](#-faq) · [Hire Me](#-hire-the-developer)\n\n</div>\n\n---\n\n## What Is VoicePilot AI?\n\n**VoicePilot AI** is an open-source, self-hosted **AI voice calling platform** and **lead intelligence CRM** built for engineering teams, agencies, and SaaS founders who want full control over automated outbound sales calls and 24/7 inbound reception.\n\nInstead of stitching together separate dialers, call transcription tools, RAG pipelines, and CRM spreadsheets, VoicePilot AI delivers a unified full-stack codebase in **Next.js 16 (App Router)**, **TypeScript**, **Prisma**, and **Tailwind CSS 4**:\n\n- **Human-Sounding AI Voice Agents** — Configure **natural** (LLM-driven), **flow-based** (structured branching), and **inbound** (24/7 receptionist) voice agents with custom prompts, personas, voices, and languages.\n- **Real-Time Lead Intelligence Engine** — Every conversation turn is analyzed live to compute a **0–100 lead score**, **sentiment classification** (`positive`, `neutral`, `negative`), and **recommended next-best action**.\n- **Automated Outbound Campaign Manager** — Import contacts via CSV, assign AI agents, schedule calling windows, and monitor live qualification rates with pause/resume controls.\n- **RAG Knowledge Base** — Index PDFs, playbooks, pricing sheets, and FAQs into searchable document chunks so AI callers answ",
+        "full_content_path": null
+      },
+      "readme_full_content": null,
+      "tree": {
+        "truncated": false,
+        "total_files": 119,
+        "total_entries": 150,
+        "top_level_directories": [
+          ".github",
+          "docs",
+          "prisma",
+          "public",
+          "src"
+        ],
+        "important_files": [
+          "package.json",
+          "tsconfig.json"
+        ],
+        "workflow_files": [
+          ".github/workflows/ci.yml"
+        ],
+        "test_files_count": 1,
+        "ci_enabled": true
+      },
+      "contributors": {
+        "count": 1,
+        "anonymous_included": false
+      },
+      "technology": {
+        "frameworks": [
+          "Next.js",
+          "React",
+          "Tailwind CSS"
+        ],
+        "dependencies": [
+          "@dnd-kit/core",
+          "@dnd-kit/sortable",
+          "@dnd-kit/utilities",
+          "@hookform/resolvers",
+          "@mdxeditor/editor",
+          "@prisma/client",
+          "@radix-ui/react-accordion",
+          "@radix-ui/react-alert-dialog",
+          "@radix-ui/react-aspect-ratio",
+          "@radix-ui/react-avatar",
+          "@radix-ui/react-checkbox",
+          "@radix-ui/react-collapsible",
+          "@radix-ui/react-context-menu",
+          "@radix-ui/react-dialog",
+          "@radix-ui/react-dropdown-menu",
+          "@radix-ui/react-hover-card",
+          "@radix-ui/react-label",
+          "@radix-ui/react-menubar",
+          "@radix-ui/react-navigation-menu",
+          "@radix-ui/react-popover",
+          "@radix-ui/react-progress",
+          "@radix-ui/react-radio-group",
+          "@radix-ui/react-scroll-area",
+          "@radix-ui/react-select",
+          "@radix-ui/react-separator",
+          "@radix-ui/react-slider",
+          "@radix-ui/react-slot",
+          "@radix-ui/react-switch",
+          "@radix-ui/react-tabs",
+          "@radix-ui/react-toast",
+          "@radix-ui/react-toggle",
+          "@radix-ui/react-toggle-group",
+          "@radix-ui/react-tooltip",
+          "@reactuses/core",
+          "@tailwindcss/postcss",
+          "@tanstack/react-query",
+          "@tanstack/react-table",
+          "@types/react",
+          "@types/react-dom",
+          "bun-types",
+          "class-variance-authority",
+          "clsx",
+          "cmdk",
+          "date-fns",
+          "embla-carousel-react",
+          "eslint",
+          "eslint-config-next",
+          "framer-motion",
+          "input-otp",
+          "lucide-react",
+          "next",
+          "next-auth",
+          "next-intl",
+          "next-themes",
+          "prisma",
+          "react",
+          "react-day-picker",
+          "react-dom",
+          "react-hook-form",
+          "react-markdown"
+        ],
+        "config_files": [
+          "package.json"
+        ]
+      },
+      "external_links": [
+        "https://nextjs.org",
+        "https://react.dev",
+        "https://www.typescriptlang.org",
+        "https://www.prisma.io",
+        "https://tailwindcss.com",
+        "https://ui.shadcn.com",
+        "https://bun.sh",
+        "http://localhost:3000**",
+        "https://wa.me/923167417135",
+        "https://marvis.web.app/"
+      ],
+      "documentation_status": "documented",
+      "detail_refreshed_at": "2026-12-01T19:44:56+00:00",
+      "detail_source": "api"
+    },
+    {
+      "id": "R_kgDOVxlzHg",
+      "name": "proeventsolutions-pk",
+      "full_name": "hamids-ai-automations/proeventsolutions-pk",
+      "url": "https://github.com/hamids-ai-automations/proeventsolutions-pk",
+      "description": "Production website repository for Pro Event Solutions (https://proeventsolutions.pk/) with automated cPanel deployment workflow.",
+      "homepage": null,
+      "created_at": "2026-11-17T10:59:48Z",
+      "updated_at": "2026-11-20T01:21:12Z",
+      "pushed_at": "2026-12-01T08:21:06Z",
+      "default_branch": "main",
+      "last_commit_at": "2026-12-01T08:21:02Z",
+      "visibility": "public",
+      "is_private": false,
+      "archived": false,
+      "fork": false,
+      "disabled": false,
+      "is_template": false,
+      "in_organization": false,
+      "license": "MIT",
+      "license_name": "MIT License",
+      "language": "HTML",
+      "languages": {
+        "HTML": 4803901,
+        "CSS": 41512,
+        "JavaScript": 11666,
+        "Python": 4697
+      },
+      "language_total_size": 4861776,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "closed_issues": 0,
+      "open_pull_requests": 0,
+      "merged_pull_requests": 2,
+      "closed_pull_requests": 0,
+      "releases_count": 0,
+      "releases": [],
+      "tags_count": 0,
+      "branches_count": 3,
+      "discussions_count": 0,
+      "deployments_count": 0,
+      "environments_count": 0,
+      "packages_count": 0,
+      "has_issues": true,
+      "has_wiki": true,
+      "has_projects": true,
+      "has_discussions": false,
+      "topics": [
+        "client-project",
+        "responsive-design",
+        "website"
+      ],
+      "size_kb": 8016,
+      "readme": {
+        "path": "README.md",
+        "html_url": "https://github.com/hamids-ai-automations/proeventsolutions-pk/blob/main/README.md",
+        "has_readme": true,
+        "length": 5736,
+        "excerpt": "# Pro Event Solutions — Production Static Website\n\n## Executive Summary\nA brand-new, modern, premium, fully-static, mobile-first, SEO-optimized website for **Pro Event Solutions** ([https://proeventsolutions.pk/](https://proeventsolutions.pk/)).\n\n- **Primary Conversion Channel:** WhatsApp Exclusive (`+923074647635`)\n- **Direct WhatsApp URL:** [https://wa.me/923074647635](https://wa.me/923074647635)\n- **Google Tag Manager Container:** `GTM-PPNT33QP` (gtag.js + dataLayer events on all CTAs)\n- **Target Market:** Lahore, Punjab, Pakistan\n- **Architecture:** 100% Static HTML5, Modern CSS3, Vanilla JavaScript, Optimized WebP/SVG, JSON-LD Structured Data, Apache `.htaccess`\n- **Hosting Environment:** Standard cPanel shared hosting (zero Node.js, Python, or database runtime dependencies)\n- **Total URLs Preserved:** 79/79 (100% URL fidelity, exact slugs, trailing slashes, and canonical matching)\n\n---\n\n## Deliverables & Directory Structure\n\nAll deliverables have been saved inside:\n1. **Uncompressed Deployment Folder:** `D:\\pro event\\ProEventSolutions_Static_Website_Production\\`\n2. **Ready-to-Upload ZIP Archive:** `D:\\pro event\\ProEventSolutions_Static_Website_Production.zip` (6.59 MB)\n\n```\nD:\\pro event\\ProEventSolutions_Static_Website_Production\\\n│\n├── index.html                                 (Homepage)\n├── about-us/index.html                        (About Us)\n├── contact/index.html                         (Contact Us)\n├── wedding-event-management-lahore/index.html (Wedding Services)\n├── corporate-event-management-services-lahore/index.html\n├── [all other 74 page folders]/index.html     (All 79 original URLs preserved)\n│\n├── assets/\n│   ├── css/\n│   │   └── style.css                          (Modern luxury dark/gold design system)\n│   ├── js/\n│   │   └── main.js                            (GTM tracking, WhatsApp delegator, drawer, accordion)\n│   └── images/\n│       ├── branding/                          (logo.svg, favicon.svg)\n│       ├── homepage/                          (High-res hero & production WebP)\n│       ├── weddings/                          (Bespoke stages, floral arches, mehndi)\n│       ├── corporate-events/                  (Conferences, LED backdrops, summits)\n│       ├── expo-centre/                       (Expo Centre Lahore exhibition stalls)\n│       ├── brand-launch/                      (Product reveals & stage lasers)\n│       ├── private-events/                    (Milestone celebrations & dinners)\n│       ├── catering-venues/                   (Banquet setups & buffet layouts)\n│       ├── photography-studio/                (Cyclorama infinity curve studios)\n│       ├── podcast-studio/                    (Acoustic slat walls & broadcast mics)\n│       ├── tv-studio/                         (News anchor desks & studio sets)\n│       ├── creative-production/               (Stage trussing & cinema cameras)\n│       └── lahore-locations/                  (DHA, Gulberg, Bahria Town, etc.)\n│\n├── .htaccess                                  (HTTPS, trailing slashes, compression, caching, security headers)\n├── robots.txt                                 (Allows all, points to sitemap)\n├── sitemap.xml                                (All 79 canonical URLs + priorities)\n├── 404.html                                   (Custom branded 404 error page)\n├── favicon.svg                                (Vector favicon)\n├── url_mapping.csv                            (Complete audit and mapping of all 79 URLs)\n├── qa_results.csv                             (Automated test results: 79/79 passed)\n├── image_asset_inventory.csv                  (Metadata, dimensions, licensing for all 35 images)\n└── cPanel_Deployment_Guide.md                 (Step-by-step instructions for hosting)\n```\n\n---\n\n## Key Features Implemented\n\n### 1. Google Tag & CTA Event Tracking\n- Asynchronous Google Tag (`GTM-PPNT33QP`) implemented in `<head>` of all 79 pages + 404 page.\n- GTM `<noscript>` iframe implemented in `<body>` of all pages.\n- **Event Tracking on ALL CTAs:**",
+        "full_content_path": null
+      },
+      "readme_full_content": null,
+      "tree": {
+        "truncated": false,
+        "total_files": 170,
+        "total_entries": 275,
+        "top_level_directories": [
+          ".github",
+          "about-us",
+          "articles",
+          "assets",
+          "best-event-planner-lahore-pro-event-solutions",
+          "brand-launch-event-management-lahore",
+          "catering-and-venue-management-services-in-lahore",
+          "contact",
+          "corporate-event-management-services-lahore",
+          "creative-production-services-lahore",
+          "docs",
+          "event-management-company-for-expo-centre-lahore",
+          "event-planner-al-kabir-town-lahore",
+          "event-planner-allama-iqbal-town",
+          "event-planner-anarkali-lahore",
+          "event-planner-barki-road-lahore",
+          "event-planner-canal-view-lahore",
+          "event-planner-cavalry-ground-lahore",
+          "event-planner-central-park-lahore",
+          "event-planner-defence-road-lahore",
+          "event-planner-dream-gardens-lahore",
+          "event-planner-eden-avenue-lahore",
+          "event-planner-eden-city-lahore",
+          "event-planner-etihad-town-lahore",
+          "event-planner-gulberg-lahore",
+          "event-planner-gulshan-ravi-lahore",
+          "event-planner-harbanspura-lahore",
+          "event-planner-ichhra-lahore",
+          "event-planner-in-askari-lahore",
+          "event-planner-in-bahria-town-lahore",
+          "event-planner-in-dha-lahore",
+          "event-planner-in-faisal-town-lahore",
+          "event-planner-in-garden-town-lahore",
+          "event-planner-in-green-town-lahore",
+          "event-planner-in-johar-town-lahore",
+          "event-planner-in-lahore-cantt",
+          "event-planner-in-lake-city-lahore",
+          "event-planner-in-model-town-lahore",
+          "event-planner-in-pia-housing-society",
+          "event-planner-in-township-lahore",
+          "event-planner-in-valencia-lahore",
+          "event-planner-in-wapda-town-lahore",
+          "event-planner-jubilee-town-lahore",
+          "event-planner-kahna-lahore",
+          "event-planner-kings-town-lahore",
+          "event-planner-kot-lakhpat-lahore",
+          "event-planner-lda-avenue-lahore",
+          "event-planner-mall-road-lahore",
+          "event-planner-mm-alam-road-lahore",
+          "event-planner-mughalpura-lahore"
+        ],
+        "important_files": [],
+        "workflow_files": [
+          ".github/workflows/deploy.yml"
+        ],
+        "test_files_count": 0,
+        "ci_enabled": true
+      },
+      "contributors": {
+        "count": 1,
+        "anonymous_included": false
+      },
+      "technology": {
+        "frameworks": [],
+        "dependencies": [],
+        "config_files": []
+      },
+      "external_links": [
+        "https://proeventsolutions.pk/",
+        "https://wa.me/923074647635",
+        "https://wa.me/923074647635`"
+      ],
+      "documentation_status": "documented",
+      "detail_refreshed_at": "2026-12-01T19:44:56+00:00",
+      "detail_source": "api"
+    },
     {
       "id": "R_kgDOV6509w",
       "name": "marvis-portfolio",
@@ -366,9 +704,9 @@
       "homepage": null,
       "created_at": "2026-11-25T01:04:26Z",
       "updated_at": "2026-11-26T14:57:57Z",
-      "pushed_at": "2026-12-01T04:02:18Z",
+      "pushed_at": "2026-12-01T06:54:25Z",
       "default_branch": "main",
-      "last_commit_at": "2026-12-01T04:02:17Z",
+      "last_commit_at": "2026-12-01T06:54:24Z",
       "visibility": "public",
       "is_private": false,
       "archived": false,
@@ -398,7 +736,7 @@
       "tags_count": 0,
       "branches_count": 1,
       "discussions_count": 0,
-      "deployments_count": 43,
+      "deployments_count": 44,
       "environments_count": 1,
       "packages_count": 0,
       "has_issues": true,
@@ -406,7 +744,7 @@
       "has_projects": true,
       "has_discussions": false,
       "topics": [],
-      "size_kb": 897,
+      "size_kb": 898,
       "readme": {
         "path": "README.md",
         "html_url": "https://github.com/hamids-ai-automations/marvis-portfolio/blob/main/README.md",
@@ -492,152 +830,7 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-12-01T06:53:47+00:00",
-      "detail_source": "api"
-    },
-    {
-      "id": "R_kgDOVxlzHg",
-      "name": "proeventsolutions-pk",
-      "full_name": "hamids-ai-automations/proeventsolutions-pk",
-      "url": "https://github.com/hamids-ai-automations/proeventsolutions-pk",
-      "description": "Production website repository for Pro Event Solutions (https://proeventsolutions.pk/) with automated cPanel deployment workflow.",
-      "homepage": null,
-      "created_at": "2026-11-17T10:59:48Z",
-      "updated_at": "2026-11-20T01:21:12Z",
-      "pushed_at": "2026-12-01T00:07:30Z",
-      "default_branch": "main",
-      "last_commit_at": "2026-12-01T00:07:26Z",
-      "visibility": "public",
-      "is_private": false,
-      "archived": false,
-      "fork": false,
-      "disabled": false,
-      "is_template": false,
-      "in_organization": false,
-      "license": "MIT",
-      "license_name": "MIT License",
-      "language": "HTML",
-      "languages": {
-        "HTML": 4729003,
-        "CSS": 41512,
-        "JavaScript": 11666,
-        "Python": 4697
-      },
-      "language_total_size": 4786878,
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "open_issues": 0,
-      "closed_issues": 0,
-      "open_pull_requests": 0,
-      "merged_pull_requests": 2,
-      "closed_pull_requests": 0,
-      "releases_count": 0,
-      "releases": [],
-      "tags_count": 0,
-      "branches_count": 3,
-      "discussions_count": 0,
-      "deployments_count": 0,
-      "environments_count": 0,
-      "packages_count": 0,
-      "has_issues": true,
-      "has_wiki": true,
-      "has_projects": true,
-      "has_discussions": false,
-      "topics": [
-        "client-project",
-        "responsive-design",
-        "website"
-      ],
-      "size_kb": 7989,
-      "readme": {
-        "path": "README.md",
-        "html_url": "https://github.com/hamids-ai-automations/proeventsolutions-pk/blob/main/README.md",
-        "has_readme": true,
-        "length": 5736,
-        "excerpt": "# Pro Event Solutions — Production Static Website\n\n## Executive Summary\nA brand-new, modern, premium, fully-static, mobile-first, SEO-optimized website for **Pro Event Solutions** ([https://proeventsolutions.pk/](https://proeventsolutions.pk/)).\n\n- **Primary Conversion Channel:** WhatsApp Exclusive (`+923074647635`)\n- **Direct WhatsApp URL:** [https://wa.me/923074647635](https://wa.me/923074647635)\n- **Google Tag Manager Container:** `GTM-PPNT33QP` (gtag.js + dataLayer events on all CTAs)\n- **Target Market:** Lahore, Punjab, Pakistan\n- **Architecture:** 100% Static HTML5, Modern CSS3, Vanilla JavaScript, Optimized WebP/SVG, JSON-LD Structured Data, Apache `.htaccess`\n- **Hosting Environment:** Standard cPanel shared hosting (zero Node.js, Python, or database runtime dependencies)\n- **Total URLs Preserved:** 79/79 (100% URL fidelity, exact slugs, trailing slashes, and canonical matching)\n\n---\n\n## Deliverables & Directory Structure\n\nAll deliverables have been saved inside:\n1. **Uncompressed Deployment Folder:** `D:\\pro event\\ProEventSolutions_Static_Website_Production\\`\n2. **Ready-to-Upload ZIP Archive:** `D:\\pro event\\ProEventSolutions_Static_Website_Production.zip` (6.59 MB)\n\n```\nD:\\pro event\\ProEventSolutions_Static_Website_Production\\\n│\n├── index.html                                 (Homepage)\n├── about-us/index.html                        (About Us)\n├── contact/index.html                         (Contact Us)\n├── wedding-event-management-lahore/index.html (Wedding Services)\n├── corporate-event-management-services-lahore/index.html\n├── [all other 74 page folders]/index.html     (All 79 original URLs preserved)\n│\n├── assets/\n│   ├── css/\n│   │   └── style.css                          (Modern luxury dark/gold design system)\n│   ├── js/\n│   │   └── main.js                            (GTM tracking, WhatsApp delegator, drawer, accordion)\n│   └── images/\n│       ├── branding/                          (logo.svg, favicon.svg)\n│       ├── homepage/                          (High-res hero & production WebP)\n│       ├── weddings/                          (Bespoke stages, floral arches, mehndi)\n│       ├── corporate-events/                  (Conferences, LED backdrops, summits)\n│       ├── expo-centre/                       (Expo Centre Lahore exhibition stalls)\n│       ├── brand-launch/                      (Product reveals & stage lasers)\n│       ├── private-events/                    (Milestone celebrations & dinners)\n│       ├── catering-venues/                   (Banquet setups & buffet layouts)\n│       ├── photography-studio/                (Cyclorama infinity curve studios)\n│       ├── podcast-studio/                    (Acoustic slat walls & broadcast mics)\n│       ├── tv-studio/                         (News anchor desks & studio sets)\n│       ├── creative-production/               (Stage trussing & cinema cameras)\n│       └── lahore-locations/                  (DHA, Gulberg, Bahria Town, etc.)\n│\n├── .htaccess                                  (HTTPS, trailing slashes, compression, caching, security headers)\n├── robots.txt                                 (Allows all, points to sitemap)\n├── sitemap.xml                                (All 79 canonical URLs + priorities)\n├── 404.html                                   (Custom branded 404 error page)\n├── favicon.svg                                (Vector favicon)\n├── url_mapping.csv                            (Complete audit and mapping of all 79 URLs)\n├── qa_results.csv                             (Automated test results: 79/79 passed)\n├── image_asset_inventory.csv                  (Metadata, dimensions, licensing for all 35 images)\n└── cPanel_Deployment_Guide.md                 (Step-by-step instructions for hosting)\n```\n\n---\n\n## Key Features Implemented\n\n### 1. Google Tag & CTA Event Tracking\n- Asynchronous Google Tag (`GTM-PPNT33QP`) implemented in `<head>` of all 79 pages + 404 page.\n- GTM `<noscript>` iframe implemented in `<body>` of all pages.\n- **Event Tracking on ALL CTAs:**",
-        "full_content_path": null
-      },
-      "readme_full_content": null,
-      "tree": {
-        "truncated": false,
-        "total_files": 169,
-        "total_entries": 273,
-        "top_level_directories": [
-          ".github",
-          "about-us",
-          "articles",
-          "assets",
-          "best-event-planner-lahore-pro-event-solutions",
-          "brand-launch-event-management-lahore",
-          "catering-and-venue-management-services-in-lahore",
-          "contact",
-          "corporate-event-management-services-lahore",
-          "creative-production-services-lahore",
-          "docs",
-          "event-management-company-for-expo-centre-lahore",
-          "event-planner-al-kabir-town-lahore",
-          "event-planner-allama-iqbal-town",
-          "event-planner-anarkali-lahore",
-          "event-planner-barki-road-lahore",
-          "event-planner-canal-view-lahore",
-          "event-planner-cavalry-ground-lahore",
-          "event-planner-central-park-lahore",
-          "event-planner-defence-road-lahore",
-          "event-planner-dream-gardens-lahore",
-          "event-planner-eden-avenue-lahore",
-          "event-planner-eden-city-lahore",
-          "event-planner-etihad-town-lahore",
-          "event-planner-gulberg-lahore",
-          "event-planner-gulshan-ravi-lahore",
-          "event-planner-harbanspura-lahore",
-          "event-planner-ichhra-lahore",
-          "event-planner-in-askari-lahore",
-          "event-planner-in-bahria-town-lahore",
-          "event-planner-in-dha-lahore",
-          "event-planner-in-faisal-town-lahore",
-          "event-planner-in-garden-town-lahore",
-          "event-planner-in-green-town-lahore",
-          "event-planner-in-johar-town-lahore",
-          "event-planner-in-lahore-cantt",
-          "event-planner-in-lake-city-lahore",
-          "event-planner-in-model-town-lahore",
-          "event-planner-in-pia-housing-society",
-          "event-planner-in-township-lahore",
-          "event-planner-in-valencia-lahore",
-          "event-planner-in-wapda-town-lahore",
-          "event-planner-jubilee-town-lahore",
-          "event-planner-kahna-lahore",
-          "event-planner-kings-town-lahore",
-          "event-planner-kot-lakhpat-lahore",
-          "event-planner-lda-avenue-lahore",
-          "event-planner-mall-road-lahore",
-          "event-planner-mm-alam-road-lahore",
-          "event-planner-mughalpura-lahore"
-        ],
-        "important_files": [],
-        "workflow_files": [
-          ".github/workflows/deploy.yml"
-        ],
-        "test_files_count": 0,
-        "ci_enabled": true
-      },
-      "contributors": {
-        "count": 1,
-        "anonymous_included": false
-      },
-      "technology": {
-        "frameworks": [],
-        "dependencies": [],
-        "config_files": []
-      },
-      "external_links": [
-        "https://proeventsolutions.pk/",
-        "https://wa.me/923074647635",
-        "https://wa.me/923074647635`"
-      ],
-      "documentation_status": "documented",
-      "detail_refreshed_at": "2026-12-01T06:53:47+00:00",
+      "detail_refreshed_at": "2026-12-01T19:44:56+00:00",
       "detail_source": "api"
     },
     {
@@ -649,9 +842,9 @@
       "homepage": null,
       "created_at": "2026-11-23T05:13:38Z",
       "updated_at": "2026-11-26T14:57:56Z",
-      "pushed_at": "2026-11-30T15:27:16Z",
+      "pushed_at": "2026-12-01T06:54:07Z",
       "default_branch": "main",
-      "last_commit_at": "2026-11-30T15:27:14Z",
+      "last_commit_at": "2026-12-01T06:54:06Z",
       "visibility": "public",
       "is_private": false,
       "archived": false,
@@ -687,20 +880,20 @@
       "has_projects": true,
       "has_discussions": false,
       "topics": [],
-      "size_kb": 8299,
+      "size_kb": 8356,
       "readme": {
         "path": "README.md",
         "html_url": "https://github.com/hamids-ai-automations/github-profile-master-record/blob/main/README.md",
         "has_readme": true,
-        "length": 9808,
-        "excerpt": "# Muhammad Hamid — GitHub Master Record\n\n> Single source of truth for the complete GitHub history of [@hamids-ai-automations](https://github.com/hamids-ai-automations). **Last synchronized:** 2026-11-30T15:27:13+00:00\n\nAI Automation Engineer | MCP servers, agent evals and permission-gated automation | Python. Building open-source agent tooling for real business systems.\n\n[![Automatic Profile Sync](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/automatic-profile-sync.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/automatic-profile-sync.yml) [![Validate Master Data](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/validate-master-data.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/validate-master-data.yml) [![Scheduled Full Sync](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/scheduled-full-sync.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/scheduled-full-sync.yml)\n\n## Profile overview\n\n| Metric | Value |\n| --- | --- |\n| Repositories (owned / forked) | 44 / 62 |\n| Projects documented | 106 |\n| Public gists | 0 |\n| Live websites | 70 |\n| Releases tracked | 7 |\n| External links | 856 |\n| Pull requests authored | 170 |\n| Issues authored | 1 |\n| Commits (last 12 months) | 328 |\n| Total contributions (last 12 months) | 601 |\n| Followers | 4 |\n\n## Main technologies\n\nPython (68.38%), TypeScript (19.26%), JavaScript (3.63%), HTML (2.16%), Go (1.71%), PHP (1.0%), Vue (0.86%), Shell (0.61%)\n\n## Important projects\n\n| Repository | Description | Language | Stars | Forks | Status | Last push |\n| --- | --- | --- | --- | --- | --- | --- |\n| [marvis-portfolio](https://github.com/hamids-ai-automations/marvis-portfolio) | Automated GitHub-driven portfolio for Muhammad Hamid — AI Automation Engineer. Static site generated from github-profile-master-record and deployed to Firebase Hosting. | TypeScript | 1 | 0 | active | 2026-11-30 |\n| [github-profile-master-record](https://github.com/hamids-ai-automations/github-profile-master-record) | Permanent, automatically synchronized master record of the hamids-ai-automations GitHub profile | Python | 1 | 0 | active | 2026-11-30 |\n| [hamids-ai-automations](https://github.com/hamids-ai-automations/hamids-ai-automations) | AI Automation Engineer building open-source agentic systems: MCP servers, eval harnesses, Python automation and API integrations. Portfolio: marvis.web.app | - | 1 | 0 | active | 2026-11-29 |\n| [servicenow-ultimate-mcp](https://github.com/hamids-ai-automations/servicenow-ultimate-mcp) | Enterprise operations console and reference control plane for the ServiceNow Ultimate MCP server - ITSM, CMDB, workflows, analytics and an LLM-powered natural-language query console. | TypeScript | 1 | 0 | active | 2026-11-24 |\n| [shopify-growth-mcp](https://github.com/hamids-ai-automations/shopify-growth-mcp) | Production-grade Shopify Growth MCP Server: 61 MCP tools for AI store operations, SEO audits, GEO readiness, deterministic analytics, inventory intelligence, feed quality and safe marketing workflows. Model Context Protocol for Claude, Cursor, VS Code, Codex. TypeScript, MIT. | TypeScript | 1 | 0 | active | 2026-11-23 |\n| [ghl-automation-engine](https://github.com/hamids-ai-automations/ghl-automation-engine) | Contract-first HighLevel (GoHighLevel) engine: honest pagination, single-flight OAuth refresh, PII-safe logging, signed webhook intake with replay protection, and an offline mock with fault injection. 83 tests, zero runtime dependencies. | Python | 1 | 0 | active | 2026-11-22 |\n| [restock-radar](https://github.com/hamids-ai-automations/restock-radar) | Shopify app for back-in-stock alerts and preorder recovery | JavaScript | 1 | 0 | active | 2026-11-21 |\n| [pinvault-pinterest-downloader](https://github.com/h",
+        "length": 9908,
+        "excerpt": "# Muhammad Hamid — GitHub Master Record\n\n> Single source of truth for the complete GitHub history of [@hamids-ai-automations](https://github.com/hamids-ai-automations). **Last synchronized:** 2026-12-01T06:54:06+00:00\n\nAI Automation Engineer | MCP servers, agent evals and permission-gated automation | Python. Building open-source agent tooling for real business systems.\n\n[![Automatic Profile Sync](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/automatic-profile-sync.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/automatic-profile-sync.yml) [![Validate Master Data](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/validate-master-data.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/validate-master-data.yml) [![Scheduled Full Sync](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/scheduled-full-sync.yml/badge.svg)](https://github.com/hamids-ai-automations/github-profile-master-record/actions/workflows/scheduled-full-sync.yml)\n\n## Profile overview\n\n| Metric | Value |\n| --- | --- |\n| Repositories (owned / forked) | 44 / 62 |\n| Projects documented | 106 |\n| Public gists | 0 |\n| Live websites | 70 |\n| Releases tracked | 7 |\n| External links | 856 |\n| Pull requests authored | 170 |\n| Issues authored | 1 |\n| Commits (last 12 months) | 328 |\n| Total contributions (last 12 months) | 601 |\n| Followers | 4 |\n\n## Main technologies\n\nPython (68.37%), TypeScript (19.25%), JavaScript (3.62%), HTML (2.17%), Go (1.71%), PHP (1.0%), Vue (0.86%), Shell (0.61%)\n\n## Important projects\n\n| Repository | Description | Language | Stars | Forks | Status | Last push |\n| --- | --- | --- | --- | --- | --- | --- |\n| [marvis-portfolio](https://github.com/hamids-ai-automations/marvis-portfolio) | Automated GitHub-driven portfolio for Muhammad Hamid — AI Automation Engineer. Static site generated from github-profile-master-record and deployed to Firebase Hosting. | TypeScript | 1 | 0 | active | 2026-12-01 |\n| [github-profile-master-record](https://github.com/hamids-ai-automations/github-profile-master-record) | Permanent, automatically synchronized master record of the hamids-ai-automations GitHub profile | Python | 1 | 0 | active | 2026-11-30 |\n| [hamids-ai-automations](https://github.com/hamids-ai-automations/hamids-ai-automations) | AI Automation Engineer building open-source agentic systems: MCP servers, eval harnesses, Python automation and API integrations. Portfolio: marvis.web.app | - | 1 | 0 | active | 2026-11-29 |\n| [servicenow-ultimate-mcp](https://github.com/hamids-ai-automations/servicenow-ultimate-mcp) | Enterprise operations console and reference control plane for the ServiceNow Ultimate MCP server - ITSM, CMDB, workflows, analytics and an LLM-powered natural-language query console. | TypeScript | 1 | 0 | active | 2026-11-24 |\n| [shopify-growth-mcp](https://github.com/hamids-ai-automations/shopify-growth-mcp) | Production-grade Shopify Growth MCP Server: 61 MCP tools for AI store operations, SEO audits, GEO readiness, deterministic analytics, inventory intelligence, feed quality and safe marketing workflows. Model Context Protocol for Claude, Cursor, VS Code, Codex. TypeScript, MIT. | TypeScript | 1 | 0 | active | 2026-11-23 |\n| [ghl-automation-engine](https://github.com/hamids-ai-automations/ghl-automation-engine) | Contract-first HighLevel (GoHighLevel) engine: honest pagination, single-flight OAuth refresh, PII-safe logging, signed webhook intake with replay protection, and an offline mock with fault injection. 83 tests, zero runtime dependencies. | Python | 1 | 0 | active | 2026-11-22 |\n| [restock-radar](https://github.com/hamids-ai-automations/restock-radar) | Shopify app for back-in-stock alerts and preorder recovery | JavaScript | 1 | 0 | active | 2026-11-21 |\n| [pinvault-pinterest-downloader](https://github.com/h",
         "full_content_path": null
       },
       "readme_full_content": null,
       "tree": {
         "truncated": false,
-        "total_files": 469,
-        "total_entries": 488,
+        "total_files": 473,
+        "total_entries": 492,
         "top_level_directories": [
           ".github",
           "achievements",
@@ -753,7 +946,7 @@
         "https://docs.github.com/rest/packages/packages#list-packages-for-a-user"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-12-01T06:53:47+00:00",
+      "detail_refreshed_at": "2026-12-01T19:44:57+00:00",
       "detail_source": "api"
     },
     {
@@ -847,8 +1040,8 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:43+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:44:56+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV_L7Tw",
@@ -935,8 +1128,8 @@
       },
       "external_links": [],
       "documentation_status": "no_readme",
-      "detail_refreshed_at": "2026-11-30T14:28:45+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:44:58+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV_LhkA",
@@ -1051,8 +1244,8 @@
         "https://share.streamlit.io/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:46+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:44:58+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV2ULAA",
@@ -1182,8 +1375,8 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:46+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:44:58+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV9cK6w",
@@ -1303,8 +1496,8 @@
         "https://marvis.web.app"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:46+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:44:58+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV9cB4g",
@@ -1423,8 +1616,8 @@
         "http://localhost:8501"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:46+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:44:58+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV9bh8w",
@@ -1551,8 +1744,8 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:46+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:44:59+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV7aKCg",
@@ -1708,8 +1901,8 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:46+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:44:59+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV5Z3EA",
@@ -1899,8 +2092,8 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:47+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:00+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVaAF6A",
@@ -2038,8 +2231,8 @@
         "https://m8ven.ai/mcp/hamid-digitalmarketer-shopify-growth-mcp-14q9ul?s=readme"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:48+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:00+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV3mnag",
@@ -2143,8 +2336,8 @@
         "https://marvis.web.app/projects/leadflow-sentinel"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:48+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:00+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV294pA",
@@ -2251,8 +2444,8 @@
       },
       "external_links": [],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:48+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:00+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV3y_UA",
@@ -2451,8 +2644,8 @@
         "https://marvis.web.app/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:48+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:00+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV2H9tg",
@@ -2556,8 +2749,8 @@
         "https://me.developers.google.com/u/hamidautomations"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:48+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:00+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVXn9SQ",
@@ -2681,8 +2874,8 @@
         "https://restock-radar.example.com"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:50+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:02+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVedz1A",
@@ -2860,8 +3053,8 @@
         "http://localhost:3000"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:51+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:03+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVdUKGQ",
@@ -2961,8 +3154,8 @@
       },
       "external_links": [],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:51+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:03+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVOCTiA",
@@ -3106,8 +3299,8 @@
         "https://www.googleapis.com/auth/webmasters.readonly`"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:51+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:02+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVQvC9A",
@@ -3219,8 +3412,8 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:51+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:03+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVOhebA",
@@ -3343,8 +3536,8 @@
         "https://hamid-resume.web.app/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:51+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:03+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV2rQCQ",
@@ -3445,8 +3638,8 @@
       },
       "external_links": [],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:52+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:04+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV2gYQw",
@@ -3557,8 +3750,8 @@
         "https://modelcontextprotocol.io"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:53+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:04+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV1l5hw",
@@ -3677,8 +3870,8 @@
         "https://marvis.web.app/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:53+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:05+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV1pT_w",
@@ -3779,8 +3972,8 @@
       },
       "external_links": [],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:53+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:05+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVIk0wQ",
@@ -3894,8 +4087,8 @@
         "https://wa.me/923167417135?text=Hello%20Hamid%2C%20I%20reviewed%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20job%20opportunity%20or%20project"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:13+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:22+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVPAntw",
@@ -4020,8 +4213,8 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:14+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:23+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVO_MQw",
@@ -4155,8 +4348,8 @@
         "https://example.com/consultation"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:13+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:23+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVFaXWw",
@@ -4273,8 +4466,8 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:14+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:23+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVFa1rg",
@@ -4388,8 +4581,8 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:14+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:24+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVFgywQ",
@@ -4502,8 +4695,8 @@
         "https://wa.me/923167417135"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:14+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:24+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVFi44A",
@@ -4630,8 +4823,8 @@
         "http://localhost:8000/dashboard"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:15+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:24+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVMt_Sg",
@@ -4746,8 +4939,8 @@
       },
       "external_links": [],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:15+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:25+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVK72jg",
@@ -4848,8 +5041,8 @@
         "https://python.org"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:15+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:24+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVN1Lzg",
@@ -4960,8 +5153,8 @@
         "https://example.com"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:16+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:25+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVK72GA",
@@ -5080,8 +5273,8 @@
         "https://docs.pydantic.dev"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:16+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:25+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVFpFUA",
@@ -5204,8 +5397,8 @@
         "http://127.0.0.1:8000/sitemap.xml"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:16+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:25+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVFr4KQ",
@@ -5326,8 +5519,8 @@
         "https://www.apexdentalcare-example.com"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:16+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:26+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVFr30w",
@@ -5449,8 +5642,8 @@
         "http://localhost:8000`"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:17+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:26+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVFr3iA",
@@ -5573,8 +5766,8 @@
         "http://localhost:8000`"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:17+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:27+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVFr3Pg",
@@ -5696,8 +5889,8 @@
         "http://localhost:8000`"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:18+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:27+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVFlfWg",
@@ -5835,8 +6028,8 @@
         "http://localhost:8000/docs"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:18+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:27+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV2rUiQ",
@@ -5979,8 +6172,8 @@
         "https://mcp-toolbox.dev/documentation/configuration/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:43+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:44:56+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV_1ZrQ",
@@ -6199,8 +6392,8 @@
         "https://demo.mlflow.org/#/experiments/1/traces?startTimeLabel=CUSTOM&startTime=2026-04-17T16%3A47%3A15.258Z&endTime=2026-04-24T21%3A20%3A50.781Z"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:44+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:44:57+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV_4JAQ",
@@ -6318,8 +6511,8 @@
         "https://doi.org/10.5281/zenodo.24451918}"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:43+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:44:56+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV_qYOA",
@@ -6445,8 +6638,8 @@
         "https://trio.readthedocs.io/en/stable/code-of-conduct.html"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:44+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:44:58+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV3vOhA",
@@ -6567,8 +6760,8 @@
         "https://docs.python.org/3/library/asyncio.html"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:49+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:01+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV3VphQ",
@@ -6664,8 +6857,8 @@
         "https://pestphp.com/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:49+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:01+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV3QmVQ",
@@ -6795,8 +6988,8 @@
         "http://localhost:3001/preview`"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:50+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:03+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOV2KJ9Q",
@@ -6902,8 +7095,8 @@
         "http://localhost:8000"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:52+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:05+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVqInGQ",
@@ -7034,8 +7227,8 @@
         "http://127.0.0.1:8000/mcp"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:53+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:05+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVb74mg",
@@ -7163,8 +7356,8 @@
       },
       "external_links": [],
       "documentation_status": "no_readme",
-      "detail_refreshed_at": "2026-11-30T14:28:53+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:05+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVaeg9w",
@@ -7294,8 +7487,8 @@
         "https://opnform.com/terms-conditions"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:55+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:06+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbCIDw",
@@ -7421,8 +7614,8 @@
         "http://localhost:8080`"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:54+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:07+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVa_nmw",
@@ -7530,8 +7723,8 @@
         "https://www.tensorflow.org/agents"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:55+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:07+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVcAOcw",
@@ -7744,8 +7937,8 @@
         "https://vibgrate.com/glossary/sbom"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:56+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:08+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVhZr5g",
@@ -7856,8 +8049,8 @@
         "https://raw.githubusercontent.com/pygrpc/pygrpc-native/main/assets/benchmark.gif"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:56+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:07+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVa_XHg",
@@ -7974,8 +8167,8 @@
         "https://linkedin.com/in/iamvisheshsrivastava"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:56+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:07+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbA2Xw",
@@ -8090,8 +8283,8 @@
         "https://render.com"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:56+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:07+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVdPeuQ",
@@ -8218,8 +8411,8 @@
         "https://www.sigwac.org.uk/wiki/WAC-X"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:56+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:07+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVfSanA",
@@ -8334,8 +8527,8 @@
         "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-15"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:57+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:08+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVdxCCQ",
@@ -8486,8 +8679,8 @@
         "https://example.com/api/docs-feedback"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:57+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:09+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVdK0qA",
@@ -8656,8 +8849,8 @@
         "https://finos.github.io/open-resource-broker/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:58+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:10+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVnyV-A",
@@ -8775,8 +8968,8 @@
         "https://contrib.rocks/image?repo=laaielichter/Gulliver"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:58+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:10+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVnwqrw",
@@ -8994,8 +9187,8 @@
         "https://openmed.life"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:59+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:10+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVa4tyw",
@@ -9120,8 +9313,8 @@
         "https://tsoa-community.github.io/docs/getting-started"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:59+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:10+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVfBCbw",
@@ -9241,8 +9434,8 @@
         "https://sentryward.example.com/api/reviews/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:59+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:10+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVfFbRw",
@@ -9381,8 +9574,8 @@
         "http://collector:4318`"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:28:59+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:10+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVe6D3A",
@@ -9545,8 +9738,8 @@
         "https://discord.gg/zrsNMEzmCj"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:00+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:11+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOViPt6A",
@@ -9658,8 +9851,8 @@
         "https://shields.io/badges/endpoint-badge"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:00+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:12+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOViRvyA",
@@ -9803,8 +9996,8 @@
         "https://docs.proteanhq.com/community/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:01+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:13+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVh4owg",
@@ -9932,8 +10125,8 @@
         "https://doi.org/10.5281/zenodo.23426564"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:01+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:12+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVh8piQ",
@@ -10027,8 +10220,8 @@
       },
       "external_links": [],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:01+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:13+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVaje3w",
@@ -10147,8 +10340,8 @@
         "https://docs.astral.sh/uv/concepts/projects/workspaces/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:02+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:12+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVfVgTg",
@@ -10296,8 +10489,8 @@
         "https://keepachangelog.com/en/1.1.0/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:02+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:13+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVfPVrQ",
@@ -10445,8 +10638,8 @@
         "https://aws.amazon.com/migration-evaluator/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:02+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:13+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVfRj2Q",
@@ -10594,8 +10787,8 @@
         "http://127.0.0.1:8000/agent-ui`"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:02+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:13+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVdzo-A",
@@ -10706,8 +10899,8 @@
         "https://stellar.org/community"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:03+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:14+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVaXvgg",
@@ -10863,8 +11056,8 @@
         "https://opencomplai.com"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:04+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:15+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVdipwg",
@@ -11020,8 +11213,8 @@
         "https://reuse.software/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:04+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:15+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVe8Vnw",
@@ -11165,8 +11358,8 @@
         "https://transparencycascade.org"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:04+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:15+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVaBbDA",
@@ -11329,8 +11522,8 @@
         "https://kossnocorp.mit-license.org/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:04+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:15+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVblopw",
@@ -11444,8 +11637,8 @@
         "https://tallysolutions.com/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:05+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:15+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVcAUPQ",
@@ -11550,8 +11743,8 @@
         "https://avatars.githubusercontent.com/u/210186755?v=4?s=80"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:05+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:16+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVd6BKw",
@@ -11797,8 +11990,8 @@
         "https://frappe.io/files/Frappe-black.png"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:07+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:18+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVd2yZA",
@@ -11896,8 +12089,8 @@
       },
       "external_links": [],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:06+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:16+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVdkUng",
@@ -12090,8 +12283,8 @@
         "https://datamodel-code-generator.koxudaxi.dev/python-client/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:08+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:18+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVazoEQ",
@@ -12290,8 +12483,8 @@
         "https://opencollective.com/dayjs#backers"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:07+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:17+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbMBzw",
@@ -12437,8 +12630,8 @@
         "https://trunkbaseddevelopment.com/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:07+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:17+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVdUBjQ",
@@ -12706,8 +12899,8 @@
         "https://docs.agent-swarm.dev/docs/architecture/overview"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:08+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:18+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVdDTHg",
@@ -12804,8 +12997,8 @@
         "https://pypi.org/project/wn/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:08+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:18+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbzSeA",
@@ -12920,8 +13113,8 @@
         "https://imgproxykit.readthedocs.io/en/latest/pages/changelog.html"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:08+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:18+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbVT7g",
@@ -13061,8 +13254,8 @@
         "https://render.com"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:08+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:19+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbrDOw",
@@ -13207,8 +13400,8 @@
         "https://www.exmergo.com/connectors/duckdb.png"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:09+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:20+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbu1Pg",
@@ -13336,8 +13529,8 @@
         "https://peps.python.org/pep-0619/#310-lifespan"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:10+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:20+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbnOlw",
@@ -13434,8 +13627,8 @@
         "https://docs.astral.sh/uv/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:10+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:20+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbPBCg",
@@ -13563,8 +13756,8 @@
         "https://en.wikipedia.org/wiki/Pure_function"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:11+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:20+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbSz2g",
@@ -13683,8 +13876,8 @@
         "https://pyyaml.org/wiki/PyYAMLDocumentation"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:11+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:20+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVbFNvA",
@@ -13781,8 +13974,8 @@
         "https://medium.com/@dirk.avery/securing-files-on-windows-macos-and-linux-7b2b9899992"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:11+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:20+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVaB_dA",
@@ -14018,8 +14211,8 @@
         "https://www.gnu.org/licenses/agpl-3.0.html"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:11+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:21+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVapqEA",
@@ -14155,8 +14348,8 @@
         "https://api.star-history.com/chart?repos=aden-hive/hive&type=date&legend=top-left&sealed_token=vfX1DG8w_KTkonUUtIEjFRLvBopgDzxQpyb8hiYT22sobcDIpvQiMciZghLsDu5hyU3LJs-ZddFjl8eYFx5zRrY-kcMRsfyQ3vAiacsroPoqgRYmZaES3Q"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:11+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:21+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVa7HZw",
@@ -14295,8 +14488,8 @@
         "https://rich.readthedocs.io/en/latest/traceback.html"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:12+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:22+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVafrQA",
@@ -14470,8 +14663,8 @@
         "https://docs.cuga.dev/docs/build/cuga-agent/"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:13+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:22+00:00",
+      "detail_source": "api"
     },
     {
       "id": "R_kgDOVaZ20Q",
@@ -14603,15 +14796,15 @@
         "https://api.star-history.com/chart?repos=dpro-at/tel-agent&type=date&legend=top-left"
       ],
       "documentation_status": "documented",
-      "detail_refreshed_at": "2026-11-30T14:29:13+00:00",
-      "detail_source": "cached"
+      "detail_refreshed_at": "2026-12-01T19:45:23+00:00",
+      "detail_source": "api"
     }
   ],
   "projects": [
     {
-      "name": "marvis-portfolio",
-      "full_name": "hamids-ai-automations/marvis-portfolio",
-      "url": "https://github.com/hamids-ai-automations/marvis-portfolio",
+      "name": "voicepilot-ai",
+      "full_name": "hamids-ai-automations/voicepilot-ai",
+      "url": "https://github.com/hamids-ai-automations/voicepilot-ai",
       "documentation": null,
       "status": "active"
     },
@@ -14619,6 +14812,13 @@
       "name": "proeventsolutions-pk",
       "full_name": "hamids-ai-automations/proeventsolutions-pk",
       "url": "https://github.com/hamids-ai-automations/proeventsolutions-pk",
+      "documentation": null,
+      "status": "active"
+    },
+    {
+      "name": "marvis-portfolio",
+      "full_name": "hamids-ai-automations/marvis-portfolio",
+      "url": "https://github.com/hamids-ai-automations/marvis-portfolio",
       "documentation": null,
       "status": "active"
     },
@@ -18100,8 +18300,8 @@
     "reviews_last_year": 0,
     "discussions_authored": 0,
     "discussion_comments": 0,
-    "commits_last_year": 328,
-    "contributions_last_year": 601
+    "commits_last_year": 331,
+    "contributions_last_year": 604
   },
   "reviews": {
     "total": 0,
@@ -18117,11 +18317,11 @@
   },
   "commits": {
     "window": {
-      "from": "2025-12-01T06:53:56Z",
-      "to": "2026-12-01T06:53:56Z"
+      "from": "2025-12-01T19:45:36Z",
+      "to": "2026-12-01T19:45:36Z"
     },
-    "total_commits": 328,
-    "total_contributions": 601,
+    "total_commits": 331,
+    "total_contributions": 604,
     "by_repository": [
       {
         "repository": "hamids-ai-automations/marvis-portfolio",
@@ -18144,13 +18344,18 @@
         "commits": 11
       },
       {
+        "repository": "hamids-ai-automations/seo-doctor",
+        "url": "https://github.com/hamids-ai-automations/seo-doctor",
+        "commits": 10
+      },
+      {
         "repository": "hamids-ai-automations/agent-ops",
         "url": "https://github.com/hamids-ai-automations/agent-ops",
         "commits": 10
       },
       {
-        "repository": "hamids-ai-automations/seo-doctor",
-        "url": "https://github.com/hamids-ai-automations/seo-doctor",
+        "repository": "hamids-ai-automations/ghl-automation-engine",
+        "url": "https://github.com/hamids-ai-automations/ghl-automation-engine",
         "commits": 10
       },
       {
@@ -18164,23 +18369,8 @@
         "commits": 10
       },
       {
-        "repository": "hamids-ai-automations/ghl-automation-engine",
-        "url": "https://github.com/hamids-ai-automations/ghl-automation-engine",
-        "commits": 10
-      },
-      {
-        "repository": "hamids-ai-automations/seo-audit-pro",
-        "url": "https://github.com/hamids-ai-automations/seo-audit-pro",
-        "commits": 9
-      },
-      {
         "repository": "hamids-ai-automations/ppc-waste-detector",
         "url": "https://github.com/hamids-ai-automations/ppc-waste-detector",
-        "commits": 9
-      },
-      {
-        "repository": "hamids-ai-automations/conversion-tracking-doctor",
-        "url": "https://github.com/hamids-ai-automations/conversion-tracking-doctor",
         "commits": 9
       },
       {
@@ -18189,14 +18379,19 @@
         "commits": 9
       },
       {
-        "repository": "hamids-ai-automations/hamid-resume",
-        "url": "https://github.com/hamids-ai-automations/hamid-resume",
+        "repository": "hamids-ai-automations/conversion-tracking-doctor",
+        "url": "https://github.com/hamids-ai-automations/conversion-tracking-doctor",
         "commits": 9
       },
       {
-        "repository": "vibgrate/cli",
-        "url": "https://github.com/vibgrate/cli",
-        "commits": 8
+        "repository": "hamids-ai-automations/seo-audit-pro",
+        "url": "https://github.com/hamids-ai-automations/seo-audit-pro",
+        "commits": 9
+      },
+      {
+        "repository": "hamids-ai-automations/hamid-resume",
+        "url": "https://github.com/hamids-ai-automations/hamid-resume",
+        "commits": 9
       },
       {
         "repository": "hamids-ai-automations/ecommerce-seo-optimizer",
@@ -18219,13 +18414,13 @@
         "commits": 8
       },
       {
-        "repository": "hamids-ai-automations/pinvault-pinterest-downloader",
-        "url": "https://github.com/hamids-ai-automations/pinvault-pinterest-downloader",
-        "commits": 7
+        "repository": "vibgrate/cli",
+        "url": "https://github.com/vibgrate/cli",
+        "commits": 8
       },
       {
-        "repository": "hamids-ai-automations/ai-marketing-mix-copilot",
-        "url": "https://github.com/hamids-ai-automations/ai-marketing-mix-copilot",
+        "repository": "hamids-ai-automations/pinvault-pinterest-downloader",
+        "url": "https://github.com/hamids-ai-automations/pinvault-pinterest-downloader",
         "commits": 7
       },
       {
@@ -18234,13 +18429,18 @@
         "commits": 7
       },
       {
+        "repository": "hamids-ai-automations/ai-marketing-mix-copilot",
+        "url": "https://github.com/hamids-ai-automations/ai-marketing-mix-copilot",
+        "commits": 7
+      },
+      {
         "repository": "hamids-ai-automations/seo-audit-tool",
         "url": "https://github.com/hamids-ai-automations/seo-audit-tool",
         "commits": 6
       },
       {
-        "repository": "lukeautry/tsoa",
-        "url": "https://github.com/lukeautry/tsoa",
+        "repository": "hamids-ai-automations/nexgen-financial-experts",
+        "url": "https://github.com/hamids-ai-automations/nexgen-financial-experts",
         "commits": 5
       },
       {
@@ -18249,13 +18449,13 @@
         "commits": 5
       },
       {
-        "repository": "hamids-ai-automations/nexgen-financial-experts",
-        "url": "https://github.com/hamids-ai-automations/nexgen-financial-experts",
+        "repository": "lukeautry/tsoa",
+        "url": "https://github.com/lukeautry/tsoa",
         "commits": 5
       },
       {
-        "repository": "MysterionRise/pubchem-finder",
-        "url": "https://github.com/MysterionRise/pubchem-finder",
+        "repository": "selimfirat/pysad",
+        "url": "https://github.com/selimfirat/pysad",
         "commits": 4
       },
       {
@@ -18264,9 +18464,44 @@
         "commits": 4
       },
       {
-        "repository": "selimfirat/pysad",
-        "url": "https://github.com/selimfirat/pysad",
+        "repository": "MysterionRise/pubchem-finder",
+        "url": "https://github.com/MysterionRise/pubchem-finder",
         "commits": 4
+      },
+      {
+        "repository": "rdlugs/sentryward",
+        "url": "https://github.com/rdlugs/sentryward",
+        "commits": 3
+      },
+      {
+        "repository": "mikesilvers/rag-docker",
+        "url": "https://github.com/mikesilvers/rag-docker",
+        "commits": 3
+      },
+      {
+        "repository": "markline-dev/markline",
+        "url": "https://github.com/markline-dev/markline",
+        "commits": 3
+      },
+      {
+        "repository": "iamvisheshsrivastava/Smart_CSV_Toolkit",
+        "url": "https://github.com/iamvisheshsrivastava/Smart_CSV_Toolkit",
+        "commits": 3
+      },
+      {
+        "repository": "hamids-ai-automations/voicepilot-ai",
+        "url": "https://github.com/hamids-ai-automations/voicepilot-ai",
+        "commits": 3
+      },
+      {
+        "repository": "iamvisheshsrivastava/AirKube",
+        "url": "https://github.com/iamvisheshsrivastava/AirKube",
+        "commits": 3
+      },
+      {
+        "repository": "hamids-ai-automations/envscope",
+        "url": "https://github.com/hamids-ai-automations/envscope",
+        "commits": 3
       },
       {
         "repository": "hamids-ai-automations/seo-intelligence-ai",
@@ -18279,48 +18514,13 @@
         "commits": 3
       },
       {
-        "repository": "iamvisheshsrivastava/AirKube",
-        "url": "https://github.com/iamvisheshsrivastava/AirKube",
-        "commits": 3
-      },
-      {
-        "repository": "mikesilvers/rag-docker",
-        "url": "https://github.com/mikesilvers/rag-docker",
-        "commits": 3
-      },
-      {
-        "repository": "iamvisheshsrivastava/Smart_CSV_Toolkit",
-        "url": "https://github.com/iamvisheshsrivastava/Smart_CSV_Toolkit",
-        "commits": 3
-      },
-      {
-        "repository": "markline-dev/markline",
-        "url": "https://github.com/markline-dev/markline",
-        "commits": 3
-      },
-      {
-        "repository": "rdlugs/sentryward",
-        "url": "https://github.com/rdlugs/sentryward",
-        "commits": 3
-      },
-      {
-        "repository": "hamids-ai-automations/envscope",
-        "url": "https://github.com/hamids-ai-automations/envscope",
-        "commits": 3
-      },
-      {
-        "repository": "doobidoo/mcp-memory-service",
-        "url": "https://github.com/doobidoo/mcp-memory-service",
+        "repository": "hamids-ai-automations/ai-marketing-portfolio-meta",
+        "url": "https://github.com/hamids-ai-automations/ai-marketing-portfolio-meta",
         "commits": 2
       },
       {
         "repository": "hamids-ai-automations/conversionbridge",
         "url": "https://github.com/hamids-ai-automations/conversionbridge",
-        "commits": 2
-      },
-      {
-        "repository": "hamids-ai-automations/ai-marketing-portfolio-meta",
-        "url": "https://github.com/hamids-ai-automations/ai-marketing-portfolio-meta",
         "commits": 2
       },
       {
@@ -18339,18 +18539,18 @@
         "commits": 2
       },
       {
+        "repository": "hamids-ai-automations/searchpulse-ai",
+        "url": "https://github.com/hamids-ai-automations/searchpulse-ai",
+        "commits": 2
+      },
+      {
         "repository": "hamids-ai-automations/ghl-servicepro-theme",
         "url": "https://github.com/hamids-ai-automations/ghl-servicepro-theme",
         "commits": 2
       },
       {
-        "repository": "Dpro-at/Tel-Agent",
-        "url": "https://github.com/Dpro-at/Tel-Agent",
-        "commits": 2
-      },
-      {
-        "repository": "hamids-ai-automations/searchpulse-ai",
-        "url": "https://github.com/hamids-ai-automations/searchpulse-ai",
+        "repository": "doobidoo/mcp-memory-service",
+        "url": "https://github.com/doobidoo/mcp-memory-service",
         "commits": 2
       },
       {
@@ -18359,18 +18559,13 @@
         "commits": 2
       },
       {
+        "repository": "Dpro-at/Tel-Agent",
+        "url": "https://github.com/Dpro-at/Tel-Agent",
+        "commits": 2
+      },
+      {
         "repository": "Opencomplai/opencomplai",
         "url": "https://github.com/Opencomplai/opencomplai",
-        "commits": 2
-      },
-      {
-        "repository": "iamvisheshsrivastava/ab-lab",
-        "url": "https://github.com/iamvisheshsrivastava/ab-lab",
-        "commits": 2
-      },
-      {
-        "repository": "iamvisheshsrivastava/geniebot",
-        "url": "https://github.com/iamvisheshsrivastava/geniebot",
         "commits": 2
       },
       {
@@ -18379,9 +18574,14 @@
         "commits": 2
       },
       {
-        "repository": "viniciusscience/fishid-studio",
-        "url": "https://github.com/viniciusscience/fishid-studio",
-        "commits": 1
+        "repository": "iamvisheshsrivastava/geniebot",
+        "url": "https://github.com/iamvisheshsrivastava/geniebot",
+        "commits": 2
+      },
+      {
+        "repository": "iamvisheshsrivastava/ab-lab",
+        "url": "https://github.com/iamvisheshsrivastava/ab-lab",
+        "commits": 2
       },
       {
         "repository": "hamids-ai-automations/marvis-streamlit-dashboard",
@@ -18389,28 +18589,13 @@
         "commits": 1
       },
       {
-        "repository": "hamids-ai-automations/dynamic-schema-generator",
-        "url": "https://github.com/hamids-ai-automations/dynamic-schema-generator",
+        "repository": "viniciusscience/fishid-studio",
+        "url": "https://github.com/viniciusscience/fishid-studio",
         "commits": 1
       },
       {
-        "repository": "pygrpc/pygrpc-native",
-        "url": "https://github.com/pygrpc/pygrpc-native",
-        "commits": 1
-      },
-      {
-        "repository": "hamids-ai-automations/restock-radar",
-        "url": "https://github.com/hamids-ai-automations/restock-radar",
-        "commits": 1
-      },
-      {
-        "repository": "adbar/trafilatura",
-        "url": "https://github.com/adbar/trafilatura",
-        "commits": 1
-      },
-      {
-        "repository": "laaielichter/Gulliver",
-        "url": "https://github.com/laaielichter/Gulliver",
+        "repository": "hamids-ai-automations/gemini-agent-reliability-kit",
+        "url": "https://github.com/hamids-ai-automations/gemini-agent-reliability-kit",
         "commits": 1
       },
       {
@@ -18419,8 +18604,8 @@
         "commits": 1
       },
       {
-        "repository": "hamids-ai-automations/gemini-agent-reliability-kit",
-        "url": "https://github.com/hamids-ai-automations/gemini-agent-reliability-kit",
+        "repository": "hamids-ai-automations/restock-radar",
+        "url": "https://github.com/hamids-ai-automations/restock-radar",
         "commits": 1
       },
       {
@@ -18434,8 +18619,8 @@
         "commits": 1
       },
       {
-        "repository": "connabyss/bite",
-        "url": "https://github.com/connabyss/bite",
+        "repository": "hamids-ai-automations/dynamic-schema-generator",
+        "url": "https://github.com/hamids-ai-automations/dynamic-schema-generator",
         "commits": 1
       },
       {
@@ -18444,8 +18629,13 @@
         "commits": 1
       },
       {
-        "repository": "VOLPAROSSA/volparossa-code",
-        "url": "https://github.com/VOLPAROSSA/volparossa-code",
+        "repository": "supabase/supabase-py",
+        "url": "https://github.com/supabase/supabase-py",
+        "commits": 1
+      },
+      {
+        "repository": "pygrpc/pygrpc-native",
+        "url": "https://github.com/pygrpc/pygrpc-native",
         "commits": 1
       },
       {
@@ -18454,8 +18644,23 @@
         "commits": 1
       },
       {
-        "repository": "supabase/supabase-py",
-        "url": "https://github.com/supabase/supabase-py",
+        "repository": "VOLPAROSSA/volparossa-code",
+        "url": "https://github.com/VOLPAROSSA/volparossa-code",
+        "commits": 1
+      },
+      {
+        "repository": "connabyss/bite",
+        "url": "https://github.com/connabyss/bite",
+        "commits": 1
+      },
+      {
+        "repository": "laaielichter/Gulliver",
+        "url": "https://github.com/laaielichter/Gulliver",
+        "commits": 1
+      },
+      {
+        "repository": "adbar/trafilatura",
+        "url": "https://github.com/adbar/trafilatura",
         "commits": 1
       }
     ],
@@ -18466,7 +18671,7 @@
       },
       {
         "date": "2026-10-12",
-        "count": 75
+        "count": 73
       },
       {
         "date": "2026-10-14",
@@ -18623,6 +18828,10 @@
       {
         "date": "2026-11-30",
         "count": 1
+      },
+      {
+        "date": "2026-12-01",
+        "count": 5
       }
     ]
   },
@@ -18732,13 +18941,27 @@
         "description": "Free, open-source GST billing software & invoice maker for India. GST invoices, quotations, credit notes and e-way bills as PDF; GSTR-1 JSON export; inventory, ledgers and UPI payments. A Tally alternative: self-host free, or use the hosted app.",
         "owner": "nikhilb2",
         "is_fork": false,
-        "stars": 43,
+        "stars": 45,
         "language": "Python",
         "commits": 5,
         "pull_requests": 6,
         "issues": 0,
         "reviews": 0,
         "owned_by_profile": false
+      },
+      {
+        "full_name": "hamids-ai-automations/seo-doctor",
+        "url": "https://github.com/hamids-ai-automations/seo-doctor",
+        "description": "Open-source technical SEO crawler: broken links, canonical validation, crawl comparison and SEO health scoring. Python CLI.",
+        "owner": "hamids-ai-automations",
+        "is_fork": false,
+        "stars": 1,
+        "language": "Python",
+        "commits": 10,
+        "pull_requests": 0,
+        "issues": 0,
+        "reviews": 0,
+        "owned_by_profile": true
       },
       {
         "full_name": "hamids-ai-automations/agent-ops",
@@ -18755,9 +18978,9 @@
         "owned_by_profile": true
       },
       {
-        "full_name": "hamids-ai-automations/seo-doctor",
-        "url": "https://github.com/hamids-ai-automations/seo-doctor",
-        "description": "Open-source technical SEO crawler: broken links, canonical validation, crawl comparison and SEO health scoring. Python CLI.",
+        "full_name": "hamids-ai-automations/ghl-automation-engine",
+        "url": "https://github.com/hamids-ai-automations/ghl-automation-engine",
+        "description": "Contract-first HighLevel (GoHighLevel) engine: honest pagination, single-flight OAuth refresh, PII-safe logging, signed webhook intake with replay protection, and an offline mock with fault injection. 83 tests, zero runtime dependencies.",
         "owner": "hamids-ai-automations",
         "is_fork": false,
         "stars": 1,
@@ -18797,34 +19020,6 @@
         "owned_by_profile": true
       },
       {
-        "full_name": "hamids-ai-automations/ghl-automation-engine",
-        "url": "https://github.com/hamids-ai-automations/ghl-automation-engine",
-        "description": "Contract-first HighLevel (GoHighLevel) engine: honest pagination, single-flight OAuth refresh, PII-safe logging, signed webhook intake with replay protection, and an offline mock with fault injection. 83 tests, zero runtime dependencies.",
-        "owner": "hamids-ai-automations",
-        "is_fork": false,
-        "stars": 1,
-        "language": "Python",
-        "commits": 10,
-        "pull_requests": 0,
-        "issues": 0,
-        "reviews": 0,
-        "owned_by_profile": true
-      },
-      {
-        "full_name": "hamids-ai-automations/seo-audit-pro",
-        "url": "https://github.com/hamids-ai-automations/seo-audit-pro",
-        "description": "Client-side SEO audit tool: 8 weighted domains, evidence-backed issues, PDF reports. Live at seoauditpro.web.app",
-        "owner": "hamids-ai-automations",
-        "is_fork": false,
-        "stars": 1,
-        "language": "TypeScript",
-        "commits": 9,
-        "pull_requests": 0,
-        "issues": 0,
-        "reviews": 0,
-        "owned_by_profile": true
-      },
-      {
         "full_name": "hamids-ai-automations/ppc-waste-detector",
         "url": "https://github.com/hamids-ai-automations/ppc-waste-detector",
         "description": "Free, open-source PPC budget leak detector for Google & Meta Ads. Detects negative keyword gaps, search query bleed, click fraud, and zero-conversion spend.",
@@ -18832,6 +19027,20 @@
         "is_fork": false,
         "stars": 1,
         "language": "Python",
+        "commits": 9,
+        "pull_requests": 0,
+        "issues": 0,
+        "reviews": 0,
+        "owned_by_profile": true
+      },
+      {
+        "full_name": "hamids-ai-automations/firebase-ai-starter-kit",
+        "url": "https://github.com/hamids-ai-automations/firebase-ai-starter-kit",
+        "description": "Secure Gemini AI on Firebase: Auth, Firestore ownership rules, hardened Cloud Functions, emulator-first tests, CI and guarded deploys.",
+        "owner": "hamids-ai-automations",
+        "is_fork": false,
+        "stars": 0,
+        "language": "TypeScript",
         "commits": 9,
         "pull_requests": 0,
         "issues": 0,
@@ -18853,12 +19062,12 @@
         "owned_by_profile": true
       },
       {
-        "full_name": "hamids-ai-automations/firebase-ai-starter-kit",
-        "url": "https://github.com/hamids-ai-automations/firebase-ai-starter-kit",
-        "description": "Secure Gemini AI on Firebase: Auth, Firestore ownership rules, hardened Cloud Functions, emulator-first tests, CI and guarded deploys.",
+        "full_name": "hamids-ai-automations/seo-audit-pro",
+        "url": "https://github.com/hamids-ai-automations/seo-audit-pro",
+        "description": "Client-side SEO audit tool: 8 weighted domains, evidence-backed issues, PDF reports. Live at seoauditpro.web.app",
         "owner": "hamids-ai-automations",
         "is_fork": false,
-        "stars": 0,
+        "stars": 1,
         "language": "TypeScript",
         "commits": 9,
         "pull_requests": 0,
@@ -18979,20 +19188,6 @@
         "owned_by_profile": true
       },
       {
-        "full_name": "hamids-ai-automations/ai-marketing-mix-copilot",
-        "url": "https://github.com/hamids-ai-automations/ai-marketing-mix-copilot",
-        "description": "Production-grade Bayesian Marketing Mix Modeling (MMM) & Causal Incrementality Copilot with Multi-Agent Orchestration and Human-in-the-Loop Governance.",
-        "owner": "hamids-ai-automations",
-        "is_fork": false,
-        "stars": 1,
-        "language": "Python",
-        "commits": 7,
-        "pull_requests": 0,
-        "issues": 0,
-        "reviews": 0,
-        "owned_by_profile": true
-      },
-      {
         "full_name": "hamids-ai-automations/pakistan-online-medical-store",
         "url": "https://github.com/hamids-ai-automations/pakistan-online-medical-store",
         "description": "Pakistan Online Medical Store & Pharmacy Platform - REA Benchmarking, E-Commerce, Firebase Deployment",
@@ -19000,6 +19195,20 @@
         "is_fork": false,
         "stars": 1,
         "language": "JavaScript",
+        "commits": 7,
+        "pull_requests": 0,
+        "issues": 0,
+        "reviews": 0,
+        "owned_by_profile": true
+      },
+      {
+        "full_name": "hamids-ai-automations/ai-marketing-mix-copilot",
+        "url": "https://github.com/hamids-ai-automations/ai-marketing-mix-copilot",
+        "description": "Production-grade Bayesian Marketing Mix Modeling (MMM) & Causal Incrementality Copilot with Multi-Agent Orchestration and Human-in-the-Loop Governance.",
+        "owner": "hamids-ai-automations",
+        "is_fork": false,
+        "stars": 1,
+        "language": "Python",
         "commits": 7,
         "pull_requests": 0,
         "issues": 0,
@@ -19049,12 +19258,12 @@
         "owned_by_profile": false
       },
       {
-        "full_name": "iamvisheshsrivastava/AirKube",
-        "url": "https://github.com/iamvisheshsrivastava/AirKube",
-        "description": "Agentic MLOps prototype with LangGraph tools, Neo4j knowledge graphs, FastAPI inference and Airflow data pipelines.",
+        "full_name": "iamvisheshsrivastava/Smart_CSV_Toolkit",
+        "url": "https://github.com/iamvisheshsrivastava/Smart_CSV_Toolkit",
+        "description": "Streamlit app for LLM-assisted CSV cleaning, metadata inference, and multi-file merging, with guided decision-tree workflows.",
         "owner": "iamvisheshsrivastava",
         "is_fork": false,
-        "stars": 1,
+        "stars": 3,
         "language": "Python",
         "commits": 3,
         "pull_requests": 3,
@@ -19063,12 +19272,12 @@
         "owned_by_profile": false
       },
       {
-        "full_name": "iamvisheshsrivastava/Smart_CSV_Toolkit",
-        "url": "https://github.com/iamvisheshsrivastava/Smart_CSV_Toolkit",
-        "description": "Streamlit app for LLM-assisted CSV cleaning, metadata inference, and multi-file merging, with guided decision-tree workflows.",
+        "full_name": "iamvisheshsrivastava/AirKube",
+        "url": "https://github.com/iamvisheshsrivastava/AirKube",
+        "description": "Agentic MLOps prototype with LangGraph tools, Neo4j knowledge graphs, FastAPI inference and Airflow data pipelines.",
         "owner": "iamvisheshsrivastava",
         "is_fork": false,
-        "stars": 3,
+        "stars": 1,
         "language": "Python",
         "commits": 3,
         "pull_requests": 3,
@@ -19091,12 +19300,12 @@
         "owned_by_profile": false
       },
       {
-        "full_name": "iamvisheshsrivastava/ab-lab",
-        "url": "https://github.com/iamvisheshsrivastava/ab-lab",
-        "description": "Python experimentation toolkit: A/B simulations, power analysis, frequentist/Bayesian inference, CUPED and statistical guardrails.",
-        "owner": "iamvisheshsrivastava",
+        "full_name": "finos/open-resource-broker",
+        "url": "https://github.com/finos/open-resource-broker",
+        "description": "A unified API for orchestrating and provisioning compute capacity. Define what you need in a template, request it, track it and return it through a CLI, REST API, MCP server or native SDKs.",
+        "owner": "finos",
         "is_fork": false,
-        "stars": 1,
+        "stars": 22,
         "language": "Python",
         "commits": 2,
         "pull_requests": 4,
@@ -19105,12 +19314,12 @@
         "owned_by_profile": false
       },
       {
-        "full_name": "finos/open-resource-broker",
-        "url": "https://github.com/finos/open-resource-broker",
-        "description": "A unified API for orchestrating and provisioning compute capacity. Define what you need in a template, request it, track it and return it through a CLI, REST API, MCP server or native SDKs.",
-        "owner": "finos",
+        "full_name": "iamvisheshsrivastava/ab-lab",
+        "url": "https://github.com/iamvisheshsrivastava/ab-lab",
+        "description": "Python experimentation toolkit: A/B simulations, power analysis, frequentist/Bayesian inference, CUPED and statistical guardrails.",
+        "owner": "iamvisheshsrivastava",
         "is_fork": false,
-        "stars": 22,
+        "stars": 1,
         "language": "Python",
         "commits": 2,
         "pull_requests": 4,
@@ -19138,7 +19347,7 @@
         "description": "Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and Claude. REST API + knowledge graph + autonomous consolidation.",
         "owner": "doobidoo",
         "is_fork": false,
-        "stars": 2174,
+        "stars": 2176,
         "language": "Python",
         "commits": 2,
         "pull_requests": 3,
@@ -19208,13 +19417,41 @@
         "description": "AI phone assistant | open-source ",
         "owner": "Dpro-at",
         "is_fork": false,
-        "stars": 1097,
+        "stars": 1099,
         "language": "Python",
         "commits": 2,
         "pull_requests": 2,
         "issues": 0,
         "reviews": 0,
         "owned_by_profile": false
+      },
+      {
+        "full_name": "hamids-ai-automations/voicepilot-ai",
+        "url": "https://github.com/hamids-ai-automations/voicepilot-ai",
+        "description": "Open-source AI voice calling platform for automated outbound campaigns, 24/7 inbound AI receptionist, real-time lead scoring & RAG knowledge base. Next.js 16, TypeScript, Prisma & Tailwind CSS.",
+        "owner": "hamids-ai-automations",
+        "is_fork": false,
+        "stars": 0,
+        "language": "TypeScript",
+        "commits": 3,
+        "pull_requests": 0,
+        "issues": 0,
+        "reviews": 0,
+        "owned_by_profile": true
+      },
+      {
+        "full_name": "hamids-ai-automations/envscope",
+        "url": "https://github.com/hamids-ai-automations/envscope",
+        "description": "CLI that audits .env files against .env.example and a JSON schema without ever printing secrets. DevSecOps, Python.",
+        "owner": "hamids-ai-automations",
+        "is_fork": false,
+        "stars": 0,
+        "language": "Python",
+        "commits": 3,
+        "pull_requests": 0,
+        "issues": 0,
+        "reviews": 0,
+        "owned_by_profile": true
       },
       {
         "full_name": "hamids-ai-automations/seo-intelligence-ai",
@@ -19245,30 +19482,16 @@
         "owned_by_profile": true
       },
       {
-        "full_name": "hamids-ai-automations/envscope",
-        "url": "https://github.com/hamids-ai-automations/envscope",
-        "description": "CLI that audits .env files against .env.example and a JSON schema without ever printing secrets. DevSecOps, Python.",
-        "owner": "hamids-ai-automations",
+        "full_name": "supabase/supabase-py",
+        "url": "https://github.com/supabase/supabase-py",
+        "description": "Python Client for Supabase. Query Postgres from Flask, Django, FastAPI. Python user authentication, security policies, edge functions, file storage, and realtime data streaming.",
+        "owner": "supabase",
         "is_fork": false,
-        "stars": 0,
-        "language": "Python",
-        "commits": 3,
-        "pull_requests": 0,
-        "issues": 0,
-        "reviews": 0,
-        "owned_by_profile": true
-      },
-      {
-        "full_name": "adbar/trafilatura",
-        "url": "https://github.com/adbar/trafilatura",
-        "description": "Python & Command-line tool to gather text and metadata on the Web: Crawling, scraping, extraction, output as CSV, JSON, HTML, MD, TXT, XML",
-        "owner": "adbar",
-        "is_fork": false,
-        "stars": 7267,
+        "stars": 2643,
         "language": "Python",
         "commits": 1,
-        "pull_requests": 2,
-        "issues": 0,
+        "pull_requests": 1,
+        "issues": 1,
         "reviews": 0,
         "owned_by_profile": false
       },
@@ -19287,32 +19510,18 @@
         "owned_by_profile": false
       },
       {
-        "full_name": "supabase/supabase-py",
-        "url": "https://github.com/supabase/supabase-py",
-        "description": "Python Client for Supabase. Query Postgres from Flask, Django, FastAPI. Python user authentication, security policies, edge functions, file storage, and realtime data streaming.",
-        "owner": "supabase",
+        "full_name": "adbar/trafilatura",
+        "url": "https://github.com/adbar/trafilatura",
+        "description": "Python & Command-line tool to gather text and metadata on the Web: Crawling, scraping, extraction, output as CSV, JSON, HTML, MD, TXT, XML",
+        "owner": "adbar",
         "is_fork": false,
-        "stars": 2642,
+        "stars": 7273,
         "language": "Python",
         "commits": 1,
-        "pull_requests": 1,
-        "issues": 1,
-        "reviews": 0,
-        "owned_by_profile": false
-      },
-      {
-        "full_name": "hamids-ai-automations/conversionbridge",
-        "url": "https://github.com/hamids-ai-automations/conversionbridge",
-        "description": "Server-side conversion gateway for Meta Conversions API and Google Analytics 4 with privacy controls. Python, Firebase.",
-        "owner": "hamids-ai-automations",
-        "is_fork": false,
-        "stars": 0,
-        "language": "Python",
-        "commits": 2,
-        "pull_requests": 0,
+        "pull_requests": 2,
         "issues": 0,
         "reviews": 0,
-        "owned_by_profile": true
+        "owned_by_profile": false
       },
       {
         "full_name": "hamids-ai-automations/ai-marketing-portfolio-meta",
@@ -19322,6 +19531,20 @@
         "is_fork": false,
         "stars": 1,
         "language": "Astro",
+        "commits": 2,
+        "pull_requests": 0,
+        "issues": 0,
+        "reviews": 0,
+        "owned_by_profile": true
+      },
+      {
+        "full_name": "hamids-ai-automations/conversionbridge",
+        "url": "https://github.com/hamids-ai-automations/conversionbridge",
+        "description": "Server-side conversion gateway for Meta Conversions API and Google Analytics 4 with privacy controls. Python, Firebase.",
+        "owner": "hamids-ai-automations",
+        "is_fork": false,
+        "stars": 0,
+        "language": "Python",
         "commits": 2,
         "pull_requests": 0,
         "issues": 0,
@@ -19371,20 +19594,6 @@
         "owned_by_profile": true
       },
       {
-        "full_name": "hamids-ai-automations/ghl-servicepro-theme",
-        "url": "https://github.com/hamids-ai-automations/ghl-servicepro-theme",
-        "description": null,
-        "owner": "hamids-ai-automations",
-        "is_fork": false,
-        "stars": 0,
-        "language": "TypeScript",
-        "commits": 2,
-        "pull_requests": 0,
-        "issues": 0,
-        "reviews": 0,
-        "owned_by_profile": true
-      },
-      {
         "full_name": "hamids-ai-automations/searchpulse-ai",
         "url": "https://github.com/hamids-ai-automations/searchpulse-ai",
         "description": "Google Search Console intelligence: traffic-drop diagnostics, content decay detection and evidence-based SEO decisions. Python, FastAPI, pytest.",
@@ -19392,6 +19601,20 @@
         "is_fork": false,
         "stars": 0,
         "language": "Python",
+        "commits": 2,
+        "pull_requests": 0,
+        "issues": 0,
+        "reviews": 0,
+        "owned_by_profile": true
+      },
+      {
+        "full_name": "hamids-ai-automations/ghl-servicepro-theme",
+        "url": "https://github.com/hamids-ai-automations/ghl-servicepro-theme",
+        "description": null,
+        "owner": "hamids-ai-automations",
+        "is_fork": false,
+        "stars": 0,
+        "language": "TypeScript",
         "commits": 2,
         "pull_requests": 0,
         "issues": 0,
@@ -19419,34 +19642,6 @@
         "owner": "viniciusscience",
         "is_fork": false,
         "stars": 41,
-        "language": "Python",
-        "commits": 1,
-        "pull_requests": 1,
-        "issues": 0,
-        "reviews": 0,
-        "owned_by_profile": false
-      },
-      {
-        "full_name": "pygrpc/pygrpc-native",
-        "url": "https://github.com/pygrpc/pygrpc-native",
-        "description": "Drop-in grpcio server with HTTP/2 and gRPC in Rust, outside the GIL. Your servicers stay in Python.",
-        "owner": "pygrpc",
-        "is_fork": false,
-        "stars": 9,
-        "language": "Python",
-        "commits": 1,
-        "pull_requests": 1,
-        "issues": 0,
-        "reviews": 0,
-        "owned_by_profile": false
-      },
-      {
-        "full_name": "laaielichter/Gulliver",
-        "url": "https://github.com/laaielichter/Gulliver",
-        "description": "Test on tiny data before you run on giant data. MCP server + CLI that gives AI agents a dress rehearsal for SQL: cost preflight, scale lint with auto-fix, rehearse on 1% → 10%, predict 100%, run only within budget. DuckDB, Postgres, BigQuery, Snowflake. Local-first, MIT.",
-        "owner": "laaielichter",
-        "is_fork": false,
-        "stars": 2,
         "language": "Python",
         "commits": 1,
         "pull_requests": 1,
@@ -19483,20 +19678,6 @@
         "owned_by_profile": false
       },
       {
-        "full_name": "connabyss/bite",
-        "url": "https://github.com/connabyss/bite",
-        "description": "Checks whether commits that say \"fixed\" are guarded by a test: it takes each fix back out and reruns your tests. Free, no API key.",
-        "owner": "connabyss",
-        "is_fork": false,
-        "stars": 3,
-        "language": "Python",
-        "commits": 1,
-        "pull_requests": 1,
-        "issues": 0,
-        "reviews": 0,
-        "owned_by_profile": false
-      },
-      {
         "full_name": "cfgaudit/cfgaudit",
         "url": "https://github.com/cfgaudit/cfgaudit",
         "description": "Static security auditor for AI-agent configuration: Claude Code, MCP servers, Cursor, Codex, Copilot, Gemini CLI and more. SARIF output, OWASP LLM Top 10 mapping.",
@@ -19511,6 +19692,20 @@
         "owned_by_profile": false
       },
       {
+        "full_name": "pygrpc/pygrpc-native",
+        "url": "https://github.com/pygrpc/pygrpc-native",
+        "description": "Drop-in grpcio server with HTTP/2 and gRPC in Rust, outside the GIL. Your servicers stay in Python.",
+        "owner": "pygrpc",
+        "is_fork": false,
+        "stars": 9,
+        "language": "Python",
+        "commits": 1,
+        "pull_requests": 1,
+        "issues": 0,
+        "reviews": 0,
+        "owned_by_profile": false
+      },
+      {
         "full_name": "VOLPAROSSA/volparossa-code",
         "url": "https://github.com/VOLPAROSSA/volparossa-code",
         "description": "Open-source coding assistant integrating OpenCode with VOLPAROSSA's Decentralized Intelligent Cooperative Network (DICN). Designed to read, edit and test code through cooperating agents and shared intelligence. Editor integrations start with VS Code and VSCodium. Under active development.",
@@ -19518,6 +19713,34 @@
         "is_fork": false,
         "stars": 0,
         "language": "JavaScript",
+        "commits": 1,
+        "pull_requests": 1,
+        "issues": 0,
+        "reviews": 0,
+        "owned_by_profile": false
+      },
+      {
+        "full_name": "connabyss/bite",
+        "url": "https://github.com/connabyss/bite",
+        "description": "Checks whether commits that say \"fixed\" are guarded by a test: it takes each fix back out and reruns your tests. Free, no API key.",
+        "owner": "connabyss",
+        "is_fork": false,
+        "stars": 3,
+        "language": "Python",
+        "commits": 1,
+        "pull_requests": 1,
+        "issues": 0,
+        "reviews": 0,
+        "owned_by_profile": false
+      },
+      {
+        "full_name": "laaielichter/Gulliver",
+        "url": "https://github.com/laaielichter/Gulliver",
+        "description": "Test on tiny data before you run on giant data. MCP server + CLI that gives AI agents a dress rehearsal for SQL: cost preflight, scale lint with auto-fix, rehearse on 1% → 10%, predict 100%, run only within budget. DuckDB, Postgres, BigQuery, Snowflake. Local-first, MIT.",
+        "owner": "laaielichter",
+        "is_fork": false,
+        "stars": 2,
+        "language": "Python",
         "commits": 1,
         "pull_requests": 1,
         "issues": 0,
@@ -19595,27 +19818,13 @@
         "owned_by_profile": true
       },
       {
-        "full_name": "hamids-ai-automations/dynamic-schema-generator",
-        "url": "https://github.com/hamids-ai-automations/dynamic-schema-generator",
-        "description": "Dynamic Schema Generator for WordPress: Automated, accurate JSON-LD Schema.org structured data engine with Elementor integration.",
+        "full_name": "hamids-ai-automations/gemini-agent-reliability-kit",
+        "url": "https://github.com/hamids-ai-automations/gemini-agent-reliability-kit",
+        "description": "Offline-first reliability harness for Gemini tool-calling agents: schema, tool choice, argument contracts, retry telemetry, latency and cost report cards.",
         "owner": "hamids-ai-automations",
         "is_fork": false,
         "stars": 0,
-        "language": "PHP",
-        "commits": 1,
-        "pull_requests": 0,
-        "issues": 0,
-        "reviews": 0,
-        "owned_by_profile": true
-      },
-      {
-        "full_name": "hamids-ai-automations/restock-radar",
-        "url": "https://github.com/hamids-ai-automations/restock-radar",
-        "description": "Shopify app for back-in-stock alerts and preorder recovery",
-        "owner": "hamids-ai-automations",
-        "is_fork": false,
-        "stars": 1,
-        "language": "JavaScript",
+        "language": "Python",
         "commits": 1,
         "pull_requests": 0,
         "issues": 0,
@@ -19637,13 +19846,27 @@
         "owned_by_profile": true
       },
       {
-        "full_name": "hamids-ai-automations/gemini-agent-reliability-kit",
-        "url": "https://github.com/hamids-ai-automations/gemini-agent-reliability-kit",
-        "description": "Offline-first reliability harness for Gemini tool-calling agents: schema, tool choice, argument contracts, retry telemetry, latency and cost report cards.",
+        "full_name": "hamids-ai-automations/restock-radar",
+        "url": "https://github.com/hamids-ai-automations/restock-radar",
+        "description": "Shopify app for back-in-stock alerts and preorder recovery",
+        "owner": "hamids-ai-automations",
+        "is_fork": false,
+        "stars": 1,
+        "language": "JavaScript",
+        "commits": 1,
+        "pull_requests": 0,
+        "issues": 0,
+        "reviews": 0,
+        "owned_by_profile": true
+      },
+      {
+        "full_name": "hamids-ai-automations/dynamic-schema-generator",
+        "url": "https://github.com/hamids-ai-automations/dynamic-schema-generator",
+        "description": "Dynamic Schema Generator for WordPress: Automated, accurate JSON-LD Schema.org structured data engine with Elementor integration.",
         "owner": "hamids-ai-automations",
         "is_fork": false,
         "stars": 0,
-        "language": "Python",
+        "language": "PHP",
         "commits": 1,
         "pull_requests": 0,
         "issues": 0,
@@ -19974,8 +20197,8 @@
       }
     ],
     "window": {
-      "from": "2025-12-01T06:53:57Z",
-      "to": "2026-12-01T06:53:57Z"
+      "from": "2025-12-01T19:45:37Z",
+      "to": "2026-12-01T19:45:37Z"
     }
   },
   "external_links": [
@@ -19990,6 +20213,7 @@
         "repository_homepage"
       ],
       "related_resources": [
+        "hamids-ai-automations/voicepilot-ai",
         "hamids-ai-automations/marvis-portfolio",
         "hamids-ai-automations/github-profile-master-record",
         "hamids-ai-automations/hamids-ai-automations",
@@ -20140,6 +20364,7 @@
         "repository_readme_link"
       ],
       "related_resources": [
+        "hamids-ai-automations/voicepilot-ai",
         "hamids-ai-automations/marvis-portfolio",
         "hamids-ai-automations/hamids-ai-automations",
         "hamids-ai-automations/marvis-streamlit-dashboard",
@@ -20171,19 +20396,108 @@
       "verified": null
     },
     {
-      "url": "http://localhost:3000",
+      "url": "https://nextjs.org",
       "type": "website",
       "relationships": [
         "repository_readme_link"
       ],
       "related_resources": [
-        "hamids-ai-automations/marvis-portfolio",
+        "hamids-ai-automations/voicepilot-ai",
         "hamids-ai-automations/servicenow-ultimate-mcp",
-        "hamids-ai-automations/ghl-devops-toolkit",
-        "hamids-ai-automations/nexgen-financial-experts",
-        "hamids-ai-automations/markline"
+        "hamids-ai-automations/ghl-devops-toolkit"
       ],
-      "source": "README of hamids-ai-automations/marvis-portfolio",
+      "source": "README of hamids-ai-automations/voicepilot-ai",
+      "verified": null
+    },
+    {
+      "url": "https://react.dev",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/voicepilot-ai",
+        "hamids-ai-automations/ghl-devops-toolkit",
+        "hamids-ai-automations/simple_invoicing"
+      ],
+      "source": "README of hamids-ai-automations/voicepilot-ai",
+      "verified": null
+    },
+    {
+      "url": "https://www.typescriptlang.org",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/voicepilot-ai",
+        "hamids-ai-automations/servicenow-ultimate-mcp",
+        "hamids-ai-automations/ghl-devops-toolkit"
+      ],
+      "source": "README of hamids-ai-automations/voicepilot-ai",
+      "verified": null
+    },
+    {
+      "url": "https://www.prisma.io",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/voicepilot-ai",
+        "hamids-ai-automations/ghl-devops-toolkit"
+      ],
+      "source": "README of hamids-ai-automations/voicepilot-ai",
+      "verified": null
+    },
+    {
+      "url": "https://tailwindcss.com",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/voicepilot-ai",
+        "hamids-ai-automations/ghl-devops-toolkit"
+      ],
+      "source": "README of hamids-ai-automations/voicepilot-ai",
+      "verified": null
+    },
+    {
+      "url": "https://ui.shadcn.com",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/voicepilot-ai",
+        "hamids-ai-automations/ghl-devops-toolkit"
+      ],
+      "source": "README of hamids-ai-automations/voicepilot-ai",
+      "verified": null
+    },
+    {
+      "url": "https://bun.sh",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/voicepilot-ai"
+      ],
+      "source": "README of hamids-ai-automations/voicepilot-ai",
+      "verified": null
+    },
+    {
+      "url": "http://localhost:3000**",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/voicepilot-ai"
+      ],
+      "source": "README of hamids-ai-automations/voicepilot-ai",
       "verified": null
     },
     {
@@ -20220,6 +20534,22 @@
         "hamids-ai-automations/proeventsolutions-pk"
       ],
       "source": "README of hamids-ai-automations/proeventsolutions-pk",
+      "verified": null
+    },
+    {
+      "url": "http://localhost:3000",
+      "type": "website",
+      "relationships": [
+        "repository_readme_link"
+      ],
+      "related_resources": [
+        "hamids-ai-automations/marvis-portfolio",
+        "hamids-ai-automations/servicenow-ultimate-mcp",
+        "hamids-ai-automations/ghl-devops-toolkit",
+        "hamids-ai-automations/nexgen-financial-experts",
+        "hamids-ai-automations/markline"
+      ],
+      "source": "README of hamids-ai-automations/marvis-portfolio",
       "verified": null
     },
     {
@@ -20554,32 +20884,6 @@
       "verified": null
     },
     {
-      "url": "https://nextjs.org",
-      "type": "website",
-      "relationships": [
-        "repository_readme_link"
-      ],
-      "related_resources": [
-        "hamids-ai-automations/servicenow-ultimate-mcp",
-        "hamids-ai-automations/ghl-devops-toolkit"
-      ],
-      "source": "README of hamids-ai-automations/servicenow-ultimate-mcp",
-      "verified": null
-    },
-    {
-      "url": "https://www.typescriptlang.org",
-      "type": "website",
-      "relationships": [
-        "repository_readme_link"
-      ],
-      "related_resources": [
-        "hamids-ai-automations/servicenow-ultimate-mcp",
-        "hamids-ai-automations/ghl-devops-toolkit"
-      ],
-      "source": "README of hamids-ai-automations/servicenow-ultimate-mcp",
-      "verified": null
-    },
-    {
       "url": "https://modelcontextprotocol.io",
       "type": "website",
       "relationships": [
@@ -20627,55 +20931,6 @@
         "hamids-ai-automations/shopify-growth-mcp"
       ],
       "source": "README of hamids-ai-automations/shopify-growth-mcp",
-      "verified": null
-    },
-    {
-      "url": "https://www.prisma.io",
-      "type": "website",
-      "relationships": [
-        "repository_readme_link"
-      ],
-      "related_resources": [
-        "hamids-ai-automations/ghl-devops-toolkit"
-      ],
-      "source": "README of hamids-ai-automations/ghl-devops-toolkit",
-      "verified": null
-    },
-    {
-      "url": "https://react.dev",
-      "type": "website",
-      "relationships": [
-        "repository_readme_link"
-      ],
-      "related_resources": [
-        "hamids-ai-automations/ghl-devops-toolkit",
-        "hamids-ai-automations/simple_invoicing"
-      ],
-      "source": "README of hamids-ai-automations/ghl-devops-toolkit",
-      "verified": null
-    },
-    {
-      "url": "https://tailwindcss.com",
-      "type": "website",
-      "relationships": [
-        "repository_readme_link"
-      ],
-      "related_resources": [
-        "hamids-ai-automations/ghl-devops-toolkit"
-      ],
-      "source": "README of hamids-ai-automations/ghl-devops-toolkit",
-      "verified": null
-    },
-    {
-      "url": "https://ui.shadcn.com",
-      "type": "website",
-      "relationships": [
-        "repository_readme_link"
-      ],
-      "related_resources": [
-        "hamids-ai-automations/ghl-devops-toolkit"
-      ],
-      "source": "README of hamids-ai-automations/ghl-devops-toolkit",
       "verified": null
     },
     {
@@ -30518,28 +30773,28 @@
       "name": "Python",
       "category": "language",
       "total_bytes": 343681030,
-      "percentage": 68.37,
+      "percentage": 68.31,
       "repository_count": 87
     },
     {
       "name": "TypeScript",
       "category": "language",
-      "total_bytes": 96779565,
-      "percentage": 19.25,
-      "repository_count": 30
+      "total_bytes": 97123952,
+      "percentage": 19.3,
+      "repository_count": 31
     },
     {
       "name": "JavaScript",
       "category": "language",
-      "total_bytes": 18221218,
+      "total_bytes": 18222979,
       "percentage": 3.62,
-      "repository_count": 45
+      "repository_count": 46
     },
     {
       "name": "HTML",
       "category": "language",
-      "total_bytes": 10923480,
-      "percentage": 2.17,
+      "total_bytes": 10998378,
+      "percentage": 2.19,
       "repository_count": 36
     },
     {
@@ -30573,9 +30828,9 @@
     {
       "name": "CSS",
       "category": "language",
-      "total_bytes": 2190520,
+      "total_bytes": 2195433,
       "percentage": 0.44,
-      "repository_count": 29
+      "repository_count": 30
     },
     {
       "name": "MDX",
@@ -31029,6 +31284,28 @@
       ]
     },
     {
+      "name": "Next.js",
+      "category": "framework",
+      "total_bytes": null,
+      "percentage": null,
+      "repository_count": 13,
+      "repositories": [
+        "Tel-Agent",
+        "flimanalyzer",
+        "ghl-devops-toolkit",
+        "ghl-servicepro-theme",
+        "markline",
+        "marvis-portfolio",
+        "mcp-memory-service",
+        "meho",
+        "nexgen-financial-experts",
+        "open-resource-broker",
+        "protean",
+        "servicenow-ultimate-mcp",
+        "voicepilot-ai"
+      ]
+    },
+    {
       "name": "Streamlit",
       "category": "framework",
       "total_bytes": null,
@@ -31051,32 +31328,11 @@
       ]
     },
     {
-      "name": "Next.js",
-      "category": "framework",
-      "total_bytes": null,
-      "percentage": null,
-      "repository_count": 12,
-      "repositories": [
-        "Tel-Agent",
-        "flimanalyzer",
-        "ghl-devops-toolkit",
-        "ghl-servicepro-theme",
-        "markline",
-        "marvis-portfolio",
-        "mcp-memory-service",
-        "meho",
-        "nexgen-financial-experts",
-        "open-resource-broker",
-        "protean",
-        "servicenow-ultimate-mcp"
-      ]
-    },
-    {
       "name": "React",
       "category": "framework",
       "total_bytes": null,
       "percentage": null,
-      "repository_count": 11,
+      "repository_count": 12,
       "repositories": [
         "agent-swarm",
         "firebase-ai-starter-kit",
@@ -31088,7 +31344,8 @@
         "open-resource-broker",
         "restock-radar",
         "servicenow-ultimate-mcp",
-        "simple_invoicing"
+        "simple_invoicing",
+        "voicepilot-ai"
       ]
     },
     {
@@ -31177,6 +31434,21 @@
       ]
     },
     {
+      "name": "Tailwind CSS",
+      "category": "framework",
+      "total_bytes": null,
+      "percentage": null,
+      "repository_count": 6,
+      "repositories": [
+        "ghl-devops-toolkit",
+        "ghl-servicepro-theme",
+        "marvis-portfolio",
+        "nexgen-financial-experts",
+        "servicenow-ultimate-mcp",
+        "voicepilot-ai"
+      ]
+    },
+    {
       "name": "Anthropic API",
       "category": "framework",
       "total_bytes": null,
@@ -31189,20 +31461,6 @@
         "pyrite",
         "rai-toolkit",
         "sentryward"
-      ]
-    },
-    {
-      "name": "Tailwind CSS",
-      "category": "framework",
-      "total_bytes": null,
-      "percentage": null,
-      "repository_count": 5,
-      "repositories": [
-        "ghl-devops-toolkit",
-        "ghl-servicepro-theme",
-        "marvis-portfolio",
-        "nexgen-financial-experts",
-        "servicenow-ultimate-mcp"
       ]
     },
     {
@@ -32946,16 +33204,93 @@
         }
       },
       "detected_at": "2026-12-01T06:54:06+00:00"
+    },
+    {
+      "type": "repository_added",
+      "resource": "hamids-ai-automations/voicepilot-ai",
+      "url": "https://github.com/hamids-ai-automations/voicepilot-ai",
+      "summary": "New repository discovered: hamids-ai-automations/voicepilot-ai",
+      "fields": {},
+      "detected_at": "2026-12-01T19:45:47+00:00"
+    },
+    {
+      "type": "repository_updated",
+      "resource": "hamids-ai-automations/proeventsolutions-pk",
+      "url": "https://github.com/hamids-ai-automations/proeventsolutions-pk",
+      "summary": "hamids-ai-automations/proeventsolutions-pk updated: languages, pushed_at",
+      "fields": {
+        "pushed_at": {
+          "old": "2026-12-01T00:07:30Z",
+          "new": "2026-12-01T08:21:06Z"
+        },
+        "languages": {
+          "old": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Python"
+          ],
+          "new": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Python"
+          ]
+        }
+      },
+      "detected_at": "2026-12-01T19:45:47+00:00"
+    },
+    {
+      "type": "repository_updated",
+      "resource": "hamids-ai-automations/marvis-portfolio",
+      "url": "https://github.com/hamids-ai-automations/marvis-portfolio",
+      "summary": "hamids-ai-automations/marvis-portfolio updated: pushed_at",
+      "fields": {
+        "pushed_at": {
+          "old": "2026-12-01T04:02:18Z",
+          "new": "2026-12-01T06:54:25Z"
+        }
+      },
+      "detected_at": "2026-12-01T19:45:47+00:00"
+    },
+    {
+      "type": "repository_updated",
+      "resource": "hamids-ai-automations/github-profile-master-record",
+      "url": "https://github.com/hamids-ai-automations/github-profile-master-record",
+      "summary": "hamids-ai-automations/github-profile-master-record updated: pushed_at, readme",
+      "fields": {
+        "pushed_at": {
+          "old": "2026-11-30T15:27:16Z",
+          "new": "2026-12-01T06:54:07Z"
+        },
+        "readme": {
+          "old": 9808,
+          "new": 9908
+        }
+      },
+      "detected_at": "2026-12-01T19:45:47+00:00"
+    },
+    {
+      "type": "external_links_added",
+      "resource": "external_links",
+      "summary": "2 new external link(s) discovered.",
+      "fields": {
+        "added": [
+          "http://localhost:3000**",
+          "https://bun.sh"
+        ]
+      },
+      "detected_at": "2026-12-01T19:45:47+00:00"
     }
   ],
   "data_quality": {
-    "total_repositories_discovered": 106,
-    "total_repositories_documented": 104,
-    "documentation_coverage_percent": 98.11,
+    "total_repositories_discovered": 107,
+    "total_repositories_documented": 105,
+    "documentation_coverage_percent": 98.13,
     "repositories_without_description": 7,
-    "total_projects": 106,
+    "total_projects": 107,
     "total_contributions": 171,
-    "total_external_links": 856,
+    "total_external_links": 858,
     "total_gists": 0,
     "total_releases": 7,
     "total_packages": 0,
@@ -32973,6 +33308,6 @@
     ],
     "validation_errors": 0,
     "validation_warnings": 2,
-    "last_validated": "2026-12-01T06:54:06+00:00"
+    "last_validated": "2026-12-01T19:45:47+00:00"
   }
 }

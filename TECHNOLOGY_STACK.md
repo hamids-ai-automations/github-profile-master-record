@@ -6,15 +6,15 @@ Derived from repository language byte counts and dependency files.
 
 | Language | Bytes | Share | Repositories |
 | --- | --- | --- | --- |
-| Python | 343681030 | 68.37% | 87 |
-| TypeScript | 96779565 | 19.25% | 30 |
-| JavaScript | 18221218 | 3.62% | 45 |
-| HTML | 10923480 | 2.17% | 36 |
+| Python | 343681030 | 68.31% | 87 |
+| TypeScript | 97123952 | 19.3% | 31 |
+| JavaScript | 18222979 | 3.62% | 46 |
+| HTML | 10998378 | 2.19% | 36 |
 | Go | 8598365 | 1.71% | 7 |
 | PHP | 5011706 | 1.0% | 4 |
 | Vue | 4329562 | 0.86% | 3 |
 | Shell | 3056638 | 0.61% | 34 |
-| CSS | 2190520 | 0.44% | 29 |
+| CSS | 2195433 | 0.44% | 30 |
 | MDX | 1922688 | 0.38% | 2 |
 | Swift | 1922018 | 0.38% | 1 |
 | TLA | 962792 | 0.19% | 2 |
@@ -66,16 +66,16 @@ Derived from repository language byte counts and dependency files.
 | MCP | 22 |
 | NumPy | 20 |
 | requests | 17 |
+| Next.js | 13 |
 | Streamlit | 13 |
-| Next.js | 12 |
-| React | 11 |
+| React | 12 |
 | OpenAI API | 10 |
 | SQLAlchemy | 8 |
 | Express | 8 |
 | BeautifulSoup | 7 |
 | LangChain | 7 |
+| Tailwind CSS | 6 |
 | Anthropic API | 6 |
-| Tailwind CSS | 5 |
 | Firebase | 4 |
 | Flask | 4 |
 | Google APIs | 3 |

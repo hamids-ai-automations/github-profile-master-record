@@ -86,11 +86,11 @@ Active — last push 2026-11-28
 
 ## Related projects
 
+- hamids-ai-automations/voicepilot-ai
 - hamids-ai-automations/marvis-portfolio
 - hamids-ai-automations/ghl-servicepro-theme
 - hamids-ai-automations/servicenow-ultimate-mcp
 - hamids-ai-automations/shopify-growth-mcp
-- hamids-ai-automations/ghl-devops-toolkit
 
 ## Known issues and limitations
 

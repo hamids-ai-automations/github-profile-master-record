@@ -6,10 +6,10 @@ Derived from repository language byte counts and dependency files.
 
 | Language | Bytes | Share | Repositories |
 | --- | --- | --- | --- |
-| Python | 343681030 | 68.38% | 87 |
-| TypeScript | 96779565 | 19.26% | 30 |
-| JavaScript | 18221218 | 3.63% | 45 |
-| HTML | 10849339 | 2.16% | 36 |
+| Python | 343681030 | 68.37% | 87 |
+| TypeScript | 96779565 | 19.25% | 30 |
+| JavaScript | 18221218 | 3.62% | 45 |
+| HTML | 10923480 | 2.17% | 36 |
 | Go | 8598365 | 1.71% | 7 |
 | PHP | 5011706 | 1.0% | 4 |
 | Vue | 4329562 | 0.86% | 3 |

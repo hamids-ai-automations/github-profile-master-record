@@ -1,7 +1,7 @@
 {
   "full_name": "connabyss/bite",
   "url": "https://github.com/connabyss/bite",
-  "description": "Checks whether the \"fixed\" in your AI coding agent's commits is true. It takes each fix back out and runs your tests. Free, with no key.",
+  "description": "Checks whether commits that say \"fixed\" are guarded by a test: it takes each fix back out and reruns your tests. Free, no API key.",
   "owner": "connabyss",
   "is_fork": false,
   "stars": 3,

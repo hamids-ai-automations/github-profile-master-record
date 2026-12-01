@@ -207,6 +207,42 @@
     "verified": null
   },
   {
+    "url": "https://proeventsolutions.pk",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/proeventsolutions-pk"
+    ],
+    "source": "README of hamids-ai-automations/proeventsolutions-pk",
+    "verified": null
+  },
+  {
+    "url": "https://wa.me/923074647635",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/proeventsolutions-pk"
+    ],
+    "source": "README of hamids-ai-automations/proeventsolutions-pk",
+    "verified": null
+  },
+  {
+    "url": "https://wa.me/923074647635`",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/proeventsolutions-pk"
+    ],
+    "source": "README of hamids-ai-automations/proeventsolutions-pk",
+    "verified": null
+  },
+  {
     "url": "https://fb-ai-starter-kit.web.app",
     "type": "live_site",
     "relationships": [
@@ -422,42 +458,6 @@
       "hamids-ai-automations/github-profile-master-record"
     ],
     "source": "README of hamids-ai-automations/github-profile-master-record",
-    "verified": null
-  },
-  {
-    "url": "https://proeventsolutions.pk",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/proeventsolutions-pk"
-    ],
-    "source": "README of hamids-ai-automations/proeventsolutions-pk",
-    "verified": null
-  },
-  {
-    "url": "https://wa.me/923074647635",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/proeventsolutions-pk"
-    ],
-    "source": "README of hamids-ai-automations/proeventsolutions-pk",
-    "verified": null
-  },
-  {
-    "url": "https://wa.me/923074647635`",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/proeventsolutions-pk"
-    ],
-    "source": "README of hamids-ai-automations/proeventsolutions-pk",
     "verified": null
   },
   {

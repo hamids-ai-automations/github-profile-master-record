@@ -1,6 +1,6 @@
 # Muhammad Hamid — GitHub Master Record
 
-> Single source of truth for the complete GitHub history of [@hamids-ai-automations](https://github.com/hamids-ai-automations). **Last synchronized:** 2026-11-30T15:27:13+00:00
+> Single source of truth for the complete GitHub history of [@hamids-ai-automations](https://github.com/hamids-ai-automations). **Last synchronized:** 2026-12-01T06:54:06+00:00
 
 AI Automation Engineer | MCP servers, agent evals and permission-gated automation | Python. Building open-source agent tooling for real business systems.
 
@@ -24,13 +24,13 @@ AI Automation Engineer | MCP servers, agent evals and permission-gated automatio
 
 ## Main technologies
 
-Python (68.38%), TypeScript (19.26%), JavaScript (3.63%), HTML (2.16%), Go (1.71%), PHP (1.0%), Vue (0.86%), Shell (0.61%)
+Python (68.37%), TypeScript (19.25%), JavaScript (3.62%), HTML (2.17%), Go (1.71%), PHP (1.0%), Vue (0.86%), Shell (0.61%)
 
 ## Important projects
 
 | Repository | Description | Language | Stars | Forks | Status | Last push |
 | --- | --- | --- | --- | --- | --- | --- |
-| [marvis-portfolio](https://github.com/hamids-ai-automations/marvis-portfolio) | Automated GitHub-driven portfolio for Muhammad Hamid — AI Automation Engineer. Static site generated from github-profile-master-record and deployed to Firebase Hosting. | TypeScript | 1 | 0 | active | 2026-11-30 |
+| [marvis-portfolio](https://github.com/hamids-ai-automations/marvis-portfolio) | Automated GitHub-driven portfolio for Muhammad Hamid — AI Automation Engineer. Static site generated from github-profile-master-record and deployed to Firebase Hosting. | TypeScript | 1 | 0 | active | 2026-12-01 |
 | [github-profile-master-record](https://github.com/hamids-ai-automations/github-profile-master-record) | Permanent, automatically synchronized master record of the hamids-ai-automations GitHub profile | Python | 1 | 0 | active | 2026-11-30 |
 | [hamids-ai-automations](https://github.com/hamids-ai-automations/hamids-ai-automations) | AI Automation Engineer building open-source agentic systems: MCP servers, eval harnesses, Python automation and API integrations. Portfolio: marvis.web.app | - | 1 | 0 | active | 2026-11-29 |
 | [servicenow-ultimate-mcp](https://github.com/hamids-ai-automations/servicenow-ultimate-mcp) | Enterprise operations console and reference control plane for the ServiceNow Ultimate MCP server - ITSM, CMDB, workflows, analytics and an LLM-powered natural-language query console. | TypeScript | 1 | 0 | active | 2026-11-24 |
@@ -84,15 +84,16 @@ python automation/validate.py                 # full gate: schema, links, tests
 ## Latest changes in this sync
 
 - **repository_updated** — hamids-ai-automations/marvis-portfolio updated: pushed_at
+- **repository_updated** — hamids-ai-automations/proeventsolutions-pk updated: languages, pushed_at
 - **repository_updated** — hamids-ai-automations/github-profile-master-record updated: pushed_at, readme
 
 ## Recently pushed repositories
 
 | Repository | Last push | Language |
 | --- | --- | --- |
-| [marvis-portfolio](https://github.com/hamids-ai-automations/marvis-portfolio) | 2026-11-30 | TypeScript |
+| [marvis-portfolio](https://github.com/hamids-ai-automations/marvis-portfolio) | 2026-12-01 | TypeScript |
+| [proeventsolutions-pk](https://github.com/hamids-ai-automations/proeventsolutions-pk) | 2026-12-01 | HTML |
 | [github-profile-master-record](https://github.com/hamids-ai-automations/github-profile-master-record) | 2026-11-30 | Python |
-| [proeventsolutions-pk](https://github.com/hamids-ai-automations/proeventsolutions-pk) | 2026-11-30 | HTML |
 | [hamids-ai-automations](https://github.com/hamids-ai-automations/hamids-ai-automations) | 2026-11-29 | - |
 | [marvis-commerce-os](https://github.com/hamids-ai-automations/marvis-commerce-os) | 2026-11-28 | - |
 | [marvis-streamlit-dashboard](https://github.com/hamids-ai-automations/marvis-streamlit-dashboard) | 2026-11-28 | Python |
@@ -117,7 +118,7 @@ python automation/validate.py                 # full gate: schema, links, tests
 | unavailable sources | ['packages unavailable: HTTP 422 for https://api.github.com/users/hamids-ai-automations/packages?package_type=pypi: {"message":"The package_type parameter is invalid.","documentation_url":"https://docs.github.com/rest/packages/packages#list-packages-for-a-user","status":"422"}'] |
 | validation errors | 0 |
 | validation warnings | 2 |
-| last validated | 2026-11-30T15:27:13+00:00 |
+| last validated | 2026-12-01T06:54:06+00:00 |
 
 ## Documentation map
 

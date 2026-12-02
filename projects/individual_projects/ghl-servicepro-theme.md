@@ -92,8 +92,8 @@ Active — last push 2026-11-25
 
 ## Related projects
 
-- hamids-ai-automations/voicepilot-ai
 - hamids-ai-automations/marvis-portfolio
+- hamids-ai-automations/voicepilot-ai
 - hamids-ai-automations/firebase-ai-starter-kit
 - hamids-ai-automations/servicenow-ultimate-mcp
 - hamids-ai-automations/shopify-growth-mcp

@@ -10,9 +10,9 @@
       "repository_homepage"
     ],
     "related_resources": [
-      "hamids-ai-automations/voicepilot-ai",
       "hamids-ai-automations/marvis-portfolio",
       "hamids-ai-automations/github-profile-master-record",
+      "hamids-ai-automations/voicepilot-ai",
       "hamids-ai-automations/hamids-ai-automations",
       "hamids-ai-automations/marvis-streamlit-dashboard",
       "hamids-ai-automations/agentshield-ai",
@@ -161,8 +161,8 @@
       "repository_readme_link"
     ],
     "related_resources": [
-      "hamids-ai-automations/voicepilot-ai",
       "hamids-ai-automations/marvis-portfolio",
+      "hamids-ai-automations/voicepilot-ai",
       "hamids-ai-automations/hamids-ai-automations",
       "hamids-ai-automations/marvis-streamlit-dashboard",
       "hamids-ai-automations/firebase-ai-starter-kit",
@@ -190,147 +190,6 @@
     ],
     "related_resources": [],
     "source": "profile README",
-    "verified": null
-  },
-  {
-    "url": "https://nextjs.org",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/voicepilot-ai",
-      "hamids-ai-automations/servicenow-ultimate-mcp",
-      "hamids-ai-automations/ghl-devops-toolkit"
-    ],
-    "source": "README of hamids-ai-automations/voicepilot-ai",
-    "verified": null
-  },
-  {
-    "url": "https://react.dev",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/voicepilot-ai",
-      "hamids-ai-automations/ghl-devops-toolkit",
-      "hamids-ai-automations/simple_invoicing"
-    ],
-    "source": "README of hamids-ai-automations/voicepilot-ai",
-    "verified": null
-  },
-  {
-    "url": "https://www.typescriptlang.org",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/voicepilot-ai",
-      "hamids-ai-automations/servicenow-ultimate-mcp",
-      "hamids-ai-automations/ghl-devops-toolkit"
-    ],
-    "source": "README of hamids-ai-automations/voicepilot-ai",
-    "verified": null
-  },
-  {
-    "url": "https://www.prisma.io",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/voicepilot-ai",
-      "hamids-ai-automations/ghl-devops-toolkit"
-    ],
-    "source": "README of hamids-ai-automations/voicepilot-ai",
-    "verified": null
-  },
-  {
-    "url": "https://tailwindcss.com",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/voicepilot-ai",
-      "hamids-ai-automations/ghl-devops-toolkit"
-    ],
-    "source": "README of hamids-ai-automations/voicepilot-ai",
-    "verified": null
-  },
-  {
-    "url": "https://ui.shadcn.com",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/voicepilot-ai",
-      "hamids-ai-automations/ghl-devops-toolkit"
-    ],
-    "source": "README of hamids-ai-automations/voicepilot-ai",
-    "verified": null
-  },
-  {
-    "url": "https://bun.sh",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/voicepilot-ai"
-    ],
-    "source": "README of hamids-ai-automations/voicepilot-ai",
-    "verified": null
-  },
-  {
-    "url": "http://localhost:3000**",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/voicepilot-ai"
-    ],
-    "source": "README of hamids-ai-automations/voicepilot-ai",
-    "verified": null
-  },
-  {
-    "url": "https://proeventsolutions.pk",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/proeventsolutions-pk"
-    ],
-    "source": "README of hamids-ai-automations/proeventsolutions-pk",
-    "verified": null
-  },
-  {
-    "url": "https://wa.me/923074647635",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/proeventsolutions-pk"
-    ],
-    "source": "README of hamids-ai-automations/proeventsolutions-pk",
-    "verified": null
-  },
-  {
-    "url": "https://wa.me/923074647635`",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/proeventsolutions-pk"
-    ],
-    "source": "README of hamids-ai-automations/proeventsolutions-pk",
     "verified": null
   },
   {
@@ -565,6 +424,147 @@
       "hamids-ai-automations/github-profile-master-record"
     ],
     "source": "README of hamids-ai-automations/github-profile-master-record",
+    "verified": null
+  },
+  {
+    "url": "https://nextjs.org",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/voicepilot-ai",
+      "hamids-ai-automations/servicenow-ultimate-mcp",
+      "hamids-ai-automations/ghl-devops-toolkit"
+    ],
+    "source": "README of hamids-ai-automations/voicepilot-ai",
+    "verified": null
+  },
+  {
+    "url": "https://react.dev",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/voicepilot-ai",
+      "hamids-ai-automations/ghl-devops-toolkit",
+      "hamids-ai-automations/simple_invoicing"
+    ],
+    "source": "README of hamids-ai-automations/voicepilot-ai",
+    "verified": null
+  },
+  {
+    "url": "https://www.typescriptlang.org",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/voicepilot-ai",
+      "hamids-ai-automations/servicenow-ultimate-mcp",
+      "hamids-ai-automations/ghl-devops-toolkit"
+    ],
+    "source": "README of hamids-ai-automations/voicepilot-ai",
+    "verified": null
+  },
+  {
+    "url": "https://www.prisma.io",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/voicepilot-ai",
+      "hamids-ai-automations/ghl-devops-toolkit"
+    ],
+    "source": "README of hamids-ai-automations/voicepilot-ai",
+    "verified": null
+  },
+  {
+    "url": "https://tailwindcss.com",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/voicepilot-ai",
+      "hamids-ai-automations/ghl-devops-toolkit"
+    ],
+    "source": "README of hamids-ai-automations/voicepilot-ai",
+    "verified": null
+  },
+  {
+    "url": "https://ui.shadcn.com",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/voicepilot-ai",
+      "hamids-ai-automations/ghl-devops-toolkit"
+    ],
+    "source": "README of hamids-ai-automations/voicepilot-ai",
+    "verified": null
+  },
+  {
+    "url": "https://bun.sh",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/voicepilot-ai"
+    ],
+    "source": "README of hamids-ai-automations/voicepilot-ai",
+    "verified": null
+  },
+  {
+    "url": "http://localhost:3000**",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/voicepilot-ai"
+    ],
+    "source": "README of hamids-ai-automations/voicepilot-ai",
+    "verified": null
+  },
+  {
+    "url": "https://proeventsolutions.pk",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/proeventsolutions-pk"
+    ],
+    "source": "README of hamids-ai-automations/proeventsolutions-pk",
+    "verified": null
+  },
+  {
+    "url": "https://wa.me/923074647635",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/proeventsolutions-pk"
+    ],
+    "source": "README of hamids-ai-automations/proeventsolutions-pk",
+    "verified": null
+  },
+  {
+    "url": "https://wa.me/923074647635`",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/proeventsolutions-pk"
+    ],
+    "source": "README of hamids-ai-automations/proeventsolutions-pk",
     "verified": null
   },
   {

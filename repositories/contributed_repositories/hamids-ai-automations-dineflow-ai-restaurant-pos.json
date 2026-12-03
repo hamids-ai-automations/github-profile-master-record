@@ -1,0 +1,14 @@
+{
+  "full_name": "hamids-ai-automations/dineflow-ai-restaurant-pos",
+  "url": "https://github.com/hamids-ai-automations/dineflow-ai-restaurant-pos",
+  "description": "Offline-first restaurant POS, kitchen display and AI copilot on .NET 8 - WPF till, live KDS, inventory, reports, JWT API, SQLite or PostgreSQL",
+  "owner": "hamids-ai-automations",
+  "is_fork": false,
+  "stars": 0,
+  "language": "C#",
+  "commits": 2,
+  "pull_requests": 0,
+  "issues": 0,
+  "reviews": 0,
+  "owned_by_profile": true
+}

@@ -1,10 +1,10 @@
 {
   "window": {
-    "from": "2025-12-02T04:27:59Z",
-    "to": "2026-12-02T04:27:59Z"
+    "from": "2025-12-03T00:54:22Z",
+    "to": "2026-12-03T00:54:22Z"
   },
-  "total_commits": 331,
-  "total_contributions": 604,
+  "total_commits": 333,
+  "total_contributions": 606,
   "by_repository": [
     {
       "repository": "hamids-ai-automations/marvis-portfolio",
@@ -57,13 +57,13 @@
       "commits": 9
     },
     {
-      "repository": "hamids-ai-automations/firebase-ai-starter-kit",
-      "url": "https://github.com/hamids-ai-automations/firebase-ai-starter-kit",
+      "repository": "hamids-ai-automations/conversion-tracking-doctor",
+      "url": "https://github.com/hamids-ai-automations/conversion-tracking-doctor",
       "commits": 9
     },
     {
-      "repository": "hamids-ai-automations/conversion-tracking-doctor",
-      "url": "https://github.com/hamids-ai-automations/conversion-tracking-doctor",
+      "repository": "hamids-ai-automations/firebase-ai-starter-kit",
+      "url": "https://github.com/hamids-ai-automations/firebase-ai-starter-kit",
       "commits": 9
     },
     {
@@ -77,6 +77,11 @@
       "commits": 9
     },
     {
+      "repository": "vibgrate/cli",
+      "url": "https://github.com/vibgrate/cli",
+      "commits": 8
+    },
+    {
       "repository": "hamids-ai-automations/ecommerce-seo-optimizer",
       "url": "https://github.com/hamids-ai-automations/ecommerce-seo-optimizer",
       "commits": 8
@@ -87,19 +92,19 @@
       "commits": 8
     },
     {
-      "repository": "hamids-ai-automations/geo-visibility-lab",
-      "url": "https://github.com/hamids-ai-automations/geo-visibility-lab",
-      "commits": 8
-    },
-    {
       "repository": "hamids-ai-automations/meta-lead-quality-analyzer",
       "url": "https://github.com/hamids-ai-automations/meta-lead-quality-analyzer",
       "commits": 8
     },
     {
-      "repository": "vibgrate/cli",
-      "url": "https://github.com/vibgrate/cli",
+      "repository": "hamids-ai-automations/geo-visibility-lab",
+      "url": "https://github.com/hamids-ai-automations/geo-visibility-lab",
       "commits": 8
+    },
+    {
+      "repository": "hamids-ai-automations/ai-marketing-mix-copilot",
+      "url": "https://github.com/hamids-ai-automations/ai-marketing-mix-copilot",
+      "commits": 7
     },
     {
       "repository": "hamids-ai-automations/pinvault-pinterest-downloader",
@@ -109,11 +114,6 @@
     {
       "repository": "hamids-ai-automations/pakistan-online-medical-store",
       "url": "https://github.com/hamids-ai-automations/pakistan-online-medical-store",
-      "commits": 7
-    },
-    {
-      "repository": "hamids-ai-automations/ai-marketing-mix-copilot",
-      "url": "https://github.com/hamids-ai-automations/ai-marketing-mix-copilot",
       "commits": 7
     },
     {
@@ -172,13 +172,13 @@
       "commits": 3
     },
     {
-      "repository": "hamids-ai-automations/voicepilot-ai",
-      "url": "https://github.com/hamids-ai-automations/voicepilot-ai",
+      "repository": "iamvisheshsrivastava/AirKube",
+      "url": "https://github.com/iamvisheshsrivastava/AirKube",
       "commits": 3
     },
     {
-      "repository": "iamvisheshsrivastava/AirKube",
-      "url": "https://github.com/iamvisheshsrivastava/AirKube",
+      "repository": "hamids-ai-automations/voicepilot-ai",
+      "url": "https://github.com/hamids-ai-automations/voicepilot-ai",
       "commits": 3
     },
     {
@@ -197,13 +197,13 @@
       "commits": 3
     },
     {
-      "repository": "hamids-ai-automations/ai-marketing-portfolio-meta",
-      "url": "https://github.com/hamids-ai-automations/ai-marketing-portfolio-meta",
+      "repository": "hamids-ai-automations/conversionbridge",
+      "url": "https://github.com/hamids-ai-automations/conversionbridge",
       "commits": 2
     },
     {
-      "repository": "hamids-ai-automations/conversionbridge",
-      "url": "https://github.com/hamids-ai-automations/conversionbridge",
+      "repository": "hamids-ai-automations/ai-marketing-portfolio-meta",
+      "url": "https://github.com/hamids-ai-automations/ai-marketing-portfolio-meta",
       "commits": 2
     },
     {
@@ -222,13 +222,13 @@
       "commits": 2
     },
     {
-      "repository": "hamids-ai-automations/searchpulse-ai",
-      "url": "https://github.com/hamids-ai-automations/searchpulse-ai",
+      "repository": "hamids-ai-automations/ghl-servicepro-theme",
+      "url": "https://github.com/hamids-ai-automations/ghl-servicepro-theme",
       "commits": 2
     },
     {
-      "repository": "hamids-ai-automations/ghl-servicepro-theme",
-      "url": "https://github.com/hamids-ai-automations/ghl-servicepro-theme",
+      "repository": "Dpro-at/Tel-Agent",
+      "url": "https://github.com/Dpro-at/Tel-Agent",
       "commits": 2
     },
     {
@@ -237,13 +237,13 @@
       "commits": 2
     },
     {
-      "repository": "hamids-ai-automations/google-services-mcp",
-      "url": "https://github.com/hamids-ai-automations/google-services-mcp",
+      "repository": "hamids-ai-automations/searchpulse-ai",
+      "url": "https://github.com/hamids-ai-automations/searchpulse-ai",
       "commits": 2
     },
     {
-      "repository": "Dpro-at/Tel-Agent",
-      "url": "https://github.com/Dpro-at/Tel-Agent",
+      "repository": "hamids-ai-automations/google-services-mcp",
+      "url": "https://github.com/hamids-ai-automations/google-services-mcp",
       "commits": 2
     },
     {
@@ -267,6 +267,11 @@
       "commits": 2
     },
     {
+      "repository": "hamids-ai-automations/dineflow-ai-restaurant-pos",
+      "url": "https://github.com/hamids-ai-automations/dineflow-ai-restaurant-pos",
+      "commits": 2
+    },
+    {
       "repository": "hamids-ai-automations/marvis-streamlit-dashboard",
       "url": "https://github.com/hamids-ai-automations/marvis-streamlit-dashboard",
       "commits": 1
@@ -277,18 +282,13 @@
       "commits": 1
     },
     {
-      "repository": "hamids-ai-automations/gemini-agent-reliability-kit",
-      "url": "https://github.com/hamids-ai-automations/gemini-agent-reliability-kit",
-      "commits": 1
-    },
-    {
       "repository": "hamids-ai-automations/ai-agent-testing-lab",
       "url": "https://github.com/hamids-ai-automations/ai-agent-testing-lab",
       "commits": 1
     },
     {
-      "repository": "hamids-ai-automations/restock-radar",
-      "url": "https://github.com/hamids-ai-automations/restock-radar",
+      "repository": "hamids-ai-automations/gemini-agent-reliability-kit",
+      "url": "https://github.com/hamids-ai-automations/gemini-agent-reliability-kit",
       "commits": 1
     },
     {
@@ -302,8 +302,8 @@
       "commits": 1
     },
     {
-      "repository": "hamids-ai-automations/dynamic-schema-generator",
-      "url": "https://github.com/hamids-ai-automations/dynamic-schema-generator",
+      "repository": "hamids-ai-automations/restock-radar",
+      "url": "https://github.com/hamids-ai-automations/restock-radar",
       "commits": 1
     },
     {
@@ -312,13 +312,13 @@
       "commits": 1
     },
     {
-      "repository": "supabase/supabase-py",
-      "url": "https://github.com/supabase/supabase-py",
+      "repository": "hamids-ai-automations/dynamic-schema-generator",
+      "url": "https://github.com/hamids-ai-automations/dynamic-schema-generator",
       "commits": 1
     },
     {
-      "repository": "pygrpc/pygrpc-native",
-      "url": "https://github.com/pygrpc/pygrpc-native",
+      "repository": "supabase/supabase-py",
+      "url": "https://github.com/supabase/supabase-py",
       "commits": 1
     },
     {
@@ -334,6 +334,11 @@
     {
       "repository": "connabyss/bite",
       "url": "https://github.com/connabyss/bite",
+      "commits": 1
+    },
+    {
+      "repository": "pygrpc/pygrpc-native",
+      "url": "https://github.com/pygrpc/pygrpc-native",
       "commits": 1
     },
     {
@@ -358,7 +363,7 @@
     },
     {
       "date": "2026-10-14",
-      "count": 3
+      "count": 2
     },
     {
       "date": "2026-10-15",
@@ -515,6 +520,10 @@
     {
       "date": "2026-12-01",
       "count": 5
+    },
+    {
+      "date": "2026-12-02",
+      "count": 3
     }
   ]
 }

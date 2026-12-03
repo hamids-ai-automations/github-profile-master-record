@@ -1,6 +1,6 @@
 # External Links & Live Sites
 
-858 links discovered, each mapped to the resource it belongs to.
+860 links discovered, each mapped to the resource it belongs to.
 
 | URL | Type | Relationships | Related resource |
 | --- | --- | --- | --- |
@@ -364,6 +364,8 @@
 | http://localhost:4000/api/health | website | repository_readme_link | hamids-ai-automations/sentryward |
 | http://localhost:5000 | website | repository_readme_link | hamids-ai-automations/mlflow |
 | http://localhost:5000` | website | repository_readme_link | hamids-ai-automations/mlflow |
+| http://localhost:5080 | website | repository_readme_link | hamids-ai-automations/dineflow-ai-restaurant-pos |
+| http://localhost:5080` | website | repository_readme_link | hamids-ai-automations/dineflow-ai-restaurant-pos |
 | http://localhost:5173 | website | repository_readme_link | hamids-ai-automations/sentryward, hamids-ai-automations/simple_invoicing |
 | http://localhost:5173/api/connections/github/callback` | website | repository_readme_link | hamids-ai-automations/sentryward |
 | http://localhost:5173/api/connections/gitlab/oauth/callback` | website | repository_readme_link | hamids-ai-automations/sentryward |

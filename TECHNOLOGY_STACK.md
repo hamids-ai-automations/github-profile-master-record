@@ -6,10 +6,10 @@ Derived from repository language byte counts and dependency files.
 
 | Language | Bytes | Share | Repositories |
 | --- | --- | --- | --- |
-| Python | 343681030 | 68.31% | 87 |
-| TypeScript | 97123952 | 19.3% | 31 |
+| Python | 343681030 | 68.25% | 87 |
+| TypeScript | 97123952 | 19.29% | 31 |
 | JavaScript | 18222979 | 3.62% | 46 |
-| HTML | 10998378 | 2.19% | 36 |
+| HTML | 11074113 | 2.2% | 36 |
 | Go | 8598365 | 1.71% | 7 |
 | PHP | 5011706 | 1.0% | 4 |
 | Vue | 4329562 | 0.86% | 3 |
@@ -20,12 +20,12 @@ Derived from repository language byte counts and dependency files.
 | TLA | 962792 | 0.19% | 2 |
 | Jinja | 817985 | 0.16% | 8 |
 | Kotlin | 692218 | 0.14% | 2 |
+| C# | 598533 | 0.12% | 3 |
 | SCSS | 519705 | 0.1% | 2 |
 | Java | 514459 | 0.1% | 3 |
 | Jupyter Notebook | 460613 | 0.09% | 4 |
 | Svelte | 433394 | 0.09% | 1 |
 | PowerShell | 253093 | 0.05% | 7 |
-| C# | 249794 | 0.05% | 2 |
 | R | 216465 | 0.04% | 1 |
 | Makefile | 188614 | 0.04% | 22 |
 | Dockerfile | 143785 | 0.03% | 43 |

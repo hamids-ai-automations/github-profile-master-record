@@ -193,6 +193,66 @@
     "verified": null
   },
   {
+    "url": "http://localhost:5080",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/dineflow-ai-restaurant-pos"
+    ],
+    "source": "README of hamids-ai-automations/dineflow-ai-restaurant-pos",
+    "verified": null
+  },
+  {
+    "url": "http://localhost:5080`",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/dineflow-ai-restaurant-pos"
+    ],
+    "source": "README of hamids-ai-automations/dineflow-ai-restaurant-pos",
+    "verified": null
+  },
+  {
+    "url": "https://proeventsolutions.pk",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/proeventsolutions-pk"
+    ],
+    "source": "README of hamids-ai-automations/proeventsolutions-pk",
+    "verified": null
+  },
+  {
+    "url": "https://wa.me/923074647635",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/proeventsolutions-pk"
+    ],
+    "source": "README of hamids-ai-automations/proeventsolutions-pk",
+    "verified": null
+  },
+  {
+    "url": "https://wa.me/923074647635`",
+    "type": "website",
+    "relationships": [
+      "repository_readme_link"
+    ],
+    "related_resources": [
+      "hamids-ai-automations/proeventsolutions-pk"
+    ],
+    "source": "README of hamids-ai-automations/proeventsolutions-pk",
+    "verified": null
+  },
+  {
     "url": "http://localhost:3000",
     "type": "website",
     "relationships": [
@@ -529,42 +589,6 @@
       "hamids-ai-automations/voicepilot-ai"
     ],
     "source": "README of hamids-ai-automations/voicepilot-ai",
-    "verified": null
-  },
-  {
-    "url": "https://proeventsolutions.pk",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/proeventsolutions-pk"
-    ],
-    "source": "README of hamids-ai-automations/proeventsolutions-pk",
-    "verified": null
-  },
-  {
-    "url": "https://wa.me/923074647635",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/proeventsolutions-pk"
-    ],
-    "source": "README of hamids-ai-automations/proeventsolutions-pk",
-    "verified": null
-  },
-  {
-    "url": "https://wa.me/923074647635`",
-    "type": "website",
-    "relationships": [
-      "repository_readme_link"
-    ],
-    "related_resources": [
-      "hamids-ai-automations/proeventsolutions-pk"
-    ],
-    "source": "README of hamids-ai-automations/proeventsolutions-pk",
     "verified": null
   },
   {

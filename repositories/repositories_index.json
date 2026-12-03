@@ -1,9 +1,39 @@
 {
   "generated_from": "MASTER_DATABASE.json",
-  "count": 107,
-  "owned_count": 45,
+  "count": 108,
+  "owned_count": 46,
   "forked_count": 62,
   "repositories": [
+    {
+      "id": "R_kgDOWEQtHA",
+      "name": "dineflow-ai-restaurant-pos",
+      "full_name": "hamids-ai-automations/dineflow-ai-restaurant-pos",
+      "url": "https://github.com/hamids-ai-automations/dineflow-ai-restaurant-pos",
+      "description": "Offline-first restaurant POS, kitchen display and AI copilot on .NET 8 - WPF till, live KDS, inventory, reports, JWT API, SQLite or PostgreSQL",
+      "language": "C#",
+      "stars": 0,
+      "forks": 0,
+      "archived": false,
+      "fork": false,
+      "pushed_at": "2026-12-02T15:05:19Z",
+      "homepage": null,
+      "documentation": "projects/individual_projects/dineflow-ai-restaurant-pos.md"
+    },
+    {
+      "id": "R_kgDOVxlzHg",
+      "name": "proeventsolutions-pk",
+      "full_name": "hamids-ai-automations/proeventsolutions-pk",
+      "url": "https://github.com/hamids-ai-automations/proeventsolutions-pk",
+      "description": "Production website repository for Pro Event Solutions (https://proeventsolutions.pk/) with automated cPanel deployment workflow.",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "archived": false,
+      "fork": false,
+      "pushed_at": "2026-12-02T08:26:50Z",
+      "homepage": null,
+      "documentation": "projects/individual_projects/proeventsolutions-pk.md"
+    },
     {
       "id": "R_kgDOV6509w",
       "name": "marvis-portfolio",
@@ -15,7 +45,7 @@
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-02T04:01:49Z",
+      "pushed_at": "2026-12-02T04:28:30Z",
       "homepage": null,
       "documentation": "projects/individual_projects/marvis-portfolio.md"
     },
@@ -30,7 +60,7 @@
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-01T19:45:50Z",
+      "pushed_at": "2026-12-02T04:28:15Z",
       "homepage": null,
       "documentation": "projects/individual_projects/github-profile-master-record.md"
     },
@@ -48,21 +78,6 @@
       "pushed_at": "2026-12-01T16:20:58Z",
       "homepage": null,
       "documentation": "projects/individual_projects/voicepilot-ai.md"
-    },
-    {
-      "id": "R_kgDOVxlzHg",
-      "name": "proeventsolutions-pk",
-      "full_name": "hamids-ai-automations/proeventsolutions-pk",
-      "url": "https://github.com/hamids-ai-automations/proeventsolutions-pk",
-      "description": "Production website repository for Pro Event Solutions (https://proeventsolutions.pk/) with automated cPanel deployment workflow.",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "archived": false,
-      "fork": false,
-      "pushed_at": "2026-12-01T08:21:06Z",
-      "homepage": null,
-      "documentation": "projects/individual_projects/proeventsolutions-pk.md"
     },
     {
       "id": "R_kgDOVFVIqA",

@@ -1,5 +1,13 @@
 [
   {
+    "repository": "hamids-ai-automations/dineflow-ai-restaurant-pos",
+    "name": "DineFlow AI 1.0.0",
+    "tag_name": "v1.0.0",
+    "url": "https://github.com/hamids-ai-automations/dineflow-ai-restaurant-pos/releases/tag/v1.0.0",
+    "published_at": "2026-12-02T14:52:19Z",
+    "is_prerelease": false
+  },
+  {
     "repository": "hamids-ai-automations/servicenow-ultimate-mcp",
     "name": "v1.0.0 — ServiceNow Ultimate MCP",
     "tag_name": "v1.0.0",

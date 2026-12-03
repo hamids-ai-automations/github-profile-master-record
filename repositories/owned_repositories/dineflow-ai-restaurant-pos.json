@@ -1,0 +1,119 @@
+{
+  "id": "R_kgDOWEQtHA",
+  "name": "dineflow-ai-restaurant-pos",
+  "full_name": "hamids-ai-automations/dineflow-ai-restaurant-pos",
+  "url": "https://github.com/hamids-ai-automations/dineflow-ai-restaurant-pos",
+  "description": "Offline-first restaurant POS, kitchen display and AI copilot on .NET 8 - WPF till, live KDS, inventory, reports, JWT API, SQLite or PostgreSQL",
+  "homepage": null,
+  "created_at": "2026-12-02T14:40:25Z",
+  "updated_at": "2026-12-02T14:47:01Z",
+  "pushed_at": "2026-12-02T15:05:19Z",
+  "default_branch": "main",
+  "last_commit_at": "2026-12-02T15:04:46Z",
+  "visibility": "public",
+  "is_private": false,
+  "archived": false,
+  "fork": false,
+  "disabled": false,
+  "is_template": false,
+  "in_organization": false,
+  "license": "NOASSERTION",
+  "license_name": "Other",
+  "language": "C#",
+  "languages": {
+    "C#": 348739
+  },
+  "language_total_size": 348739,
+  "stars": 0,
+  "forks": 0,
+  "watchers": 0,
+  "open_issues": 0,
+  "closed_issues": 0,
+  "open_pull_requests": 0,
+  "merged_pull_requests": 0,
+  "closed_pull_requests": 0,
+  "releases_count": 1,
+  "releases": [
+    {
+      "name": "DineFlow AI 1.0.0",
+      "tag_name": "v1.0.0",
+      "url": "https://github.com/hamids-ai-automations/dineflow-ai-restaurant-pos/releases/tag/v1.0.0",
+      "published_at": "2026-12-02T14:52:19Z",
+      "is_prerelease": false
+    }
+  ],
+  "tags_count": 1,
+  "branches_count": 1,
+  "discussions_count": 0,
+  "deployments_count": 0,
+  "environments_count": 0,
+  "packages_count": 0,
+  "has_issues": true,
+  "has_wiki": true,
+  "has_projects": true,
+  "has_discussions": false,
+  "topics": [
+    "ai",
+    "copilot",
+    "csharp",
+    "dotnet",
+    "dotnet8",
+    "ef-core",
+    "inventory-management",
+    "jwt",
+    "kds",
+    "kitchen-display",
+    "minimal-api",
+    "mvvm",
+    "offline-first",
+    "openai",
+    "point-of-sale",
+    "pos",
+    "postgresql",
+    "restaurant",
+    "sqlite",
+    "wpf"
+  ],
+  "size_kb": 1091,
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/hamids-ai-automations/dineflow-ai-restaurant-pos/blob/main/README.md",
+    "has_readme": true,
+    "length": 11782,
+    "excerpt": "# DineFlow AI — Intelligent Restaurant POS & Management System\n\nA complete, offline-first restaurant platform for .NET 8: a touch POS for the counter, a live kitchen display for the line, a manager console for inventory / reports / floor, and an AI copilot that reads your own trading data and explains what to do next.\n\nBuilt from scratch as an independent re-imagining of the classic **Rest POS v3.2.2** desktop product — same operational coverage, none of the proprietary code, brand assets or licensing of the original.\n\n<p align=\"center\">\n  <img src=\"docs/screenshots/02-pos-ticket.png\" alt=\"DineFlow AI point of sale\" width=\"900\">\n</p>\n\n---\n\n## Table of contents\n\n- [What it does](#what-it-does)\n- [Screens](#screens)\n- [Architecture](#architecture)\n- [Quick start](#quick-start)\n- [Default credentials](#default-credentials)\n- [Where data lives](#where-data-lives)\n- [Project layout](#project-layout)\n- [HTTP API](#http-api)\n- [Permissions](#permissions)\n- [Testing](#testing)\n- [Documentation](#documentation)\n- [Roadmap](#roadmap)\n- [License & attribution](#license--attribution)\n\n---\n\n## What it does\n\n| Area | Capability |\n| --- | --- |\n| **Point of sale** | Category/menu browse, ticket building, line modifiers, per-line notes, discounts (with large-discount approval), void with reason, cash / card / wallet payment, change calculation, receipt preview and print |\n| **Kitchen display** | Station-filtered board (Fryer, Grill, Cold, Bar), per-dish state machine `Queued → Preparing → Ready → Served`, late-ticket escalation by elapsed time, bump / recall |\n| **Floor & tables** | 12-table floor plan across zones, table status (Available / Occupied / Reserved / Dirty), party size, table-to-ticket linkage |\n| **Inventory** | 16 ingredients with par levels, stock movements ledger, purchase orders and receiving, low-stock alerts, recipe-driven automatic deduction on settlement |\n| **Reports** | Revenue, order count, average bill, gross margin, category mix, hourly trading curve, discount and void tracking |\n| **AI copilot** | Natural-language Q&A over live trading data, shift briefing, menu-engineering (stars / plough-horses / puzzles / dogs), sales forecasting, anomaly detection, invoice parsing, marketing copy generation |\n| **Platform** | Tenant / branch / zone model, employees and roles, shifts, cash sessions, audit log, offline sync queue, system alerts |\n\nThe POS never depends on the AI layer to take an order. If no API key is configured, the copilot falls back to a deterministic offline model and the till keeps trading.\n\n## Screens\n\n| POS ticket | Payment |\n| --- | --- |\n| ![POS](docs/screenshots/02-pos-ticket.png) | ![Payment](docs/screenshots/03-pos-payment.png) |\n\n| Kitchen display | Receipt |\n| --- | --- |\n| ![KDS](docs/screenshots/05-kitchen-display.png) | ![Receipt](docs/screenshots/04-pos-receipt.png) |\n\n| Inventory | Reports |\n| --- | --- |\n| ![Inventory](docs/screenshots/06-inventory.png) | ![Reports](docs/screenshots/07-reports.png) |\n\n| AI copilot | Floor & tables |\n| --- | --- |\n| ![Copilot](docs/screenshots/08-ai-copilot.png) | ![Floor](docs/screenshots/09-floor-tables.png) |\n\nAll screenshots were captured from a live run of the build in this repository, trading against a real SQLite database — not mock-ups.\n\n## Architecture\n\n```\n┌────────────────────┐  ┌────────────────────┐  ┌────────────────────┐\n│  DineFlow.Desktop  │  │   DineFlow.Api     │  │ DineFlow.Kitchen   │\n│  WPF / MVVM POS    │  │  Minimal APIs+JWT  │  │ Display (WPF)      │\n└─────────┬──────────┘  └─────────┬──────────┘  └─────────┬──────────┘\n          │                       │                       │\n          └───────────────┬───────┴───────────┬───────────┘\n                          ▼                   ▼\n              ┌────────────────────┐  ┌────────────────────┐\n              │ DineFlow.Application│ │   DineFlow.AI      │\n              │ services, receipts, │ │ copilot, forecast, │\n              │ permissions, pricing│ │ menu engineering   │\n           ",
+    "full_content_path": null
+  },
+  "tree": {
+    "truncated": false,
+    "total_files": 121,
+    "total_entries": 158,
+    "top_level_directories": [
+      ".github",
+      "docs",
+      "src",
+      "tests"
+    ],
+    "important_files": [],
+    "workflow_files": [
+      ".github/workflows/build.yml"
+    ],
+    "test_files_count": 6,
+    "ci_enabled": true
+  },
+  "contributors": {
+    "count": 1,
+    "anonymous_included": false
+  },
+  "technology": {
+    "frameworks": [],
+    "dependencies": [],
+    "config_files": []
+  },
+  "external_links": [
+    "http://localhost:5080",
+    "http://localhost:5080`"
+  ],
+  "documentation_status": "documented",
+  "detail_refreshed_at": "2026-12-03T00:53:52+00:00",
+  "detail_source": "api"
+}

@@ -1,31 +1,31 @@
 # Sync Status
 
-- **Last successful sync:** 2026-12-02T04:28:13+00:00
-- **Sync mode:** incremental
-- **Triggered by:** automatic profile sync
-- **API requests this run:** 357
-- **Failed API requests:** 0
-- **Runtime:** 63.5s
+- **Last successful sync:** 2026-12-03T00:54:31+00:00
+- **Sync mode:** full
+- **Triggered by:** scheduled full sync
+- **API requests this run:** 1211
+- **Failed API requests:** 1
+- **Runtime:** 151.5s
 
 ## Data quality
 
 | Check | Value |
 | --- | --- |
-| total repositories discovered | 107 |
-| total repositories documented | 105 |
-| documentation coverage percent | 98.13 |
+| total repositories discovered | 108 |
+| total repositories documented | 106 |
+| documentation coverage percent | 98.15 |
 | repositories without description | 7 |
-| total projects | 107 |
+| total projects | 108 |
 | total contributions | 171 |
-| total external links | 858 |
+| total external links | 860 |
 | total gists | 0 |
-| total releases | 7 |
+| total releases | 8 |
 | total packages | 0 |
 | missing optional fields | ['hamids-ai-automations/ghl-servicepro-theme: description', 'hamids-ai-automations/langchain-google-cloud-sql-pg-python: description', 'hamids-ai-automations/sbsim: description', 'hamids-ai-automations/rai-toolkit: description', 'hamids-ai-automations/trustflow-backend: description', 'hamids-ai-automations/simple_invoicing: description', 'hamids-ai-automations/TermXtract: description'] |
 | unavailable sources | ['packages unavailable: HTTP 422 for https://api.github.com/users/hamids-ai-automations/packages?package_type=pypi: {"message":"The package_type parameter is invalid.","documentation_url":"https://docs.github.com/rest/packages/packages#list-packages-for-a-user","status":"422"}'] |
 | validation errors | 0 |
 | validation warnings | 2 |
-| last validated | 2026-12-02T04:28:13+00:00 |
+| last validated | 2026-12-03T00:54:31+00:00 |
 
 ## Automation schedule
 

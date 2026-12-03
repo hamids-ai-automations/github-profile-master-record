@@ -1,6 +1,6 @@
 # Muhammad Hamid — GitHub Master Record
 
-> Single source of truth for the complete GitHub history of [@hamids-ai-automations](https://github.com/hamids-ai-automations). **Last synchronized:** 2026-12-02T04:28:13+00:00
+> Single source of truth for the complete GitHub history of [@hamids-ai-automations](https://github.com/hamids-ai-automations). **Last synchronized:** 2026-12-03T00:54:31+00:00
 
 AI Automation Engineer | MCP servers, agent evals and permission-gated automation | Python. Building open-source agent tooling for real business systems.
 
@@ -10,28 +10,28 @@ AI Automation Engineer | MCP servers, agent evals and permission-gated automatio
 
 | Metric | Value |
 | --- | --- |
-| Repositories (owned / forked) | 45 / 62 |
-| Projects documented | 107 |
+| Repositories (owned / forked) | 46 / 62 |
+| Projects documented | 108 |
 | Public gists | 0 |
 | Live websites | 70 |
-| Releases tracked | 7 |
-| External links | 858 |
+| Releases tracked | 8 |
+| External links | 860 |
 | Pull requests authored | 170 |
 | Issues authored | 1 |
-| Commits (last 12 months) | 331 |
-| Total contributions (last 12 months) | 604 |
+| Commits (last 12 months) | 333 |
+| Total contributions (last 12 months) | 606 |
 | Followers | 4 |
 
 ## Main technologies
 
-Python (68.31%), TypeScript (19.3%), JavaScript (3.62%), HTML (2.19%), Go (1.71%), PHP (1.0%), Vue (0.86%), Shell (0.61%)
+Python (68.25%), TypeScript (19.29%), JavaScript (3.62%), HTML (2.2%), Go (1.71%), PHP (1.0%), Vue (0.86%), Shell (0.61%)
 
 ## Important projects
 
 | Repository | Description | Language | Stars | Forks | Status | Last push |
 | --- | --- | --- | --- | --- | --- | --- |
 | [marvis-portfolio](https://github.com/hamids-ai-automations/marvis-portfolio) | Automated GitHub-driven portfolio for Muhammad Hamid — AI Automation Engineer. Static site generated from github-profile-master-record and deployed to Firebase Hosting. | TypeScript | 1 | 0 | active | 2026-12-02 |
-| [github-profile-master-record](https://github.com/hamids-ai-automations/github-profile-master-record) | Permanent, automatically synchronized master record of the hamids-ai-automations GitHub profile | Python | 1 | 0 | active | 2026-12-01 |
+| [github-profile-master-record](https://github.com/hamids-ai-automations/github-profile-master-record) | Permanent, automatically synchronized master record of the hamids-ai-automations GitHub profile | Python | 1 | 0 | active | 2026-12-02 |
 | [hamids-ai-automations](https://github.com/hamids-ai-automations/hamids-ai-automations) | AI Automation Engineer building open-source agentic systems: MCP servers, eval harnesses, Python automation and API integrations. Portfolio: marvis.web.app | - | 1 | 0 | active | 2026-11-29 |
 | [servicenow-ultimate-mcp](https://github.com/hamids-ai-automations/servicenow-ultimate-mcp) | Enterprise operations console and reference control plane for the ServiceNow Ultimate MCP server - ITSM, CMDB, workflows, analytics and an LLM-powered natural-language query console. | TypeScript | 1 | 0 | active | 2026-11-24 |
 | [shopify-growth-mcp](https://github.com/hamids-ai-automations/shopify-growth-mcp) | Production-grade Shopify Growth MCP Server: 61 MCP tools for AI store operations, SEO audits, GEO readiness, deterministic analytics, inventory intelligence, feed quality and safe marketing workflows. Model Context Protocol for Claude, Cursor, VS Code, Codex. TypeScript, MIT. | TypeScript | 1 | 0 | active | 2026-11-23 |
@@ -83,41 +83,45 @@ python automation/validate.py                 # full gate: schema, links, tests
 
 ## Latest changes in this sync
 
+- **repository_added** — New repository discovered: hamids-ai-automations/dineflow-ai-restaurant-pos
+- **repository_updated** — hamids-ai-automations/proeventsolutions-pk updated: languages, pushed_at
 - **repository_updated** — hamids-ai-automations/marvis-portfolio updated: pushed_at
 - **repository_updated** — hamids-ai-automations/github-profile-master-record updated: pushed_at, readme
+- **releases_added** — 1 new release(s) discovered.
+- **external_links_added** — 2 new external link(s) discovered.
 
 ## Recently pushed repositories
 
 | Repository | Last push | Language |
 | --- | --- | --- |
+| [dineflow-ai-restaurant-pos](https://github.com/hamids-ai-automations/dineflow-ai-restaurant-pos) | 2026-12-02 | C# |
+| [proeventsolutions-pk](https://github.com/hamids-ai-automations/proeventsolutions-pk) | 2026-12-02 | HTML |
 | [marvis-portfolio](https://github.com/hamids-ai-automations/marvis-portfolio) | 2026-12-02 | TypeScript |
-| [github-profile-master-record](https://github.com/hamids-ai-automations/github-profile-master-record) | 2026-12-01 | Python |
+| [github-profile-master-record](https://github.com/hamids-ai-automations/github-profile-master-record) | 2026-12-02 | Python |
 | [voicepilot-ai](https://github.com/hamids-ai-automations/voicepilot-ai) | 2026-12-01 | TypeScript |
-| [proeventsolutions-pk](https://github.com/hamids-ai-automations/proeventsolutions-pk) | 2026-12-01 | HTML |
 | [hamids-ai-automations](https://github.com/hamids-ai-automations/hamids-ai-automations) | 2026-11-29 | - |
 | [marvis-commerce-os](https://github.com/hamids-ai-automations/marvis-commerce-os) | 2026-11-28 | - |
 | [marvis-streamlit-dashboard](https://github.com/hamids-ai-automations/marvis-streamlit-dashboard) | 2026-11-28 | Python |
-| [firebase-ai-starter-kit](https://github.com/hamids-ai-automations/firebase-ai-starter-kit) | 2026-11-28 | TypeScript |
 
 ## Data quality
 
 | Check | Value |
 | --- | --- |
-| total repositories discovered | 107 |
-| total repositories documented | 105 |
-| documentation coverage percent | 98.13 |
+| total repositories discovered | 108 |
+| total repositories documented | 106 |
+| documentation coverage percent | 98.15 |
 | repositories without description | 7 |
-| total projects | 107 |
+| total projects | 108 |
 | total contributions | 171 |
-| total external links | 858 |
+| total external links | 860 |
 | total gists | 0 |
-| total releases | 7 |
+| total releases | 8 |
 | total packages | 0 |
 | missing optional fields | ['hamids-ai-automations/ghl-servicepro-theme: description', 'hamids-ai-automations/langchain-google-cloud-sql-pg-python: description', 'hamids-ai-automations/sbsim: description', 'hamids-ai-automations/rai-toolkit: description', 'hamids-ai-automations/trustflow-backend: description', 'hamids-ai-automations/simple_invoicing: description', 'hamids-ai-automations/TermXtract: description'] |
 | unavailable sources | ['packages unavailable: HTTP 422 for https://api.github.com/users/hamids-ai-automations/packages?package_type=pypi: {"message":"The package_type parameter is invalid.","documentation_url":"https://docs.github.com/rest/packages/packages#list-packages-for-a-user","status":"422"}'] |
 | validation errors | 0 |
 | validation warnings | 2 |
-| last validated | 2026-12-02T04:28:13+00:00 |
+| last validated | 2026-12-03T00:54:31+00:00 |
 
 ## Documentation map
 

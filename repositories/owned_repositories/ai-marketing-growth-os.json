@@ -122,6 +122,6 @@
     "http://localhost:8000/dashboard"
   ],
   "documentation_status": "documented",
-  "detail_refreshed_at": "2026-12-01T19:45:24+00:00",
-  "detail_source": "cached"
+  "detail_refreshed_at": "2026-12-03T00:54:14+00:00",
+  "detail_source": "api"
 }
